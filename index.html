@@ -1388,6 +1388,10 @@ a.tl-card:hover{transform:translateY(-3px);box-shadow:0 0 0 1.5px #2F6BE0,0 26px
 .sp2-g3 .de-ph{border-radius:14px;overflow:hidden}.sp2-g3 img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
 .sp2-g .de-ph{border-radius:14px;overflow:hidden}.sp2-g img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
 @media (max-width:760px){ .sp2-g,.sp2-g3{grid-template-columns:minmax(0,1fr)} }
+#pg-nday .pg-title{font-size:clamp(52px,8.4vw,140px)}
+#pg-nday .nd-hero{max-height:none!important}.nd-hero .de-ph{display:block}.nd-hero img{width:100%;height:auto;display:block}
+.nd-side{max-width:640px;margin-inline:auto}.nd-side .de-ph{display:block;border-radius:14px;overflow:hidden}.nd-side img{width:100%;height:auto;display:block}
+#pg-nday .sp2-g img{aspect-ratio:4/3}
 .sn-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .sn-c{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 16px;align-items:center;padding:22px;border-radius:16px;background:#fff;box-shadow:0 0 0 1px var(--line);color:inherit;text-decoration:none;transition:transform .35s var(--ease),box-shadow .35s}
 a.sn-c:hover{transform:translateY(-3px);box-shadow:0 0 0 1.5px var(--brand),0 24px 44px -28px rgba(0,71,171,.4)}
@@ -5064,12 +5068,43 @@ go(0);})();
   </div></div></section>
 
   <section class="de-sec de-alt"><div class="wrap"><div class="c">
-    <div class="de-h"><span class="de-no">02 — Prototype &amp; Finish</span><h3>직접 만들고,<br>얼굴에 발라 보다</h3><p>같은 형태를 거울 같은 유광 크롬과 결이 살아 있는 무광 메탈 두 가지로 직접 시제품을 만들었습니다. 손바닥 위에 올려 크기를 가늠하고, 실제로 얼굴에 마스크 제형을 펴 바르며 끝부분의 두께와 곡률, 피부에 닿는 감촉을 확인했습니다. 마감에 따라 X 마크와 로고 각인이 어떻게 보이는지도 함께 비교했습니다. 이미지를 누르면 크게 볼 수 있습니다.</p></div>
+    <div class="de-h"><span class="de-no">02 — Prototype &amp; Finish</span><h3>직접 만들고,<br>얼굴에 발라 보다</h3><p>형태를 3D 프린팅으로 출력한 뒤 도금 처리해, 거울 같은 유광 크롬과 결이 살아 있는 무광 메탈 두 가지 시제품을 직접 만들었습니다. 손바닥 위에 올려 크기를 가늠하고, 실제로 얼굴에 마스크 제형을 펴 바르며 끝부분의 두께와 곡률, 피부에 닿는 감촉을 확인했습니다. 마감에 따라 X 마크와 로고 각인이 어떻게 보이는지도 함께 비교했습니다. 이미지를 누르면 크게 볼 수 있습니다.</p></div>
     <div class="sp2-g"><button class="de-ph" type="button" data-sp2-lb="pair-a" aria-label="유광과 무광 두 가지 마감 비교 크게 보기"><img src="assets/spatula/pair-a.webp" alt="유광과 무광 두 가지 마감 비교" loading="lazy" decoding="async"></button><button class="de-ph" type="button" data-sp2-lb="matte" aria-label="무광 시제품 — 양 끝에 Artistry X 마크를 새긴 물방울형 스파출라 크게 보기"><img src="assets/spatula/matte.webp" alt="무광 시제품 — 양 끝에 Artistry X 마크를 새긴 물방울형 스파출라" loading="lazy" decoding="async"></button></div><div class="sp2-g3"><button class="de-ph" type="button" data-sp2-lb="palm" aria-label="손바닥 위의 무광·유광 시제품 — 실제 크기 확인 크게 보기"><img src="assets/spatula/palm.webp" alt="손바닥 위의 무광·유광 시제품 — 실제 크기 확인" loading="lazy" decoding="async"></button><button class="de-ph" type="button" data-sp2-lb="hold-matte" aria-label="무광 시제품을 손가락으로 쥔 모습 — 양 끝 X 마크 크게 보기"><img src="assets/spatula/hold-matte.webp" alt="무광 시제품을 손가락으로 쥔 모습 — 양 끝 X 마크" loading="lazy" decoding="async"></button><button class="de-ph" type="button" data-sp2-lb="hold-gloss" aria-label="유광 시제품을 손가락으로 쥔 모습 크게 보기"><img src="assets/spatula/hold-gloss.webp" alt="유광 시제품을 손가락으로 쥔 모습" loading="lazy" decoding="async"></button></div>
   </div></div></section>
 
   <div class="wrap"><div class="c">
     <div class="pg-end"><span>Artistry Spatula — Amway Korea</span><button class="link" type="button" data-close>메인으로 돌아가기 ↗</button></div>
+  </div></div>
+</div>
+<div class="case page" id="pg-nday" role="dialog" aria-modal="true" aria-labelledby="pnd-title" hidden>
+  <div class="case-top wrap"><div class="c"><span class="label">Project — Amway Korea · Nutrilite</span><button class="closeb" type="button" data-close>닫기 ✕</button></div></div>
+  <div class="wrap"><div class="c">
+    <header class="pg-head">
+      <h2 class="pg-title" id="pnd-title">n* by Nutrilite</h2>
+      <div class="pg-meta"><span><b>한국암웨이</b> · 건강기능식품 브랜드</span><span>Brand Launch · Spatial Graphics</span><span>Have a n* day</span></div>
+    </header>
+    <div class="pg-intro"><span class="label">About this project</span><p class="pg-lead">암웨이의 건강기능식품 브랜드 <b>뉴트리라이트</b>에서 새로 선보인 <b>n* by Nutrilite</b> 프로젝트입니다. 30~50대 이상이 중심이던 기존 뉴트리라이트와 달리, <b>10~20대 저연령층</b>을 겨냥해 기획한 브랜드입니다. 젤리·티·샷·포켓 밀처럼 가볍게 즐기는 제품군을 "영양가득 비타충전 젤리", "아름답고 고요하게 테아닌샷"처럼 말 걸듯 쓴 카피와 제품마다 다른 선명한 컬러로 풀었고, 이를 실제 크기보다 수십 배 키운 패키지 박스와 <b>Have a n* day</b> 조명 월로 공간에 세웠습니다.</p></div>
+    <dl class="ix-stats">
+      <div><dt>Target</dt><dd>10–20대<br><small>기존 30–50대+ 뉴트리라이트와 차별화</small></dd></div>
+      <div><dt>Line-up</dt><dd>9<br><small>젤리 · 티 · 샷 · 포켓 밀 · 프로틴볼 등</small></dd></div>
+      <div><dt>Slogan</dt><dd>n* day<br><small>Have a n* day · U got this.</small></dd></div>
+      <div><dt>Brand</dt><dd>Nutrilite<br><small>암웨이 건강기능식품</small></dd></div>
+    </dl>
+    <div class="de-hero nd-hero"><button class="de-ph" type="button" data-nd-lb="wide" aria-label="n* by Nutrilite 포토존 전경 — Have a n* day 조명 월과 대형 제품 패키지 크게 보기"><img src="assets/nday/wide.webp" alt="n* by Nutrilite 포토존 전경 — Have a n* day 조명 월과 대형 제품 패키지" loading="lazy" decoding="async"></button></div>
+  </div></div>
+
+  <section class="de-sec"><div class="wrap"><div class="c">
+    <div class="de-h"><span class="de-no">01 — Colorful Line-up</span><h3>제품마다 하나의 색,<br>하나의 말투</h3><p>젊은 소비자가 한눈에 고르고 기억할 수 있도록 제품마다 그린·레드·민트·옐로·퍼플·오렌지·블루·브라운의 단색을 주고, 손글씨 같은 한글 카피로 효능을 친구에게 말하듯 적었습니다. 하단의 흰 띠와 n* 로고, "U got this." 말풍선은 모든 패키지에 같은 자리에 두어 하나의 브랜드로 묶었습니다.</p></div>
+    <div class="sp2-g"><button class="de-ph" type="button" data-nd-lb="front" aria-label="정면에서 본 포토존 — 컬러별 대형 패키지와 n* 입체 로고 크게 보기"><img src="assets/nday/front.webp" alt="정면에서 본 포토존 — 컬러별 대형 패키지와 n* 입체 로고" loading="lazy" decoding="async"></button><button class="de-ph" type="button" data-nd-lb="corner" aria-label="대형 패키지 박스와 n* 입체 로고 — 젤리·티·샷 제품군 크게 보기"><img src="assets/nday/corner.webp" alt="대형 패키지 박스와 n* 입체 로고 — 젤리·티·샷 제품군" loading="lazy" decoding="async"></button></div>
+  </div></div></section>
+
+  <section class="de-sec de-alt"><div class="wrap"><div class="c">
+    <div class="de-h"><span class="de-no">02 — Giant Packages</span><h3>실제 패키지를<br>그대로 키우다</h3><p>대형 박스의 옆면까지 섭취 방법, 주의사항, 바코드를 실제 패키지처럼 넣어, 멀리서는 컬러 블록으로, 가까이 다가가면 진짜 제품 상자로 읽히게 했습니다. 가운데 조명 아래 n* 입체 로고를 두어 사진을 찍는 포토존이 되도록 연출했습니다.</p></div>
+    <div class="nd-side"><button class="de-ph" type="button" data-nd-lb="side" aria-label="박스 측면 — 실제 패키지처럼 넣은 섭취 방법·주의사항·바코드 크게 보기"><img src="assets/nday/side.webp" alt="박스 측면 — 실제 패키지처럼 넣은 섭취 방법·주의사항·바코드" loading="lazy" decoding="async"></button></div>
+  </div></div></section>
+
+  <div class="wrap"><div class="c">
+    <div class="pg-end"><span>n* by Nutrilite — Amway Korea</span><button class="link" type="button" data-close>메인으로 돌아가기 ↗</button></div>
   </div></div>
 </div>
 <div class="case page" id="pg-greyd" role="dialog" aria-modal="true" aria-labelledby="pgy-title" hidden>
@@ -6051,7 +6086,10 @@ const WORKS=[
    kr:'앳모스피어 공기청정기 브랜드의 웨어러블 전동 미세먼지 마스크 — 신제품 기획과 3D 디자인', role:'신제품 기획 · 산업디자이너', client:'한국암웨이', tools:'Rhino',
    kpis:[], ch:'', ap:'', out:''},
   {title:'Artistry Spatula', page:'spatula', img:'assets/spatula/thumb.webp', sub:'한국암웨이', tag:'Industrial · Beauty Accessory', period:'', cat:['product'], scene:3,
-   kr:'아티스트리 마스크팩과 함께 쓰는 물방울형 스파출라 — 직접 만든 시제품으로 얼굴 테스트', role:'제품 디자인', client:'한국암웨이 · Artistry', tools:'Industrial Design',
+   kr:'아티스트리 마스크팩과 함께 쓰는 물방울형 스파출라 — 3D 프린팅·도금 시제품으로 얼굴 테스트', role:'제품 디자인', client:'한국암웨이 · Artistry', tools:'Industrial Design',
+   kpis:[], ch:'', ap:'', out:''},
+  {title:'n* by Nutrilite', page:'nday', img:'assets/nday/thumb.webp', sub:'한국암웨이', tag:'Brand · Spatial Graphics', period:'', cat:['brand'], scene:3,
+   kr:'10~20대를 겨냥한 뉴트리라이트 신규 건강기능식품 브랜드 — 컬러 패키지와 Have a n* day 포토존', role:'브랜드 공간 그래픽', client:'한국암웨이 · Nutrilite', tools:'Brand · Spatial Graphics',
    kpis:[], ch:'', ap:'', out:''},
   {title:'Amway Product Design', sub:'한국암웨이', tag:'Industrial', period:'2018.03 — 2020.03', cat:['product'], scene:8,
    kr:'뷰티·웰니스 브랜드 신제품 산업디자인', role:'산업디자이너, R&D 아시아 이노베이션센터', client:'아티스트리 · 앳모스피어 · 뉴트리라이트', tools:'제품 기획 · 시제품 · 패키지',
@@ -6071,7 +6109,7 @@ const JOURNEY=[
    pts:['AI 뉴스 대시보드(리서치 시간 약 80%↓)와 사내 AI 콘텐츠 플랫폼 KAON Content Agent 기획·구축·운영','그룹 캐릭터 IP 가온 프렌즈 5종 기획·디자인, 저작권 5건 등록','CI·BI 4건 개발·리뉴얼, IBC·MWC·BBWF 글로벌 전시 6회 이상 총괄','LinkedIn·YouTube·Facebook·X 공식 채널 콘텐츠 기획·운영']},
   {co:'이공이공 (Egongegong)', grp:'ft', logo:'assets/logos/egong.png?v=2', dark:1, full:1, date:'2021.01 — 2021.09 · 9개월', role:'마케팅본부 리브랜딩팀 · 리브랜딩 디자이너 (초기 멤버)', tags:['E-commerce','Localization'], w:21,
    pts:['국내 브랜드 약 10개사 아마존 북미 입점용 디자인','이미지 A/B 개선으로 CTR 약 15%·CVR 약 10% 향상','제품 콘셉트 촬영 기획·디렉팅, 프리랜서 디자이너 관리']},
-  {co:'한국암웨이 (Amway Korea)', grp:'ft', logo:'assets/logos/amway.png', wide:1, date:'2018.03 — 2020.03 · 2년', role:'R&D 아시아 이노베이션센터 · 산업디자이너', tags:['Industrial','Package'], w:26, page:'amway',
+  {co:'한국암웨이 (Amway Korea)', grp:'ft', logo:'assets/logos/amway.png', wide:1, date:'2018.03 — 2020.03 · 2년', role:'R&D 아시아 이노베이션센터 · 산업디자이너', tags:['Industrial','Package'], w:27, page:'amway',
    pts:['아티스트리·앳모스피어 신제품 기획·디자인·개발','스마트 디퓨저 디자인권 등록 (제30-1007738호)','오픈 이노베이션 컨셉 3건 채택, 자재·패키징 원가 약 5% 절감']},
   {co:'LinkFit', grp:'fl', logo:'assets/logos/linkfit.png?v=2', dark:1, date:'2025.03 — · Side Project', role:'사이드 프로젝트 · 프로덕트 디자이너 & 서비스 기획자', tags:['Product','Planning'], w:19, page:'linkfit', imgs:['assets/linkfit/app/04.webp','assets/linkfit/app/13.webp','assets/linkfit/app/20.webp'],
    pts:['시간 단위 헬스장 예약 앱의 서비스 플로우 설계와 화면기획서 작성, UIUX 디자인','결제 조회·환불 권한을 분리한 파트너 어드민 대시보드 설계','BI·앱 디자인 시스템, 랜딩페이지, GA4·UTM 성과 측정 체계']},
@@ -6090,7 +6128,7 @@ const DISC={'KAON News Dashboard':['AI Platform','ai'],'KAON Content Agent':['AI
  'KAON Friends 2027 Calendar':['Graphic Design','graphic'],'KAON 2026 Corporate Calendar':['Graphic Design','graphic'],'KAON Global Exhibitions':['Exhibition Design','graphic'],'SCTE 2026 · KAON BROADBAND':['Exhibition Design','graphic'],'KAON ROBOTICS Leaflets':['Editorial Design','graphic'],'KAON Welcome Board':['Motion · Signage','content'],'KAON SPORTS DAY 2026':['Event Design','graphic'],"2026 New Year's Address":['Editorial Design','graphic'],'KAON GROUP CI':['Brand Identity','brand'],'KAON AI':['Brand Identity','brand'],
  'KAON Stationery':['Brand Identity','brand'],'K-FutureTech Branding':['Brand Identity','brand'],'dk. Personal Identity':['Brand Identity','brand'],
  'LinkFit':['Platform · App','platform'],'greyd':['Platform · App','platform'],'Amazon Localization':['E-commerce','content'],
- 'Artistry Derma Eye':['Product Design','product'],'Plutonium':['Product Design','product'],'Atmosphere Air Mask':['Product Design','product'],'Artistry Spatula':['Product Design','product'],
+ 'Artistry Derma Eye':['Product Design','product'],'Plutonium':['Product Design','product'],'Atmosphere Air Mask':['Product Design','product'],'Artistry Spatula':['Product Design','product'],'n* by Nutrilite':['Brand Experience','brand'],
  'Amway Product Design':['Product Design','product'],'KAON Social Channels':['Content · SNS','content'],'The Garage Archive':['Brand Identity','brand']};
 const discChip=w=>{const d=DISC[w.title]; return d?`<span class="disc" style="--dc:${DISC_C[d[1]]}">${d[0]}</span>`:'';};
 
@@ -6371,7 +6409,7 @@ document.getElementById('c-rel').addEventListener('click',e=>{ e.preventDefault(
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!caseEl.hidden) closeCase();});
 
 /* ---------- 서브 페이지 (#university, #internship) ---------- */
-const PAGES={university:document.getElementById('pg-university'),internship:document.getElementById('pg-internship'),linkfit:document.getElementById('pg-linkfit'),windmate:document.getElementById('pg-windmate'),panastove:document.getElementById('pg-panastove'),kfuturetech:document.getElementById('pg-kfuturetech'),human:document.getElementById('pg-human'),magus:document.getElementById('pg-magus'),jandi:document.getElementById('pg-jandi'),kaonci:document.getElementById('pg-kaonci'),kf3d:document.getElementById('pg-kf3d'),dklogo:document.getElementById('pg-dklogo'),keycap:document.getElementById('pg-keycap'),agent:document.getElementById('pg-agent'),dermaeye:document.getElementById('pg-dermaeye'),plutonium:document.getElementById('pg-plutonium'),amway:document.getElementById('pg-amway'),airmask:document.getElementById('pg-airmask'),kaonsns:document.getElementById('pg-kaonsns'),greyd:document.getElementById('pg-greyd'),garage:document.getElementById('pg-garage'),ibc:document.getElementById('pg-ibc'),calendar:document.getElementById('pg-calendar'),robo:document.getElementById('pg-robo'),scte:document.getElementById('pg-scte'),spatula:document.getElementById('pg-spatula'),sports:document.getElementById('pg-sports'),kaonai:document.getElementById('pg-kaonai'),newyear:document.getElementById('pg-newyear'),signage:document.getElementById('pg-signage'),cal26:document.getElementById('pg-cal26'),kaon:document.getElementById('pg-kaon'),stationery:document.getElementById('pg-stationery')};
+const PAGES={university:document.getElementById('pg-university'),internship:document.getElementById('pg-internship'),linkfit:document.getElementById('pg-linkfit'),windmate:document.getElementById('pg-windmate'),panastove:document.getElementById('pg-panastove'),kfuturetech:document.getElementById('pg-kfuturetech'),human:document.getElementById('pg-human'),magus:document.getElementById('pg-magus'),jandi:document.getElementById('pg-jandi'),kaonci:document.getElementById('pg-kaonci'),kf3d:document.getElementById('pg-kf3d'),dklogo:document.getElementById('pg-dklogo'),keycap:document.getElementById('pg-keycap'),agent:document.getElementById('pg-agent'),dermaeye:document.getElementById('pg-dermaeye'),plutonium:document.getElementById('pg-plutonium'),amway:document.getElementById('pg-amway'),airmask:document.getElementById('pg-airmask'),kaonsns:document.getElementById('pg-kaonsns'),greyd:document.getElementById('pg-greyd'),garage:document.getElementById('pg-garage'),ibc:document.getElementById('pg-ibc'),calendar:document.getElementById('pg-calendar'),robo:document.getElementById('pg-robo'),scte:document.getElementById('pg-scte'),spatula:document.getElementById('pg-spatula'),nday:document.getElementById('pg-nday'),sports:document.getElementById('pg-sports'),kaonai:document.getElementById('pg-kaonai'),newyear:document.getElementById('pg-newyear'),signage:document.getElementById('pg-signage'),cal26:document.getElementById('pg-cal26'),kaon:document.getElementById('pg-kaon'),stationery:document.getElementById('pg-stationery')};
 function goPage(k){ history.pushState({fromSite:true},'','#'+k); route(); }
 let pageReturn=null;
 function showPage(el){
@@ -6394,7 +6432,7 @@ function route(){
 }
 function leavePage(){ if(history.state&&history.state.fromSite){ history.back(); } else { history.replaceState(null,'',location.pathname+location.search+'#archive'); route(); } }
 document.addEventListener('click',e=>{
-  const a=e.target.closest('a[href="#university"],a[href="#internship"],a[href="#linkfit"],a[href="#windmate"],a[href="#panastove"],a[href="#kfuturetech"],a[href="#human"],a[href="#magus"],a[href="#jandi"],a[href="#kaonci"],a[href="#kaon"],a[href="#stationery"],a[href="#calendar"],a[href="#robo"],a[href="#scte"],a[href="#spatula"],a[href="#sports"],a[href="#kaonai"],a[href="#newyear"],a[href="#signage"],a[href="#cal26"],a[href="#ibc"],a[href="#keycap"],a[href="#agent"],a[href="#dermaeye"],a[href="#plutonium"],a[href="#amway"],a[href="#airmask"],a[href="#kaonsns"],a[href="#greyd"],a[href="#garage"],a[href="#dklogo"],a[href="#kf3d"]'); if(!a) return;
+  const a=e.target.closest('a[href="#university"],a[href="#internship"],a[href="#linkfit"],a[href="#windmate"],a[href="#panastove"],a[href="#kfuturetech"],a[href="#human"],a[href="#magus"],a[href="#jandi"],a[href="#kaonci"],a[href="#kaon"],a[href="#stationery"],a[href="#calendar"],a[href="#robo"],a[href="#scte"],a[href="#spatula"],a[href="#nday"],a[href="#sports"],a[href="#kaonai"],a[href="#newyear"],a[href="#signage"],a[href="#cal26"],a[href="#ibc"],a[href="#keycap"],a[href="#agent"],a[href="#dermaeye"],a[href="#plutonium"],a[href="#amway"],a[href="#airmask"],a[href="#kaonsns"],a[href="#greyd"],a[href="#garage"],a[href="#dklogo"],a[href="#kf3d"]'); if(!a) return;
   e.preventDefault(); history.pushState({fromSite:true},'',a.getAttribute('href')); route();
 });
 document.querySelectorAll('.page [data-close]').forEach(b=>b.addEventListener('click',leavePage));
@@ -6957,6 +6995,11 @@ addEventListener('keydown',e=>{ if(lb.hidden) return; if(e.key==='Escape'){e.sto
   const base=LB.length; E.forEach(e=>LB.push({src:e.src,alt:e.alt,cap:e.cap,g:e.g}));
   pg.querySelectorAll('[data-sp2-lb]').forEach(b=>b.addEventListener('click',()=>{ const k=E.findIndex(e=>e.k===b.dataset.sp2Lb); if(k>=0) lbOpen(base+k); }));
 })();
+(()=>{ const pg=document.getElementById('pg-nday'); if(!pg) return; const E=[{"k": "wide", "src": "assets/nday/wide.webp", "alt": "n* by Nutrilite 포토존 전경 — Have a n* day 조명 월과 대형 제품 패키지", "cap": "n* by Nutrilite — Photo Zone", "g": "nday"}, {"k": "front", "src": "assets/nday/front.webp", "alt": "정면에서 본 포토존 — 컬러별 대형 패키지와 n* 입체 로고", "cap": "n* by Nutrilite — Front", "g": "nday"}, {"k": "corner", "src": "assets/nday/corner.webp", "alt": "대형 패키지 박스와 n* 입체 로고 — 젤리·티·샷 제품군", "cap": "n* by Nutrilite — Package Boxes", "g": "nday"}, {"k": "side", "src": "assets/nday/side.webp", "alt": "박스 측면 — 실제 패키지처럼 넣은 섭취 방법·주의사항·바코드", "cap": "n* by Nutrilite — Box Side Detail", "g": "nday"}];
+  const base=LB.length; E.forEach(e=>LB.push({src:e.src,alt:e.alt,cap:e.cap,g:e.g}));
+  pg.querySelectorAll('[data-nd-lb]').forEach(b=>b.addEventListener('click',()=>{ const k=E.findIndex(e=>e.k===b.dataset.ndLb); if(k>=0) lbOpen(base+k); }));
+})();
+
 
 (()=>{ const pg=document.getElementById('pg-sports'); if(!pg) return; const E=[{"k": "kv-a", "src": "assets/sports/kv-a.webp", "alt": "2026 KAON SPORTS DAY 포스터 — Connect & Play", "cap": "KAON SPORTS DAY 2026 — Key Visual · Poster", "g": "sports"}, {"k": "kv-v", "src": "assets/sports/kv-v.webp", "alt": "2026 KAON SPORTS DAY 세로형 키비주얼 — 25주년 로고", "cap": "KAON SPORTS DAY 2026 — Key Visual · Vertical (25th Anniversary)", "g": "sports"}, {"k": "photowall", "src": "assets/sports/photowall.webp", "alt": "KAON SPORTS DAY 포토월 일러스트", "cap": "KAON SPORTS DAY 2026 — Photo Wall", "g": "sports"}, {"k": "pk-king", "src": "assets/sports/pk-king.webp", "alt": "팀 KING 응원 피켓", "cap": "KAON SPORTS DAY 2026 — Team Picket · KING", "g": "sports"}, {"k": "pk-ace", "src": "assets/sports/pk-ace.webp", "alt": "팀 ACE 응원 피켓", "cap": "KAON SPORTS DAY 2026 — Team Picket · ACE", "g": "sports"}, {"k": "pk-nice", "src": "assets/sports/pk-nice.webp", "alt": "팀 NICE 응원 피켓", "cap": "KAON SPORTS DAY 2026 — Team Picket · NICE", "g": "sports"}, {"k": "pk-one", "src": "assets/sports/pk-one.webp", "alt": "팀 ONE 응원 피켓", "cap": "KAON SPORTS DAY 2026 — Team Picket · ONE", "g": "sports"}, {"k": "ft-tteok", "src": "assets/sports/ft-tteok.webp", "alt": "푸드트럭 메뉴판 — 떡볶이 · 순대 · 튀김", "cap": "KAON SPORTS DAY 2026 — Food Truck Menu · 떡순튀", "g": "sports"}, {"k": "ft-dak", "src": "assets/sports/ft-dak.webp", "alt": "푸드트럭 메뉴판 — 닭강정", "cap": "KAON SPORTS DAY 2026 — Food Truck Menu · 닭강정", "g": "sports"}, {"k": "ft-skewer", "src": "assets/sports/ft-skewer.webp", "alt": "푸드트럭 메뉴판 — 닭꼬치", "cap": "KAON SPORTS DAY 2026 — Food Truck Menu · 닭꼬치", "g": "sports"}, {"k": "ft-tako", "src": "assets/sports/ft-tako.webp", "alt": "푸드트럭 메뉴판 — 타코야끼 · 치즈갈릭감자튀김", "cap": "KAON SPORTS DAY 2026 — Food Truck Menu · 타코야끼 · 치즈갈릭감튀", "g": "sports"}, {"k": "ft-drink", "src": "assets/sports/ft-drink.webp", "alt": "푸드트럭 메뉴판 — 아메리카노 · 카페라떼 · 딸기라떼 · 에이드", "cap": "KAON SPORTS DAY 2026 — Food Truck Menu · 음료", "g": "sports"}, {"k": "ft-chop2", "src": "assets/sports/ft-chop2.webp", "alt": "푸드트럭 클로즈업 패널 — 젓가락으로 집은 순대", "cap": "KAON SPORTS DAY 2026 — Food Truck Panel · 순대 한 입", "g": "sports"}, {"k": "ft-chop", "src": "assets/sports/ft-chop.webp", "alt": "푸드트럭 클로즈업 패널 — 젓가락으로 집은 닭강정", "cap": "KAON SPORTS DAY 2026 — Food Truck Panel · 닭강정 한 입", "g": "sports"}, {"k": "ft-chop3", "src": "assets/sports/ft-chop3.webp", "alt": "푸드트럭 클로즈업 패널 — 젓가락으로 집은 타코야끼", "cap": "KAON SPORTS DAY 2026 — Food Truck Panel · 타코야끼 한 입", "g": "sports"}, {"k": "ft-cup", "src": "assets/sports/ft-cup.webp", "alt": "푸드트럭 클로즈업 패널 — KAON 심볼 컵의 딸기 음료", "cap": "KAON SPORTS DAY 2026 — Food Truck Panel · 딸기 음료", "g": "sports"}, {"k": "banner", "src": "assets/sports/banner.webp", "alt": "2026 KAON SPORTS DAY 현수막", "cap": "KAON SPORTS DAY 2026 — Banner · CONNECT & PLAY", "g": "sports"}];
   const base=LB.length; E.forEach(e=>LB.push({src:e.src,alt:e.alt,cap:e.cap,g:e.g}));
