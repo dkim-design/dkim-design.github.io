@@ -1398,6 +1398,16 @@ a.tl-card:hover{transform:translateY(-3px);box-shadow:0 0 0 1.5px #2F6BE0,0 26px
 #pg-nday .nd-hero{max-height:none!important}.nd-hero .de-ph{display:block}.nd-hero img{width:100%;height:auto;display:block}
 .nd-side{max-width:640px;margin-inline:auto}.nd-side .de-ph{display:block;border-radius:14px;overflow:hidden}.nd-side img{width:100%;height:auto;display:block}
 #pg-nday .sp2-g img{aspect-ratio:4/3}
+#pg-amazon .pg-title{font-size:clamp(46px,7.4vw,124px)}
+#pg-amazon .az-hero{max-height:none!important}
+.az-ms{list-style:none;margin:0;padding:0;display:grid;gap:clamp(28px,4vw,48px)}
+.az-m{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:center}
+.az-m:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}.az-m:nth-child(even) .de-ph{order:2}
+.az-m .de-ph{display:block;border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 24px 50px -34px rgba(0,0,0,.4)}
+.az-m .de-ph img{width:100%;height:auto;display:block}
+.az-tx{display:grid;gap:8px}.az-tx .n{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--brand)}
+.az-tx b{font-size:clamp(20px,2vw,28px);font-weight:600;letter-spacing:-.03em;line-height:1.15}.az-tx p{margin:0;font-size:14px;line-height:1.75;color:var(--ink-2)}
+@media (max-width:860px){ .az-m,.az-m:nth-child(even){grid-template-columns:minmax(0,1fr)} .az-m:nth-child(even) .de-ph{order:0} }
 .sn-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .sn-c{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 16px;align-items:center;padding:22px;border-radius:16px;background:#fff;box-shadow:0 0 0 1px var(--line);color:inherit;text-decoration:none;transition:transform .35s var(--ease),box-shadow .35s}
 a.sn-c:hover{transform:translateY(-3px);box-shadow:0 0 0 1.5px var(--brand),0 24px 44px -28px rgba(0,71,171,.4)}
@@ -5117,6 +5127,42 @@ go(0);})();
     <div class="pg-end"><span>n* by Nutrilite — Amway Korea</span><button class="link" type="button" data-close>메인으로 돌아가기 ↗</button></div>
   </div></div>
 </div>
+<div class="case page" id="pg-amazon" role="dialog" aria-modal="true" aria-labelledby="paz-title" hidden>
+  <div class="case-top wrap"><div class="c"><span class="label">Project — 이공이공 · Amazon Localization</span><button class="closeb" type="button" data-close>닫기 ✕</button></div></div>
+  <div class="wrap"><div class="c">
+    <header class="pg-head">
+      <h2 class="pg-title" id="paz-title">Amazon Localization</h2>
+      <div class="pg-meta"><span><b>2021.01 — 2021.09</b> · 이공이공</span><span>Amazon A+ Content · Detail Page · Brand Store</span><span>Featured — CarePod Humidifier</span></div>
+    </header>
+    <div class="pg-intro"><span class="label">About this project</span><p class="pg-lead">아마존 북미 진출 컨설팅 스타트업 <b>이공이공</b>에서 국내 브랜드 약 10개사의 영문 썸네일, 상세페이지(<b>A+ 콘텐츠</b>), 브랜드 스토어를 디자인했습니다. 클릭률과 구매전환율을 높이기 위해 이미지 A/B 개선을 진행했고, 제품 콘셉트 촬영도 기획·디렉팅했습니다. 이 페이지는 그중 필터리스 가습기 <b>CarePod</b>의 아마존 A+ 콘텐츠를 소개합니다.</p></div>
+    <dl class="ix-stats">
+      <div><dt>Brands</dt><dd>~10개사<br><small>아마존 북미 입점 지원</small></dd></div>
+      <div><dt>CTR</dt><dd>15%↑<br><small>이미지 A/B 개선</small></dd></div>
+      <div><dt>CVR</dt><dd>10%↑<br><small>이미지 A/B 개선</small></dd></div>
+      <div><dt>Featured</dt><dd>CarePod<br><small>A+ 모듈 5종 · 970×600</small></dd></div>
+    </dl>
+    <div class="de-hero az-hero"><img src="assets/amazon/cp-hero.webp" alt="CarePod 아마존 A+ 콘텐츠 — Open a New Era of Humidifier" decoding="async"></div>
+  </div></div>
+
+  <section class="de-sec"><div class="wrap"><div class="c">
+    <div class="de-h"><span class="de-no">01 — A+ Content Flow</span><h3>스크롤 순서대로<br>설득하는 상세페이지</h3><p>아마존 상세페이지를 내려가는 순서에 맞춰 첫인상 → 브랜드 신뢰 → 구조 → 사용성 → 기술로 정보를 쌓았습니다. 모든 모듈을 같은 그레이 톤과 화이트 제품 사진, 굵은 영문 헤드라인으로 통일해 하나의 흐름으로 읽히게 했습니다.</p></div>
+    <ol class="az-ms"><li class="az-m"><button class="de-ph" type="button" data-az-lb="cp-hero" aria-label="Open a New Era of Humidifier 모듈 크게 보기"><img src="assets/amazon/cp-hero.webp" alt="CarePod 아마존 A+ 콘텐츠 — Open a New Era of Humidifier" loading="lazy" decoding="async"></button><div class="az-tx"><span class="n">01 · Hero</span><b>Open a New Era of Humidifier</b><p>물줄기처럼 피어오르는 미스트와 투명한 수조를 한 장에 담아, 제품명과 "Made by Doctor"를 첫 화면에서 각인시켰습니다.</p></div></li><li class="az-m"><button class="de-ph" type="button" data-az-lb="cp-story" aria-label="Doctor on a Mission 모듈 크게 보기"><img src="assets/amazon/cp-story.webp" alt="CarePod 아마존 A+ 콘텐츠 — Doctor on a Mission" loading="lazy" decoding="async"></button><div class="az-tx"><span class="n">02 · Brand Story</span><b>Doctor on a Mission</b><p>현직 치과의사 대표가 위생 문제를 해결하려 만든 가습기라는 스토리를, 대표와 제품 라인업을 한 프레임에 세워 신뢰로 연결했습니다.</p></div></li><li class="az-m"><button class="de-ph" type="button" data-az-lb="cp-features" aria-label="Only 3 parts to clean 모듈 크게 보기"><img src="assets/amazon/cp-features.webp" alt="CarePod 아마존 A+ 콘텐츠 — Only 3 parts to clean" loading="lazy" decoding="async"></button><div class="az-tx"><span class="n">03 · Key Features</span><b>Only 3 parts to clean</b><p>분해 구조를 Body · Oscillator · Water Tank 세 부분으로 보여 주고, 핵심 기능 4가지를 원형 아이콘으로 정리했습니다.</p></div></li><li class="az-m"><button class="de-ph" type="button" data-az-lb="cp-easy" aria-label="Easy & Versatile 모듈 크게 보기"><img src="assets/amazon/cp-easy.webp" alt="CarePod 아마존 A+ 콘텐츠 — Easy & Versatile" loading="lazy" decoding="async"></button><div class="az-tx"><span class="n">04 · Usability</span><b>Easy & Versatile</b><p>뚜껑을 열어 바로 물을 채우는 사용 장면과, 상판 터치 버튼 3개의 기능(분무량·전원·타이머)을 콜아웃으로 풀었습니다.</p></div></li><li class="az-m"><button class="de-ph" type="button" data-az-lb="cp-osc" aria-label="Patented Oscillator 모듈 크게 보기"><img src="assets/amazon/cp-osc.webp" alt="CarePod 아마존 A+ 콘텐츠 — Patented Oscillator" loading="lazy" decoding="async"></button><div class="az-tx"><span class="n">05 · Technology</span><b>Patented Oscillator</b><p>특허 받은 진동자 구조와 2.5L 용량, Max Line 주의 사항을 나란히 비교해 사용 전 알아야 할 정보를 시각적으로 전달했습니다.</p></div></li></ol>
+  </div></div></section>
+
+  <section class="de-sec de-alt"><div class="wrap"><div class="c">
+    <div class="de-h"><span class="de-no">02 — Localization</span><h3>번역이 아니라<br>현지화</h3><p>한국어 상세페이지를 옮기는 대신, 북미 소비자가 가습기를 고를 때 가장 먼저 걱정하는 "세척과 위생"을 중심 메시지로 다시 세웠습니다.</p></div>
+    <ul class="sn-role">
+      <li><b>북미식 정보 위계</b>짧은 영문 헤드라인과 한두 줄 설명, 수치(80/150/240ml/h, 4/6/8 hours, 2.5L)를 앞세워 훑어보듯 읽는 아마존 고객에게 맞췄습니다.</li>
+      <li><b>신뢰의 근거</b>"Made by Doctor", iF Design Award, Patented Oscillator처럼 구매 결정을 돕는 근거를 모듈마다 하나씩 배치했습니다.</li>
+      <li><b>보여 주는 구조</b>분해 사진과 콜아웃으로 세척이 쉬운 구조를 글 대신 이미지로 증명했습니다.</li>
+      <li><b>A/B 개선</b>썸네일과 상세 이미지를 A/B로 개선해 CTR 약 15%, CVR 약 10% 상승으로 이어졌습니다(이공이공 전체 프로젝트 기준).</li>
+    </ul>
+  </div></div></section>
+
+  <div class="wrap"><div class="c">
+    <div class="pg-end"><span>Amazon Localization — 이공이공</span><button class="link" type="button" data-close>메인으로 돌아가기 ↗</button></div>
+  </div></div>
+</div>
 <div class="case page" id="pg-greyd" role="dialog" aria-modal="true" aria-labelledby="pgy-title" hidden>
   <div class="case-top wrap"><div class="c"><span class="label">Project — ARBAIM · Side Project</span><button class="closeb" type="button" data-close>닫기 ✕</button></div></div>
   <div class="wrap"><div class="c">
@@ -6080,7 +6126,7 @@ const WORKS=[
    ap:'저니맵과 경쟁 플랫폼 리서치를 바탕으로 핵심 기능의 서비스 플로우와 화면 설계를 주도하고, 플랫폼 브랜딩과 앱·웹사이트 UIUX를 설계했습니다.',
    out:'해당 기능의 특허 확보에 기획자로 참여했습니다. greyd_kr·greyd_global 채널을 운영하고 메타·구글 광고(월 약 100만원, ROAS 약 200%)를 집행했으며, 온·오프라인 홍보물과 행사 운영까지 맡았습니다.',
    yt:['xqE960gikxo','ARBAIM (greyd) 회사소개 영상']},
-  {title:'Amazon Localization', sub:'이공이공', tag:'E-commerce', period:'2021.01 — 2021.09', cat:['content'], scene:7,
+  {title:'Amazon Localization', page:'amazon', img:'assets/amazon/thumb.webp', sub:'이공이공', tag:'E-commerce · Amazon A+', period:'2021.01 — 2021.09', cat:['content'], scene:7,
    kr:'국내 브랜드의 아마존 북미 현지화 디자인', role:'리브랜딩 디자이너 (초기 멤버)', client:'국내 브랜드 약 10개사', tools:'Photoshop, Illustrator',
    kpis:[['~10개사','아마존 북미 입점 지원 브랜드'],['15%↑','CTR (이미지 A/B 개선)'],['10%↑','CVR (이미지 A/B 개선)']],
    ch:'아마존 북미 진출 컨설팅 스타트업에서 국내 브랜드의 현지화 디자인을 맡았습니다.',
@@ -6117,7 +6163,7 @@ const WORKS=[
 const JOURNEY=[
   {co:'가온그룹 (KAON GROUP)', grp:'ft', page:'kaon', logo:'assets/logos/kaon.png', wide:1, date:'2021.09 — 현재 · 5년 2개월', role:'Corporate실 마케팅팀 매니저 / Visual Contents Designer', tags:['AI Workflow','Brand · IP'], w:0,
    pts:['AI 뉴스 대시보드(리서치 시간 약 80%↓)와 사내 AI 콘텐츠 플랫폼 KAON Content Agent 기획·구축·운영','그룹 캐릭터 IP 가온 프렌즈 5종 기획·디자인, 저작권 5건 등록','CI·BI 4건 개발·리뉴얼, IBC·MWC·BBWF 글로벌 전시 6회 이상 총괄','LinkedIn·YouTube·Facebook·X 공식 채널 콘텐츠 기획·운영']},
-  {co:'이공이공 (Egongegong)', grp:'ft', logo:'assets/logos/egong.png?v=2', dark:1, full:1, date:'2021.01 — 2021.09 · 9개월', role:'마케팅본부 리브랜딩팀 · 리브랜딩 디자이너 (초기 멤버)', tags:['E-commerce','Localization'], w:21,
+  {co:'이공이공 (Egongegong)', grp:'ft', logo:'assets/logos/egong.png?v=2', dark:1, full:1, page:'amazon', date:'2021.01 — 2021.09 · 9개월', role:'마케팅본부 리브랜딩팀 · 리브랜딩 디자이너 (초기 멤버)', tags:['E-commerce','Localization'], w:21,
    pts:['국내 브랜드 약 10개사 아마존 북미 입점용 디자인','이미지 A/B 개선으로 CTR 약 15%·CVR 약 10% 향상','제품 콘셉트 촬영 기획·디렉팅, 프리랜서 디자이너 관리']},
   {co:'한국암웨이 (Amway Korea)', grp:'ft', logo:'assets/logos/amway.png', wide:1, date:'2018.03 — 2020.03 · 2년', role:'R&D 아시아 이노베이션센터 · 산업디자이너', tags:['Industrial','Package'], w:27, page:'amway',
    pts:['아티스트리·앳모스피어 신제품 기획·디자인·개발','스마트 디퓨저 디자인권 등록 (제30-1007738호)','오픈 이노베이션 컨셉 3건 채택, 자재·패키징 원가 약 5% 절감']},
@@ -6167,7 +6213,7 @@ JOURNEY.forEach((j,i)=>{
     <div class="jpanel" id="${pid}" role="region" aria-labelledby="jb${i}"><div><div class="jin">
       ${j.imgs?`<div class="jthumbs">${j.imgs.map(k=>`<div class="t"><img src="${IMGS[k]||k}" alt="" style="width:100%;height:100%;object-fit:cover;filter:grayscale(1)"></div>`).join('')}</div>`:'<span class="jspacer" aria-hidden="true"></span>'}
       <ul class="jpts">${j.pts.map(p=>`<li>${p}</li>`).join('')}</ul>
-      ${j.page?`<a class="arrow-btn" href="#${j.page}" aria-label="${({internship:'인턴 작업 페이지 보기',university:'Pratt 작품 페이지 보기',linkfit:'링크핏 프로젝트 페이지 보기',kfuturetech:'K-FutureTech 브랜딩 페이지 보기',kaonci:'KAON 통합 CI 페이지 보기',kaon:'가온그룹 프로젝트 모아보기',dermaeye:'아티스트리 더마 아이 프로젝트 보기',amway:'한국암웨이 프로젝트 모아보기',greyd:'greyd 프로젝트 페이지 보기'})[j.page]}">${ARROW}</a>`:j.w===null?'<span></span>':`<button class="arrow-btn" type="button" data-open="${j.w}" aria-label="${WORKS[j.w].title} 프로젝트 보기">${ARROW}</button>`}
+      ${j.page?`<a class="arrow-btn" href="#${j.page}" aria-label="${({internship:'인턴 작업 페이지 보기',university:'Pratt 작품 페이지 보기',linkfit:'링크핏 프로젝트 페이지 보기',kfuturetech:'K-FutureTech 브랜딩 페이지 보기',kaonci:'KAON 통합 CI 페이지 보기',kaon:'가온그룹 프로젝트 모아보기',dermaeye:'아티스트리 더마 아이 프로젝트 보기',amway:'한국암웨이 프로젝트 모아보기',greyd:'greyd 프로젝트 페이지 보기',amazon:'Amazon Localization 프로젝트 페이지 보기'})[j.page]}">${ARROW}</a>`:j.w===null?'<span></span>':`<button class="arrow-btn" type="button" data-open="${j.w}" aria-label="${WORKS[j.w].title} 프로젝트 보기">${ARROW}</button>`}
     </div></div></div>`;
   jl.appendChild(row);
   row.querySelectorAll('.t canvas').forEach((c,k)=>addArt(c,'scene',SCENES[k]));
@@ -6419,7 +6465,7 @@ document.getElementById('c-rel').addEventListener('click',e=>{ e.preventDefault(
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!caseEl.hidden) closeCase();});
 
 /* ---------- 서브 페이지 (#university, #internship) ---------- */
-const PAGES={university:document.getElementById('pg-university'),internship:document.getElementById('pg-internship'),linkfit:document.getElementById('pg-linkfit'),windmate:document.getElementById('pg-windmate'),panastove:document.getElementById('pg-panastove'),kfuturetech:document.getElementById('pg-kfuturetech'),human:document.getElementById('pg-human'),magus:document.getElementById('pg-magus'),jandi:document.getElementById('pg-jandi'),kaonci:document.getElementById('pg-kaonci'),kf3d:document.getElementById('pg-kf3d'),dklogo:document.getElementById('pg-dklogo'),keycap:document.getElementById('pg-keycap'),agent:document.getElementById('pg-agent'),dermaeye:document.getElementById('pg-dermaeye'),plutonium:document.getElementById('pg-plutonium'),amway:document.getElementById('pg-amway'),airmask:document.getElementById('pg-airmask'),kaonsns:document.getElementById('pg-kaonsns'),greyd:document.getElementById('pg-greyd'),garage:document.getElementById('pg-garage'),ibc:document.getElementById('pg-ibc'),calendar:document.getElementById('pg-calendar'),robo:document.getElementById('pg-robo'),scte:document.getElementById('pg-scte'),spatula:document.getElementById('pg-spatula'),nday:document.getElementById('pg-nday'),sports:document.getElementById('pg-sports'),kaonai:document.getElementById('pg-kaonai'),newyear:document.getElementById('pg-newyear'),signage:document.getElementById('pg-signage'),cal26:document.getElementById('pg-cal26'),kaon:document.getElementById('pg-kaon'),stationery:document.getElementById('pg-stationery')};
+const PAGES={university:document.getElementById('pg-university'),internship:document.getElementById('pg-internship'),linkfit:document.getElementById('pg-linkfit'),windmate:document.getElementById('pg-windmate'),panastove:document.getElementById('pg-panastove'),kfuturetech:document.getElementById('pg-kfuturetech'),human:document.getElementById('pg-human'),magus:document.getElementById('pg-magus'),jandi:document.getElementById('pg-jandi'),kaonci:document.getElementById('pg-kaonci'),kf3d:document.getElementById('pg-kf3d'),dklogo:document.getElementById('pg-dklogo'),keycap:document.getElementById('pg-keycap'),agent:document.getElementById('pg-agent'),dermaeye:document.getElementById('pg-dermaeye'),plutonium:document.getElementById('pg-plutonium'),amway:document.getElementById('pg-amway'),airmask:document.getElementById('pg-airmask'),kaonsns:document.getElementById('pg-kaonsns'),greyd:document.getElementById('pg-greyd'),garage:document.getElementById('pg-garage'),ibc:document.getElementById('pg-ibc'),calendar:document.getElementById('pg-calendar'),robo:document.getElementById('pg-robo'),scte:document.getElementById('pg-scte'),spatula:document.getElementById('pg-spatula'),nday:document.getElementById('pg-nday'),amazon:document.getElementById('pg-amazon'),sports:document.getElementById('pg-sports'),kaonai:document.getElementById('pg-kaonai'),newyear:document.getElementById('pg-newyear'),signage:document.getElementById('pg-signage'),cal26:document.getElementById('pg-cal26'),kaon:document.getElementById('pg-kaon'),stationery:document.getElementById('pg-stationery')};
 function goPage(k){ history.pushState({fromSite:true},'','#'+k); route(); }
 let pageReturn=null;
 function showPage(el){
@@ -6442,7 +6488,7 @@ function route(){
 }
 function leavePage(){ if(history.state&&history.state.fromSite){ history.back(); } else { history.replaceState(null,'',location.pathname+location.search+'#archive'); route(); } }
 document.addEventListener('click',e=>{
-  const a=e.target.closest('a[href="#university"],a[href="#internship"],a[href="#linkfit"],a[href="#windmate"],a[href="#panastove"],a[href="#kfuturetech"],a[href="#human"],a[href="#magus"],a[href="#jandi"],a[href="#kaonci"],a[href="#kaon"],a[href="#stationery"],a[href="#calendar"],a[href="#robo"],a[href="#scte"],a[href="#spatula"],a[href="#nday"],a[href="#sports"],a[href="#kaonai"],a[href="#newyear"],a[href="#signage"],a[href="#cal26"],a[href="#ibc"],a[href="#keycap"],a[href="#agent"],a[href="#dermaeye"],a[href="#plutonium"],a[href="#amway"],a[href="#airmask"],a[href="#kaonsns"],a[href="#greyd"],a[href="#garage"],a[href="#dklogo"],a[href="#kf3d"]'); if(!a) return;
+  const a=e.target.closest('a[href="#university"],a[href="#internship"],a[href="#linkfit"],a[href="#windmate"],a[href="#panastove"],a[href="#kfuturetech"],a[href="#human"],a[href="#magus"],a[href="#jandi"],a[href="#kaonci"],a[href="#kaon"],a[href="#stationery"],a[href="#calendar"],a[href="#robo"],a[href="#scte"],a[href="#spatula"],a[href="#nday"],a[href="#amazon"],a[href="#sports"],a[href="#kaonai"],a[href="#newyear"],a[href="#signage"],a[href="#cal26"],a[href="#ibc"],a[href="#keycap"],a[href="#agent"],a[href="#dermaeye"],a[href="#plutonium"],a[href="#amway"],a[href="#airmask"],a[href="#kaonsns"],a[href="#greyd"],a[href="#garage"],a[href="#dklogo"],a[href="#kf3d"]'); if(!a) return;
   e.preventDefault(); history.pushState({fromSite:true},'',a.getAttribute('href')); route();
 });
 document.querySelectorAll('.page [data-close]').forEach(b=>b.addEventListener('click',leavePage));
@@ -7009,6 +7055,11 @@ addEventListener('keydown',e=>{ if(lb.hidden) return; if(e.key==='Escape'){e.sto
   const base=LB.length; E.forEach(e=>LB.push({src:e.src,alt:e.alt,cap:e.cap,g:e.g}));
   pg.querySelectorAll('[data-nd-lb]').forEach(b=>b.addEventListener('click',()=>{ const k=E.findIndex(e=>e.k===b.dataset.ndLb); if(k>=0) lbOpen(base+k); }));
 })();
+(()=>{ const pg=document.getElementById('pg-amazon'); if(!pg) return; const E=[{"k": "cp-hero", "src": "assets/amazon/cp-hero.webp", "alt": "CarePod 아마존 A+ 콘텐츠 — Open a New Era of Humidifier", "cap": "Amazon A+ · CarePod — 01 Hero", "g": "amazon"}, {"k": "cp-story", "src": "assets/amazon/cp-story.webp", "alt": "CarePod 아마존 A+ 콘텐츠 — Doctor on a Mission", "cap": "Amazon A+ · CarePod — 02 Brand Story", "g": "amazon"}, {"k": "cp-features", "src": "assets/amazon/cp-features.webp", "alt": "CarePod 아마존 A+ 콘텐츠 — Only 3 parts to clean", "cap": "Amazon A+ · CarePod — 03 Key Features", "g": "amazon"}, {"k": "cp-easy", "src": "assets/amazon/cp-easy.webp", "alt": "CarePod 아마존 A+ 콘텐츠 — Easy & Versatile", "cap": "Amazon A+ · CarePod — 04 Usability", "g": "amazon"}, {"k": "cp-osc", "src": "assets/amazon/cp-osc.webp", "alt": "CarePod 아마존 A+ 콘텐츠 — Patented Oscillator", "cap": "Amazon A+ · CarePod — 05 Technology", "g": "amazon"}];
+  const base=LB.length; E.forEach(e=>LB.push({src:e.src,alt:e.alt,cap:e.cap,g:e.g}));
+  pg.querySelectorAll('[data-az-lb]').forEach(b=>b.addEventListener('click',()=>{ const k=E.findIndex(e=>e.k===b.dataset.azLb); if(k>=0) lbOpen(base+k); }));
+})();
+
 
 
 (()=>{ const pg=document.getElementById('pg-sports'); if(!pg) return; const E=[{"k": "kv-a", "src": "assets/sports/kv-a.webp", "alt": "2026 KAON SPORTS DAY 포스터 — Connect & Play", "cap": "KAON SPORTS DAY 2026 — Key Visual · Poster", "g": "sports"}, {"k": "kv-v", "src": "assets/sports/kv-v.webp", "alt": "2026 KAON SPORTS DAY 세로형 키비주얼 — 25주년 로고", "cap": "KAON SPORTS DAY 2026 — Key Visual · Vertical (25th Anniversary)", "g": "sports"}, {"k": "photowall", "src": "assets/sports/photowall.webp", "alt": "KAON SPORTS DAY 포토월 일러스트", "cap": "KAON SPORTS DAY 2026 — Photo Wall", "g": "sports"}, {"k": "pk-king", "src": "assets/sports/pk-king.webp", "alt": "팀 KING 응원 피켓", "cap": "KAON SPORTS DAY 2026 — Team Picket · KING", "g": "sports"}, {"k": "pk-ace", "src": "assets/sports/pk-ace.webp", "alt": "팀 ACE 응원 피켓", "cap": "KAON SPORTS DAY 2026 — Team Picket · ACE", "g": "sports"}, {"k": "pk-nice", "src": "assets/sports/pk-nice.webp", "alt": "팀 NICE 응원 피켓", "cap": "KAON SPORTS DAY 2026 — Team Picket · NICE", "g": "sports"}, {"k": "pk-one", "src": "assets/sports/pk-one.webp", "alt": "팀 ONE 응원 피켓", "cap": "KAON SPORTS DAY 2026 — Team Picket · ONE", "g": "sports"}, {"k": "ft-tteok", "src": "assets/sports/ft-tteok.webp", "alt": "푸드트럭 메뉴판 — 떡볶이 · 순대 · 튀김", "cap": "KAON SPORTS DAY 2026 — Food Truck Menu · 떡순튀", "g": "sports"}, {"k": "ft-dak", "src": "assets/sports/ft-dak.webp", "alt": "푸드트럭 메뉴판 — 닭강정", "cap": "KAON SPORTS DAY 2026 — Food Truck Menu · 닭강정", "g": "sports"}, {"k": "ft-skewer", "src": "assets/sports/ft-skewer.webp", "alt": "푸드트럭 메뉴판 — 닭꼬치", "cap": "KAON SPORTS DAY 2026 — Food Truck Menu · 닭꼬치", "g": "sports"}, {"k": "ft-tako", "src": "assets/sports/ft-tako.webp", "alt": "푸드트럭 메뉴판 — 타코야끼 · 치즈갈릭감자튀김", "cap": "KAON SPORTS DAY 2026 — Food Truck Menu · 타코야끼 · 치즈갈릭감튀", "g": "sports"}, {"k": "ft-drink", "src": "assets/sports/ft-drink.webp", "alt": "푸드트럭 메뉴판 — 아메리카노 · 카페라떼 · 딸기라떼 · 에이드", "cap": "KAON SPORTS DAY 2026 — Food Truck Menu · 음료", "g": "sports"}, {"k": "ft-chop2", "src": "assets/sports/ft-chop2.webp", "alt": "푸드트럭 클로즈업 패널 — 젓가락으로 집은 순대", "cap": "KAON SPORTS DAY 2026 — Food Truck Panel · 순대 한 입", "g": "sports"}, {"k": "ft-chop", "src": "assets/sports/ft-chop.webp", "alt": "푸드트럭 클로즈업 패널 — 젓가락으로 집은 닭강정", "cap": "KAON SPORTS DAY 2026 — Food Truck Panel · 닭강정 한 입", "g": "sports"}, {"k": "ft-chop3", "src": "assets/sports/ft-chop3.webp", "alt": "푸드트럭 클로즈업 패널 — 젓가락으로 집은 타코야끼", "cap": "KAON SPORTS DAY 2026 — Food Truck Panel · 타코야끼 한 입", "g": "sports"}, {"k": "ft-cup", "src": "assets/sports/ft-cup.webp", "alt": "푸드트럭 클로즈업 패널 — KAON 심볼 컵의 딸기 음료", "cap": "KAON SPORTS DAY 2026 — Food Truck Panel · 딸기 음료", "g": "sports"}, {"k": "banner", "src": "assets/sports/banner.webp", "alt": "2026 KAON SPORTS DAY 현수막", "cap": "KAON SPORTS DAY 2026 — Banner · CONNECT & PLAY", "g": "sports"}];
