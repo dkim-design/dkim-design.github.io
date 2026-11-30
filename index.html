@@ -3549,7 +3549,7 @@ footer .c{padding-block:56px calc(40px + env(safe-area-inset-bottom,0px));displa
 const go=k=>{i=(k+F.length)%F.length;F.forEach((f,j)=>f.classList.toggle('on',j===i));B.forEach((b,j)=>{b.setAttribute('aria-selected',String(j===i));b.classList.remove('run');});n.textContent=String(i+1).padStart(2,'0');play();};
 const play=()=>{clearTimeout(t);B.forEach(b=>b.classList.remove('run'));if(!vis||hov)return;void B[i].offsetWidth;B[i].classList.add('run');t=setTimeout(()=>go(i+1),D);};
 B.forEach((b,j)=>b.addEventListener('click',()=>go(j)));
-r.addEventListener('pointerenter',()=>{hov=true;play();});r.addEventListener('pointerleave',()=>{hov=false;play();});
+F.forEach(f=>{f.style.cursor='pointer';f.addEventListener('click',()=>go(i+1));});
 new IntersectionObserver(es=>{vis=es[0].isIntersecting;play();},{threshold:.25}).observe(r);
 document.addEventListener('visibilitychange',()=>{vis=!document.hidden;play();});go(0);})();</script>
     </div>
