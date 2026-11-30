@@ -1384,8 +1384,10 @@ a.tl-card:hover{transform:translateY(-3px);box-shadow:0 0 0 1.5px #2F6BE0,0 26px
 #pg-spatula .pg-title{font-size:clamp(52px,8.4vw,140px)}
 #pg-spatula .sp2-hero{max-height:none!important;aspect-ratio:auto!important}.sp2-hero .de-ph{display:block;width:100%;aspect-ratio:4/3}.sp2-hero .de-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .sp2-g{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sp2-g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.sp2-g3 .de-ph{border-radius:14px;overflow:hidden}.sp2-g3 img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
 .sp2-g .de-ph{border-radius:14px;overflow:hidden}.sp2-g img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
-@media (max-width:760px){ .sp2-g{grid-template-columns:minmax(0,1fr)} }
+@media (max-width:760px){ .sp2-g,.sp2-g3{grid-template-columns:minmax(0,1fr)} }
 .sn-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .sn-c{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 16px;align-items:center;padding:22px;border-radius:16px;background:#fff;box-shadow:0 0 0 1px var(--line);color:inherit;text-decoration:none;transition:transform .35s var(--ease),box-shadow .35s}
 a.sn-c:hover{transform:translateY(-3px);box-shadow:0 0 0 1.5px var(--brand),0 24px 44px -28px rgba(0,71,171,.4)}
@@ -5052,18 +5054,18 @@ go(0);})();
       <h2 class="pg-title" id="psp2-title">Artistry Spatula</h2>
       <div class="pg-meta"><span><b>한국암웨이</b> · R&amp;D 아시아 이노베이션센터</span><span>Industrial Design · Beauty Accessory</span><span>Artistry · Cosmetic Spatula</span></div>
     </header>
-    <div class="pg-intro"><span class="label">About this project</span><p class="pg-lead">암웨이 화장품 브랜드 <b>아티스트리(Artistry)</b>의 크림·마스크 제품과 함께 쓰는 <b>화장품 스파출라</b>를 디자인했습니다. 한쪽은 크림을 덜어 내는 둥근 헤드, 다른 쪽은 얇게 펴 바르는 납작한 끝으로 나눈 물방울 형태에, 양 끝에는 아티스트리의 X 마크를, 허리에는 ARTISTRY 로고를 새겨 작은 도구에서도 브랜드가 읽히게 했습니다.</p></div>
+    <div class="pg-intro"><span class="label">About this project</span><p class="pg-lead">암웨이 화장품 브랜드 <b>아티스트리(Artistry)</b>의 <b>마스크팩 제품</b>과 함께 쓰는 <b>화장품 스파출라</b>를 디자인했습니다. 한쪽은 마스크 제형을 덜어 내는 둥근 헤드, 다른 쪽은 얼굴에 얇게 펴 바르는 납작한 끝으로 나눈 물방울 형태에, 양 끝에는 아티스트리의 X 마크를, 허리에는 ARTISTRY 로고를 새겼습니다. 시제품을 직접 만들어 <b>실제 얼굴에 발라 보며</b> 손에 쥐는 감각과 피부에 닿는 곡면을 검증했습니다.</p></div>
     <div class="de-hero sp2-hero"><button class="de-ph" type="button" data-sp2-lb="pair-b" aria-label="유광·무광 시제품을 나란히 놓은 모습 크게 보기"><img src="assets/spatula/thumb.webp" alt="유광·무광 시제품을 나란히 놓은 모습" loading="lazy" decoding="async"></button></div>
   </div></div>
 
   <section class="de-sec"><div class="wrap"><div class="c">
-    <div class="de-h"><span class="de-no">01 — Form</span><h3>덜고, 펴 바르는<br>하나의 곡선</h3><p>둥근 헤드로 용기 속 크림을 떠내고, 반대쪽 얇은 끝으로 피부에 펴 바르도록 두 기능을 하나의 흐르는 곡선으로 이었습니다. 가운데를 잘록하게 좁혀 손가락 사이에 자연스럽게 걸리고, 옆에서 보면 손끝을 따라 완만하게 휘어집니다.</p></div>
+    <div class="de-h"><span class="de-no">01 — Form</span><h3>덜고, 펴 바르는<br>하나의 곡선</h3><p>둥근 헤드로 용기 속 마스크 제형을 떠내고, 반대쪽 얇은 끝으로 얼굴에 펴 바르도록 두 기능을 하나의 흐르는 곡선으로 이었습니다. 가운데를 잘록하게 좁혀 손가락 사이에 자연스럽게 걸리고, 옆에서 보면 손끝을 따라 완만하게 휘어집니다.</p></div>
     <div class="sp2-g"><button class="de-ph" type="button" data-sp2-lb="hand-side" aria-label="유광 시제품을 손에 쥔 모습 — 측면 ARTISTRY 각인과 X 마크 크게 보기"><img src="assets/spatula/hand-side.webp" alt="유광 시제품을 손에 쥔 모습 — 측면 ARTISTRY 각인과 X 마크" loading="lazy" decoding="async"></button><button class="de-ph" type="button" data-sp2-lb="hand-curve" aria-label="유광 시제품 측면 — 손끝을 따라 휘어지는 곡선 크게 보기"><img src="assets/spatula/hand-curve.webp" alt="유광 시제품 측면 — 손끝을 따라 휘어지는 곡선" loading="lazy" decoding="async"></button></div>
   </div></div></section>
 
   <section class="de-sec de-alt"><div class="wrap"><div class="c">
-    <div class="de-h"><span class="de-no">02 — Prototype &amp; Finish</span><h3>유광과 무광,<br>두 가지 마감</h3><p>같은 형태를 거울 같은 유광 크롬과 결이 살아 있는 무광 메탈 두 가지로 시제품을 만들어, 손에 쥐었을 때의 인상과 X 마크·로고 각인이 어떻게 보이는지 비교했습니다. 이미지를 누르면 크게 볼 수 있습니다.</p></div>
-    <div class="sp2-g"><button class="de-ph" type="button" data-sp2-lb="pair-a" aria-label="유광과 무광 두 가지 마감 비교 크게 보기"><img src="assets/spatula/pair-a.webp" alt="유광과 무광 두 가지 마감 비교" loading="lazy" decoding="async"></button><button class="de-ph" type="button" data-sp2-lb="matte" aria-label="무광 시제품 — 양 끝에 Artistry X 마크를 새긴 물방울형 스파출라 크게 보기"><img src="assets/spatula/matte.webp" alt="무광 시제품 — 양 끝에 Artistry X 마크를 새긴 물방울형 스파출라" loading="lazy" decoding="async"></button></div>
+    <div class="de-h"><span class="de-no">02 — Prototype &amp; Finish</span><h3>직접 만들고,<br>얼굴에 발라 보다</h3><p>같은 형태를 거울 같은 유광 크롬과 결이 살아 있는 무광 메탈 두 가지로 직접 시제품을 만들었습니다. 손바닥 위에 올려 크기를 가늠하고, 실제로 얼굴에 마스크 제형을 펴 바르며 끝부분의 두께와 곡률, 피부에 닿는 감촉을 확인했습니다. 마감에 따라 X 마크와 로고 각인이 어떻게 보이는지도 함께 비교했습니다. 이미지를 누르면 크게 볼 수 있습니다.</p></div>
+    <div class="sp2-g"><button class="de-ph" type="button" data-sp2-lb="pair-a" aria-label="유광과 무광 두 가지 마감 비교 크게 보기"><img src="assets/spatula/pair-a.webp" alt="유광과 무광 두 가지 마감 비교" loading="lazy" decoding="async"></button><button class="de-ph" type="button" data-sp2-lb="matte" aria-label="무광 시제품 — 양 끝에 Artistry X 마크를 새긴 물방울형 스파출라 크게 보기"><img src="assets/spatula/matte.webp" alt="무광 시제품 — 양 끝에 Artistry X 마크를 새긴 물방울형 스파출라" loading="lazy" decoding="async"></button></div><div class="sp2-g3"><button class="de-ph" type="button" data-sp2-lb="palm" aria-label="손바닥 위의 무광·유광 시제품 — 실제 크기 확인 크게 보기"><img src="assets/spatula/palm.webp" alt="손바닥 위의 무광·유광 시제품 — 실제 크기 확인" loading="lazy" decoding="async"></button><button class="de-ph" type="button" data-sp2-lb="hold-matte" aria-label="무광 시제품을 손가락으로 쥔 모습 — 양 끝 X 마크 크게 보기"><img src="assets/spatula/hold-matte.webp" alt="무광 시제품을 손가락으로 쥔 모습 — 양 끝 X 마크" loading="lazy" decoding="async"></button><button class="de-ph" type="button" data-sp2-lb="hold-gloss" aria-label="유광 시제품을 손가락으로 쥔 모습 크게 보기"><img src="assets/spatula/hold-gloss.webp" alt="유광 시제품을 손가락으로 쥔 모습" loading="lazy" decoding="async"></button></div>
   </div></div></section>
 
   <div class="wrap"><div class="c">
@@ -6049,7 +6051,7 @@ const WORKS=[
    kr:'앳모스피어 공기청정기 브랜드의 웨어러블 전동 미세먼지 마스크 — 신제품 기획과 3D 디자인', role:'신제품 기획 · 산업디자이너', client:'한국암웨이', tools:'Rhino',
    kpis:[], ch:'', ap:'', out:''},
   {title:'Artistry Spatula', page:'spatula', img:'assets/spatula/thumb.webp', sub:'한국암웨이', tag:'Industrial · Beauty Accessory', period:'', cat:['product'], scene:3,
-   kr:'아티스트리 크림 제품과 함께 쓰는 물방울형 화장품 스파출라 — 유광·무광 시제품', role:'제품 디자인', client:'한국암웨이 · Artistry', tools:'Industrial Design',
+   kr:'아티스트리 마스크팩과 함께 쓰는 물방울형 스파출라 — 직접 만든 시제품으로 얼굴 테스트', role:'제품 디자인', client:'한국암웨이 · Artistry', tools:'Industrial Design',
    kpis:[], ch:'', ap:'', out:''},
   {title:'Amway Product Design', sub:'한국암웨이', tag:'Industrial', period:'2018.03 — 2020.03', cat:['product'], scene:8,
    kr:'뷰티·웰니스 브랜드 신제품 산업디자인', role:'산업디자이너, R&D 아시아 이노베이션센터', client:'아티스트리 · 앳모스피어 · 뉴트리라이트', tools:'제품 기획 · 시제품 · 패키지',
@@ -6951,7 +6953,7 @@ addEventListener('keydown',e=>{ if(lb.hidden) return; if(e.key==='Escape'){e.sto
   const base=LB.length; E.forEach(e=>LB.push({src:e.src,alt:e.alt,cap:e.cap,g:e.g}));
   pg.querySelectorAll('[data-sc-lb]').forEach(b=>b.addEventListener('click',()=>{ const k=E.findIndex(e=>e.k===b.dataset.scLb); if(k>=0) lbOpen(base+k); }));
 })();
-(()=>{ const pg=document.getElementById('pg-spatula'); if(!pg) return; const E=[{"k": "matte", "src": "assets/spatula/matte.webp", "alt": "무광 시제품 — 양 끝에 Artistry X 마크를 새긴 물방울형 스파출라", "cap": "Artistry Spatula — Prototype · Matte", "g": "spatula"}, {"k": "hand-side", "src": "assets/spatula/hand-side.webp", "alt": "유광 시제품을 손에 쥔 모습 — 측면 ARTISTRY 각인과 X 마크", "cap": "Artistry Spatula — In Hand · Side", "g": "spatula"}, {"k": "hand-curve", "src": "assets/spatula/hand-curve.webp", "alt": "유광 시제품 측면 — 손끝을 따라 휘어지는 곡선", "cap": "Artistry Spatula — In Hand · Curve", "g": "spatula"}, {"k": "pair-a", "src": "assets/spatula/pair-a.webp", "alt": "유광과 무광 두 가지 마감 비교", "cap": "Artistry Spatula — Finish Comparison", "g": "spatula"}, {"k": "pair-b", "src": "assets/spatula/pair-b.webp", "alt": "유광·무광 시제품을 나란히 놓은 모습", "cap": "Artistry Spatula — Finish Comparison · 2", "g": "spatula"}];
+(()=>{ const pg=document.getElementById('pg-spatula'); if(!pg) return; const E=[{"k": "matte", "src": "assets/spatula/matte.webp", "alt": "무광 시제품 — 양 끝에 Artistry X 마크를 새긴 물방울형 스파출라", "cap": "Artistry Spatula — Prototype · Matte", "g": "spatula"}, {"k": "hand-side", "src": "assets/spatula/hand-side.webp", "alt": "유광 시제품을 손에 쥔 모습 — 측면 ARTISTRY 각인과 X 마크", "cap": "Artistry Spatula — In Hand · Side", "g": "spatula"}, {"k": "hand-curve", "src": "assets/spatula/hand-curve.webp", "alt": "유광 시제품 측면 — 손끝을 따라 휘어지는 곡선", "cap": "Artistry Spatula — In Hand · Curve", "g": "spatula"}, {"k": "pair-a", "src": "assets/spatula/pair-a.webp", "alt": "유광과 무광 두 가지 마감 비교", "cap": "Artistry Spatula — Finish Comparison", "g": "spatula"}, {"k": "pair-b", "src": "assets/spatula/pair-b.webp", "alt": "유광·무광 시제품을 나란히 놓은 모습", "cap": "Artistry Spatula — Finish Comparison · 2", "g": "spatula"}, {"k": "palm", "src": "assets/spatula/palm.webp", "alt": "손바닥 위의 무광·유광 시제품 — 실제 크기 확인", "cap": "Artistry Spatula — Prototypes · In Palm", "g": "spatula"}, {"k": "hold-matte", "src": "assets/spatula/hold-matte.webp", "alt": "무광 시제품을 손가락으로 쥔 모습 — 양 끝 X 마크", "cap": "Artistry Spatula — Matte · Grip", "g": "spatula"}, {"k": "hold-gloss", "src": "assets/spatula/hold-gloss.webp", "alt": "유광 시제품을 손가락으로 쥔 모습", "cap": "Artistry Spatula — Gloss · Grip", "g": "spatula"}];
   const base=LB.length; E.forEach(e=>LB.push({src:e.src,alt:e.alt,cap:e.cap,g:e.g}));
   pg.querySelectorAll('[data-sp2-lb]').forEach(b=>b.addEventListener('click',()=>{ const k=E.findIndex(e=>e.k===b.dataset.sp2Lb); if(k>=0) lbOpen(base+k); }));
 })();
