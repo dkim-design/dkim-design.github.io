@@ -736,6 +736,24 @@ body.lb-open .cursor{background:#EDEDED}
 .lfm-ph:focus-visible{outline:2px solid #E5FE53;outline-offset:3px}
 .lfm .lf-lead{justify-self:start}
 @media (max-width:860px){ .lfm{grid-template-columns:minmax(0,1fr)} }
+
+.origin-collage.ocs{display:block;position:relative;aspect-ratio:4/3;max-height:min(74vh,640px);width:100%;margin-bottom:40px}
+.ocs .oc{position:absolute;inset:0;border-radius:6px;opacity:0;transition:opacity 1.1s ease;z-index:0}
+.ocs .oc.on{opacity:1;z-index:1}
+.ocs .oc img,.ocs .oc:hover img{transform:scale(1.03);filter:grayscale(1) contrast(1.04);transition:transform 6s linear,filter .8s}
+.ocs .oc.on img{transform:scale(1.1)}
+.ocs .oc-tag{left:16px;top:16px}
+.ocs-nav{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.ocs-nav button{all:unset;cursor:pointer;height:16px;display:flex;align-items:center}
+.ocs-nav i{display:block;position:relative;width:100%;height:2px;border-radius:2px;background:rgba(255,255,255,.4);overflow:hidden}
+.ocs-nav i::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left}
+.ocs-nav button[aria-selected=true] i::after{transform:scaleX(1)}
+.ocs-nav button.run i::after{transform:scaleX(0);animation:ocsRun 4.2s linear forwards}
+.ocs-nav button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@keyframes ocsRun{to{transform:scaleX(1)}}
+.ocs-n{position:absolute;right:16px;top:16px;z-index:2;font-size:11px;letter-spacing:.08em;color:var(--ink);background:rgba(248,248,248,.88);border-radius:999px;padding:4px 9px}
+.ocs-n b{font-weight:600}
+@media (prefers-reduced-motion:reduce){ .ocs .oc.on img{transform:scale(1.03)} .ocs .oc{transition:opacity .3s} }
 /* page titles — bolder (match home) */
 .pg-title{font-weight:600!important;letter-spacing:-.055em!important}
 .case h2,.pg-sub h3,.ix-title,.kr-title h3,.ag-h h3,.lf-mob-txt h4,.hp-why h4{font-weight:600!important;letter-spacing:-.04em!important}
@@ -3518,13 +3536,22 @@ footer .c{padding-block:56px calc(40px + env(safe-area-inset-bottom,0px));displa
         </dl>
         <a class="link" href="#university">Pratt 작품 보기 <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
       </div>
-      <div class="origin-collage">
-        <figure class="oc oc1"><img data-img="s3" alt="Pratt 스튜디오에서 동기들과 포스트잇으로 아이디어를 정리하는 모습"><span class="oc-tag">Ideation</span></figure>
+      <div class="origin-collage ocs" id="ocs" aria-roledescription="carousel" aria-label="Pratt 스튜디오 사진">
+        <figure class="oc oc1 on"><img data-img="s3" alt="Pratt 스튜디오에서 동기들과 포스트잇으로 아이디어를 정리하는 모습"><span class="oc-tag">Ideation</span></figure>
         <figure class="oc oc2"><img data-img="s2" alt="Science, Medicine, Interface로 분류한 리서치 벽"><span class="oc-tag">Research</span></figure>
         <figure class="oc oc3"><img data-img="s1" alt="디자인 기회를 매핑한 리서치 벽"><span class="oc-tag">Mapping</span></figure>
         <figure class="oc oc4"><img data-img="s4" alt="리서치 벽 앞에서 진행한 스튜디오 크리틱"><span class="oc-tag">Critique</span></figure>
+        <div class="ocs-nav" role="tablist" aria-label="사진 선택"><button type="button" role="tab" aria-selected="true" aria-label="1 Ideation"><i></i></button><button type="button" role="tab" aria-selected="false" aria-label="2 Research"><i></i></button><button type="button" role="tab" aria-selected="false" aria-label="3 Mapping"><i></i></button><button type="button" role="tab" aria-selected="false" aria-label="4 Critique"><i></i></button></div>
+        <span class="ocs-n" aria-hidden="true"><b>01</b> / 04</span>
         <span class="oc-cap">Industrial Design Studio — Pratt Institute</span>
       </div>
+      <script>(()=>{const r=document.getElementById('ocs');if(!r)return;const F=[...r.querySelectorAll('.oc')],B=[...r.querySelectorAll('.ocs-nav button')],n=r.querySelector('.ocs-n b'),D=4200;let i=0,t=null,vis=true,hov=false;
+const go=k=>{i=(k+F.length)%F.length;F.forEach((f,j)=>f.classList.toggle('on',j===i));B.forEach((b,j)=>{b.setAttribute('aria-selected',String(j===i));b.classList.remove('run');});n.textContent=String(i+1).padStart(2,'0');play();};
+const play=()=>{clearTimeout(t);B.forEach(b=>b.classList.remove('run'));if(!vis||hov)return;void B[i].offsetWidth;B[i].classList.add('run');t=setTimeout(()=>go(i+1),D);};
+B.forEach((b,j)=>b.addEventListener('click',()=>go(j)));
+r.addEventListener('pointerenter',()=>{hov=true;play();});r.addEventListener('pointerleave',()=>{hov=false;play();});
+new IntersectionObserver(es=>{vis=es[0].isIntersecting;play();},{threshold:.25}).observe(r);
+document.addEventListener('visibilitychange',()=>{vis=!document.hidden;play();});go(0);})();</script>
     </div>
   </section>
 
