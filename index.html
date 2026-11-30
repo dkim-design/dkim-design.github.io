@@ -2246,6 +2246,26 @@ a.sn-c:hover .sn-pv img{transform:scale(1.025)}
 .tm-ph span{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);text-align:center}
 .tm-empty{grid-column:1/-1;margin:0;padding:40px 0;text-align:center;font-size:14px;color:var(--ink-2)}
 @media (max-width:760px){ .tm-val,.tm-board{grid-template-columns:minmax(0,1fr)} }
+#lens{margin-top:clamp(64px,8vw,110px)}
+.ln{margin-top:28px;margin-inline:calc(50% - 50vw);padding:clamp(28px,4vw,48px) 0 clamp(20px,3vw,32px);background:#0F0F10;color:#EDEDED}
+.ln-track{display:flex;gap:clamp(14px,2vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-inline:max(16px,calc(50vw - 600px));cursor:grab}
+.ln-track::-webkit-scrollbar{display:none}
+.ln-c{margin:0;flex:0 0 min(70vw,760px);scroll-snap-align:center;display:grid;gap:14px}
+.ln-ph{all:unset;cursor:zoom-in;display:block;overflow:hidden;border-radius:4px;aspect-ratio:4/3;background:#1b1b1d}
+.ln-ph img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(.15);transition:transform 1.2s var(--ease),filter .8s}
+.ln-c:hover .ln-ph img{transform:scale(1.03);filter:none}
+.ln-c figcaption{display:grid;gap:3px}
+.ln-c figcaption span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8a8a90;font-variant-numeric:tabular-nums}
+.ln-c figcaption b{font-size:18px;font-weight:600;letter-spacing:-.02em}
+.ln-c figcaption small{font-size:13px;color:#9a9aa0}
+.ln-ctl{display:flex;align-items:center;gap:14px;max-width:1200px;margin:22px auto 0;padding-inline:16px}
+.ln-n{font-size:12px;color:#8a8a90;font-variant-numeric:tabular-nums}.ln-n b{color:#fff;font-weight:600}
+.ln-bar{flex:1;height:1px;background:rgba(255,255,255,.15);position:relative}
+.ln-bar i{position:absolute;left:0;top:-1px;height:3px;background:#fff;width:20%;transition:transform .4s var(--ease),width .4s}
+.ln-ctl button{all:unset;cursor:pointer;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);transition:background .3s,color .3s}
+.ln-ctl button:hover{background:#fff;color:#111}
+.ln-ctl button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media (max-width:760px){ .ln-c{flex-basis:84vw} }
 .hp-pf{margin:0;display:grid;gap:10px;width:min(400px,100%)}
 .hp-pf img{width:100%;aspect-ratio:2/3;object-fit:cover;object-position:50% 30%;border-radius:6px;filter:none;transition:filter 1s var(--ease)}
 .hp-pf:hover img{filter:grayscale(1)}
@@ -4274,14 +4294,23 @@ go(0);})();
           <span class="hp-flip" aria-hidden="true">Play ⇄ Work</span>
         </li></ul>
 
+      <div class="hp-sec" id="lens">
+        <div class="hp-cap"><span class="hp-no">03 — Through My Lens</span><h3 class="hp-h">Light first,<br><em>story later.</em></h3></div>
+        <div class="hp-txt"><p>일 밖에서도 늘 카메라를 들고 다닙니다. 도시의 역광, 흐린 바닷가, 안개 낀 들판처럼 빛과 공기가 바뀌는 순간을 프레임에 담는 습관이, 화면 속 구도와 색을 고르는 감각으로 이어집니다. 직접 찍은 사진들입니다.</p></div>
+      </div>
+      <div class="ln" aria-label="직접 촬영한 사진">
+        <div class="ln-track" id="ln-track" data-drag="1"><figure class="ln-c" style="--k:0"><button class="ln-ph" type="button" data-ln-lb="street" aria-label="해 질 녘, 푸드트럭 앞 사진 크게 보기"><img src="assets/lens/street.webp" alt="김동영 촬영 — 해 질 녘, 푸드트럭 앞. 역광 속 푸드트럭과 줄 선 사람들, 실루엣이 된 오후" loading="lazy" decoding="async"></button><figcaption><span>01 · Street</span><b>해 질 녘, 푸드트럭 앞</b><small>역광 속 푸드트럭과 줄 선 사람들, 실루엣이 된 오후</small></figcaption></figure><figure class="ln-c" style="--k:1"><button class="ln-ph" type="button" data-ln-lb="city" aria-label="구름 아래의 도시 사진 크게 보기"><img src="assets/lens/city.webp" alt="김동영 촬영 — 구름 아래의 도시. 타워크레인이 늘어선 신도시 위로 낮게 깔린 저녁 구름" loading="lazy" decoding="async"></button><figcaption><span>02 · City</span><b>구름 아래의 도시</b><small>타워크레인이 늘어선 신도시 위로 낮게 깔린 저녁 구름</small></figcaption></figure><figure class="ln-c" style="--k:2"><button class="ln-ph" type="button" data-ln-lb="river" aria-label="강 위의 불빛 사진 크게 보기"><img src="assets/lens/river.webp" alt="김동영 촬영 — 강 위의 불빛. 어두운 강물 위로 번지는 선착장 조명과 붉은 건물" loading="lazy" decoding="async"></button><figcaption><span>03 · Night</span><b>강 위의 불빛</b><small>어두운 강물 위로 번지는 선착장 조명과 붉은 건물</small></figcaption></figure><figure class="ln-c" style="--k:3"><button class="ln-ph" type="button" data-ln-lb="coast" aria-label="방파제와 등대 사진 크게 보기"><img src="assets/lens/coast.webp" alt="김동영 촬영 — 방파제와 등대. 흐린 하늘 아래 테트라포드와 수평선 위 작은 등대" loading="lazy" decoding="async"></button><figcaption><span>04 · Coast</span><b>방파제와 등대</b><small>흐린 하늘 아래 테트라포드와 수평선 위 작은 등대</small></figcaption></figure><figure class="ln-c" style="--k:4"><button class="ln-ph" type="button" data-ln-lb="field" aria-label="안개 낀 들판 사진 크게 보기"><img src="assets/lens/field.webp" alt="김동영 촬영 — 안개 낀 들판. 노랗게 익은 논과 산허리를 덮은 안개" loading="lazy" decoding="async"></button><figcaption><span>05 · Field</span><b>안개 낀 들판</b><small>노랗게 익은 논과 산허리를 덮은 안개</small></figcaption></figure></div>
+        <div class="ln-ctl"><span class="ln-n"><b id="ln-i">01</b> / 05</span><div class="ln-bar"><i id="ln-bar"></i></div><button type="button" id="ln-prev" aria-label="이전 사진">←</button><button type="button" id="ln-next" aria-label="다음 사진">→</button></div>
+      </div>
+
       <div class="hp-sec">
-        <div class="hp-cap"><span class="hp-no">03 — Why Hire Me?</span><h3 class="hp-h">Three reasons,<br><em>one person.</em></h3></div>
+        <div class="hp-cap"><span class="hp-no">04 — Why Hire Me?</span><h3 class="hp-h">Three reasons,<br><em>one person.</em></h3></div>
         <div class="hp-txt"><p>바쁘시다면 이 세 줄만 기억해 주십시오. 팀에 합류하는 날부터 회의실의 온도와 프로젝트의 속도가 함께 올라갑니다.</p></div>
       </div>
       <ol class="hp-why"><li style="--k:0"><span class="hp-wn">01</span><h4>Spark</h4><b>판을 여는 사람</b><p>새 프로젝트의 첫 불씨를 켜고, 흩어진 사람과 아이디어를 연결해 움직이게 만듭니다.</p><ul><li>반복 업무를 AI 에이전트 2종으로 직접 재설계</li><li>LinkFit에서 서비스 기획과 디자인을 1인 2역으로 수행</li></ul></li><li style="--k:1"><span class="hp-wn">02</span><h4>Deep Focus</h4><b>깊게 잠기는 몰입</b><p>한 번 잠기면 끝을 봅니다. 압박 속에서도 침착하게 본질만 남기는 집중력이 있습니다.</p><ul><li>캐릭터 IP 5종 세계관 설계부터 저작권 등록까지</li><li>K-FutureTech CI·BI를 리서치부터 가이드라인까지</li></ul></li><li style="--k:2"><span class="hp-wn">03</span><h4>Full-Stack Execution</h4><b>혼자서도 끝까지</b><p>리서치, 기획, 디자인, 제작, 배포까지 한 사람이 이어서 처리해 팀의 속도를 바꿉니다.</p><ul><li>업계 리서치 시간 주 6시간 → 1시간</li><li>소재 발굴부터 LinkedIn 게시까지 잇는 사내 AI 플랫폼 구축·운영</li></ul></li></ol>
 
       <div class="hp-sec" id="tm-sec">
-        <div class="hp-cap"><span class="hp-no">04 — People I Worked With</span><h3 class="hp-h">Great work,<br><em>better people.</em></h3></div>
+        <div class="hp-cap"><span class="hp-no">05 — People I Worked With</span><h3 class="hp-h">Great work,<br><em>better people.</em></h3></div>
         <div class="hp-txt"><p>좋은 결과물은 결국 좋은 팀에서 나온다고 믿습니다. 회사가 바뀌어도 함께한 동료들과의 인연을 오래 이어 가는 편이고, 회의실 밖에서도 편하게 웃을 수 있는 사이가 될 때 협업의 속도와 질이 함께 올라간다는 것을 매번 경험했습니다.</p></div>
       </div>
       <ul class="tm-val"><li><b>Open Communication</b>직급과 국적에 상관없이 먼저 말을 걸고, 의견을 편하게 꺼낼 수 있는 분위기를 만듭니다.</li><li><b>Synergy</b>디자인·기획·개발·마케팅 사이에서 서로의 강점이 이어지도록 연결하는 역할을 즐깁니다.</li><li><b>Lasting Bonds</b>프로젝트가 끝나도, 회사를 옮겨도 이어지는 관계를 소중하게 여깁니다.</li></ul>
@@ -6909,6 +6938,24 @@ addEventListener('keydown',e=>{ if(lb.hidden) return; if(e.key==='Escape'){e.sto
   const sel=t=>{ tabs.forEach(x=>x.setAttribute('aria-selected',String(x===t))); tm.querySelectorAll('.tm-pn').forEach(p=>p.hidden=p.dataset.c!==t.dataset.c); };
   tabs.forEach((t,i)=>{ t.addEventListener('click',()=>sel(t)); t.addEventListener('keydown',e=>{ const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0; if(!d) return; e.preventDefault(); const n=tabs[(i+d+tabs.length)%tabs.length]; n.focus(); sel(n); }); });
 })();
+(()=>{ const pg=document.getElementById('pg-human'), tr=document.getElementById('ln-track'); if(!pg||!tr) return; const E=[{"k": "street", "src": "assets/lens/street.webp", "alt": "김동영 촬영 — 해 질 녘, 푸드트럭 앞", "cap": "Through My Lens — Street · 해 질 녘, 푸드트럭 앞", "g": "lens"}, {"k": "city", "src": "assets/lens/city.webp", "alt": "김동영 촬영 — 구름 아래의 도시", "cap": "Through My Lens — City · 구름 아래의 도시", "g": "lens"}, {"k": "river", "src": "assets/lens/river.webp", "alt": "김동영 촬영 — 강 위의 불빛", "cap": "Through My Lens — Night · 강 위의 불빛", "g": "lens"}, {"k": "coast", "src": "assets/lens/coast.webp", "alt": "김동영 촬영 — 방파제와 등대", "cap": "Through My Lens — Coast · 방파제와 등대", "g": "lens"}, {"k": "field", "src": "assets/lens/field.webp", "alt": "김동영 촬영 — 안개 낀 들판", "cap": "Through My Lens — Field · 안개 낀 들판", "g": "lens"}];
+  const base=LB.length; E.forEach(e=>LB.push({src:e.src,alt:e.alt,cap:e.cap,g:e.g}));
+  let moved=false, sx=0, sl=0, down=false;
+  tr.querySelectorAll('[data-ln-lb]').forEach(b=>b.addEventListener('click',e=>{ if(moved){ e.preventDefault(); return; } const k=E.findIndex(x=>x.k===b.dataset.lnLb); if(k>=0) lbOpen(base+k); }));
+  const cards=[...tr.children], n=cards.length, bar=document.getElementById('ln-bar'), idx=document.getElementById('ln-i');
+  const cur=()=>{ const c=tr.scrollLeft+tr.clientWidth/2; let b=0,d=1e9; cards.forEach((el,i)=>{ const m=el.offsetLeft+el.offsetWidth/2, x=Math.abs(m-c); if(x<d){d=x;b=i;} }); return b; };
+  const sync=()=>{ const i=cur(); idx.textContent=String(i+1).padStart(2,'0'); bar.style.width=(100/n)+'%'; bar.style.transform='translateX('+(i*100)+'%)'; };
+  const go=i=>{ i=Math.max(0,Math.min(n-1,i)); const el=cards[i]; tr.scrollTo({left:el.offsetLeft-(tr.clientWidth-el.offsetWidth)/2,behavior:'smooth'}); };
+  document.getElementById('ln-prev').addEventListener('click',()=>go(cur()-1));
+  document.getElementById('ln-next').addEventListener('click',()=>go(cur()+1));
+  tr.addEventListener('scroll',()=>requestAnimationFrame(sync),{passive:true});
+  tr.addEventListener('pointerdown',e=>{ if(e.pointerType!=='mouse') return; down=true; moved=false; sx=e.clientX; sl=tr.scrollLeft; tr.style.scrollSnapType='none'; });
+  addEventListener('pointermove',e=>{ if(!down) return; const dx=e.clientX-sx; if(Math.abs(dx)>4) moved=true; tr.scrollLeft=sl-dx; });
+  addEventListener('pointerup',()=>{ if(!down) return; down=false; tr.style.scrollSnapType=''; go(cur()); setTimeout(()=>moved=false,50); });
+  tr.addEventListener('keydown',e=>{ if(e.key==='ArrowRight'){e.preventDefault();go(cur()+1);} if(e.key==='ArrowLeft'){e.preventDefault();go(cur()-1);} });
+  sync();
+})();
+
 
 
 
