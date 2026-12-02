@@ -772,6 +772,7 @@ body.lb-open .cursor{background:#EDEDED}
 .thx-p span{position:absolute;left:10px;bottom:10px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.9);color:#111;border-radius:99px;padding:4px 9px}
 .thx-p:focus-visible{outline:2px solid #D4F24A;outline-offset:3px}
 @media (max-width:860px){ .thx{grid-template-columns:minmax(0,1fr)} .thx-p:nth-child(2){transform:none} }
+.strip[hidden]{display:none!important}
 /* page titles — bolder (match home) */
 .pg-title{font-weight:600!important;letter-spacing:-.055em!important}
 .case h2,.pg-sub h3,.ix-title,.kr-title h3,.ag-h h3,.lf-mob-txt h4,.hp-why h4{font-weight:600!important;letter-spacing:-.04em!important}
@@ -3534,7 +3535,7 @@ footer .c{padding-block:56px calc(40px + env(safe-area-inset-bottom,0px));displa
       </div>
     </div>
 
-    <div class="strip" aria-label="대표 프로젝트 미리보기">
+    <div class="strip" aria-label="대표 프로젝트 미리보기" hidden>
       <div class="strip-track" id="strip"></div>
       <div class="wrap"><div class="strip-ctl c"><div class="strip-prog" aria-hidden="true"><i></i></div><button type="button" class="strip-play" aria-pressed="false">PAUSE</button><div class="strip-btns"><button type="button" class="sp-prev" aria-label="이전 프로젝트"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="sp-next" aria-label="다음 프로젝트"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button></div></div></div>
     </div>
