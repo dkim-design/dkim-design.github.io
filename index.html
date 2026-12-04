@@ -3446,7 +3446,9 @@ if(!R&&ok&&!seen){
 }
 window.dkxGo=function(fn,label){
   if(R||!ok||busy){fn();return;}
-  busy=true;phase=3;X.dataset.t='1';clr();C.textContent=label||'Dongyoung Kim';X.classList.add('dkx-nav');H.classList.add('dkx-on');
+  var full=label==='Dongyoung Kim', home=full||label==='Home';
+  busy=true;phase=3;X.dataset.t='1';clr();C.textContent=label||'Dongyoung Kim';if(!home)X.classList.add('dkx-nav');H.classList.add('dkx-on');
+  if(full){shut(620);build(1,380);at(760,function(){try{fn()}catch(e){}});at(1700,function(){open(950);});return;}
   shut(620);build(.62,200);
   at(760,function(){try{fn()}catch(e){}});
   at(1020,function(){open(820);});
@@ -6710,8 +6712,8 @@ function dkxRun(fn,lb){ if(window.dkxGo) window.dkxGo(fn,lb); else fn(); }
 document.querySelectorAll('header.nav ul a, header.nav .talk, header.nav .logo, .fnav a').forEach(a=>a.addEventListener('click',e=>{
   const h=a.getAttribute('href'); if(!h||h[0]!=='#'||PAGES[h.slice(1)]||e.metaKey||e.ctrlKey||e.shiftKey) return;
   if(h!=='#top'&&!document.querySelector(h)) return;
-  e.preventDefault(); const lb=a.classList.contains('logo')?'Home':(a.childNodes[0].textContent||a.textContent).trim();
-  dkxRun(()=>dkxJump(h),lb);
+  e.preventDefault(); const lb=a.classList.contains('logo')?'Dongyoung Kim':(a.childNodes[0].textContent||a.textContent).trim();
+  dkxRun(()=>{ dkxJump(h); if(a.classList.contains('logo')&&window.__heroTl) setTimeout(()=>window.__heroTl.restart(),950); },lb);
 }));
 addEventListener('keydown',e=>{
   if(menu.hidden) return;
@@ -7328,7 +7330,7 @@ if(!G||reduce) return;
 G.registerPlugin(ScrollTrigger);
 
 // 로드 시퀀스
-const tl=G.timeline({defaults:{ease:'expo.out'},delay:window.__dkxDelay||0});
+const tl=G.timeline({defaults:{ease:'expo.out'},delay:window.__dkxDelay||0}); window.__heroTl=tl;
 tl.from('.hello h1 span',{yPercent:110,duration:1.3,stagger:.07})
   .from('.portrait',{clipPath:'inset(0 0 0 100%)',duration:1.4,ease:'expo.inOut'},0)
   .from('.stat',{y:16,opacity:0,duration:.9,stagger:.1},.35)
