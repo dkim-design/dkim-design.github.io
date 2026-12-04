@@ -773,6 +773,16 @@ body.lb-open .cursor{background:#EDEDED}
 .thx-p:focus-visible{outline:2px solid #D4F24A;outline-offset:3px}
 @media (max-width:860px){ .thx{grid-template-columns:minmax(0,1fr)} .thx-p:nth-child(2){transform:none} }
 .strip[hidden]{display:none!important}
+/* dk transition (intro + menu) */
+#dkx{position:fixed;inset:0;z-index:300;display:none;pointer-events:none;-webkit-tap-highlight-color:transparent}
+html.dkx-on #dkx{display:block;pointer-events:auto}
+.dkx-p{position:absolute;left:0;right:0;height:50.5%;background:#151515;will-change:transform}
+.dkx-t{top:0}.dkx-b{bottom:0}
+.dkx-lg{position:absolute;left:50%;top:50%;width:clamp(116px,14vw,200px);height:auto;margin:calc(clamp(116px,14vw,200px) * -.4) 0 0 calc(clamp(116px,14vw,200px) * -.5);overflow:visible;fill:#F4F4F4}
+.dkx-lg path{transform-box:view-box}
+.dkx-lg .dkx-s{transform-origin:18px 28px}.dkx-lg .dkx-b2{transform-origin:16px 20px}.dkx-lg .dkx-a{transform-origin:20px 20px}.dkx-lg .dkx-l{transform-origin:25px 20px}.dkx-lg .dkx-d{transform-origin:38px 26px;fill:#3D7BEA}
+.dkx-c{position:absolute;left:0;right:0;top:calc(50% + clamp(116px,14vw,200px) * .5);text-align:center;font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:#8C8C8C;opacity:0}
+html.dkx-intro .nav .dk path{animation-play-state:paused}
 /* page titles — bolder (match home) */
 .pg-title{font-weight:600!important;letter-spacing:-.055em!important}
 .case h2,.pg-sub h3,.ix-title,.kr-title h3,.ag-h h3,.lf-mob-txt h4,.hp-why h4{font-weight:600!important;letter-spacing:-.04em!important}
@@ -3406,6 +3416,40 @@ footer .c{padding-block:56px calc(40px + env(safe-area-inset-bottom,0px));displa
 </style>
 </head>
 <body>
+<div id="dkx" aria-hidden="true"><i class="dkx-p dkx-t"></i><i class="dkx-p dkx-b"></i><svg class="dkx-lg" viewBox="0 0 40 32"><path class="dkx-s" d="M16 6 20 2V28H16Z"/><path class="dkx-b2" d="M16 12H7L2 17V23L7 28H16V24H9L6 21V19L9 16H16Z"/><path class="dkx-a" d="M20 18 30 8H35L20 23Z"/><path class="dkx-l" d="M22.5 20.5 25 18 35 28H30Z"/><path class="dkx-d" d="M38 24 40 26 38 28 36 26Z"/></svg><span class="dkx-c">Dongyoung Kim</span></div>
+<script>(function(){
+var H=document.documentElement,X=document.getElementById('dkx'),P=[].slice.call(X.querySelectorAll('path')),T=X.querySelector('.dkx-t'),B=X.querySelector('.dkx-b'),C=X.querySelector('.dkx-c');
+var R=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, ok=!!X.animate, EI='cubic-bezier(.86,0,.07,1)', EP='cubic-bezier(.8,0,.2,1)';
+var IN=['scaleY(0)','scaleX(0)','scale(0)','scale(0)','rotate(-180deg) scale(0)'];
+var OUT=['translate(0px,-16px) scaleY(1.3)','translate(-18px,0px)','translate(12px,-12px) rotate(10deg)','translate(12px,12px) rotate(-10deg)','translate(20px,0px) rotate(180deg) scale(1.6)'];
+var A=[],tm=[],busy=false,phase=0;
+function an(el,k,o){var a=el.animate(k,o);A.push(a);return a;}
+function clr(){A.forEach(function(a){try{a.cancel()}catch(e){}});A=[];tm.forEach(clearTimeout);tm=[];}
+function at(ms,f){tm.push(setTimeout(f,ms));}
+function build(sp,d0){P.forEach(function(p,i){an(p,[{transform:IN[i],opacity:1},{transform:'none',opacity:1}],{duration:480*sp,delay:d0+[0,140,280,360,520][i]*sp,easing:EP,fill:'both'});});
+  an(C,[{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:500*sp,delay:d0+300*sp,easing:'ease-out',fill:'both'});}
+function split(d){P.forEach(function(p,i){an(p,[{transform:'none',opacity:1},{transform:OUT[i],opacity:0}],{duration:d*.8,delay:i*25,easing:EI,fill:'both'});});
+  an(C,[{opacity:1},{opacity:0}],{duration:d*.4,fill:'both'});
+  an(T,[{transform:'translateY(0)'},{transform:'translateY(-100%)'}],{duration:d,delay:d*.12,easing:EI,fill:'both'});
+  an(B,[{transform:'translateY(0)'},{transform:'translateY(100%)'}],{duration:d,delay:d*.12,easing:EI,fill:'both'});}
+function shut(d){an(T,[{transform:'translateY(-100%)'},{transform:'translateY(0)'}],{duration:d,easing:EI,fill:'both'});
+  an(B,[{transform:'translateY(100%)'},{transform:'translateY(0)'}],{duration:d,easing:EI,fill:'both'});}
+function end(){clr();H.classList.remove('dkx-on','dkx-intro');H.style.overflow='';busy=false;phase=0;}
+function open(d){phase=2;H.classList.remove('dkx-intro');split(d);at(d*1.12+40,end);}
+var seen=false;try{seen=sessionStorage.getItem('dkx')==='1';sessionStorage.setItem('dkx','1');}catch(e){}
+if(!R&&ok&&!seen){
+  busy=true;phase=1;window.__dkxDelay=1.55;H.classList.add('dkx-on','dkx-intro');H.style.overflow='hidden';
+  build(1,120);at(1550,function(){open(950);});
+  X.addEventListener('click',function(){if(phase===1&&!X.dataset.t){tm.forEach(clearTimeout);tm=[];open(800);}});
+}
+window.dkxGo=function(fn,label){
+  if(R||!ok||busy){fn();return;}
+  busy=true;phase=3;X.dataset.t='1';clr();C.textContent=label||'Dongyoung Kim';H.classList.add('dkx-on');
+  shut(620);build(.62,200);
+  at(760,function(){try{fn()}catch(e){}});
+  at(1020,function(){open(820);});
+};
+})();</script>
 
 
 <div class="cursor" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="dt">Drag</span></div>
@@ -6647,17 +6691,25 @@ function openMenu(){
   }
   mClose.focus();
 }
-function closeMenu(after){
+function closeMenu(after,now){
   const done=()=>{menu.hidden=true; document.body.style.overflow=''; document.body.classList.remove('menu-open'); mBtn.setAttribute('aria-expanded','false'); if(after) after(); else mBtn.focus();};
-  if(G&&!reduce) G.to(menu,{clipPath:'circle(0% at 100% 0%)',duration:.7,ease:'expo.inOut',onComplete:done}); else done();
+  if(G&&!reduce&&!now) G.to(menu,{clipPath:'circle(0% at 100% 0%)',duration:.7,ease:'expo.inOut',onComplete:done}); else done();
 }
 mBtn.addEventListener('click',openMenu);
 mClose.addEventListener('click',()=>closeMenu());
 menu.querySelectorAll('.mlist a').forEach(a=>a.addEventListener('click',e=>{
   e.preventDefault(); const h=a.getAttribute('href'), pk=h.slice(1);
-  if(PAGES[pk]){ closeMenu(()=>goPage(pk)); return; }
-  const target=document.querySelector(h);
-  closeMenu(()=>{ if(target) target.scrollIntoView({behavior:reduce?'auto':'smooth'}); });
+  const lb=(a.querySelector('span')||a).textContent.trim();
+  if(PAGES[pk]){ dkxRun(()=>closeMenu(()=>goPage(pk),true),lb); return; }
+  dkxRun(()=>closeMenu(()=>dkxJump(h),true),lb);
+}));
+function dkxJump(h){ if(h==='#top'){ scrollTo({top:0,behavior:'instant'}); return; } const t=document.querySelector(h); if(t) t.scrollIntoView({behavior:'instant',block:'start'}); }
+function dkxRun(fn,lb){ if(window.dkxGo) window.dkxGo(fn,lb); else fn(); }
+document.querySelectorAll('header.nav ul a, header.nav .talk, header.nav .logo, .fnav a').forEach(a=>a.addEventListener('click',e=>{
+  const h=a.getAttribute('href'); if(!h||h[0]!=='#'||PAGES[h.slice(1)]||e.metaKey||e.ctrlKey||e.shiftKey) return;
+  if(h!=='#top'&&!document.querySelector(h)) return;
+  e.preventDefault(); const lb=a.classList.contains('logo')?'Home':(a.childNodes[0].textContent||a.textContent).trim();
+  dkxRun(()=>dkxJump(h),lb);
 }));
 addEventListener('keydown',e=>{
   if(menu.hidden) return;
@@ -6689,7 +6741,7 @@ if(!reduce){ let si=0; setInterval(()=>{ if(document.hidden) return; const cur=s
 const helloL=[...document.querySelectorAll('#hello span')];
 const heroEl=document.querySelector('.hero');
 if(!reduce){
-  const W0=220, W1=820, wt=helloL.map(()=>W0); let px=-1e4, py=-1e4; const introStart=performance.now()+1150;
+  const W0=220, W1=820, wt=helloL.map(()=>W0); let px=-1e4, py=-1e4; const introStart=performance.now()+1150+(window.__dkxDelay||0)*1000;
   /* perf: letter centres are measured once (and on resize/scroll), never inside the per-frame write loop,
      so changing font-weight no longer forces a synchronous layout 5x per frame; the loop sleeps when idle. */
   const shown=helloL.map(()=>W0); let ctr=[], dirty=true, raf=0, idleSince=0, heroVis=true;
@@ -7274,7 +7326,7 @@ if(!G||reduce) return;
 G.registerPlugin(ScrollTrigger);
 
 // 로드 시퀀스
-const tl=G.timeline({defaults:{ease:'expo.out'}});
+const tl=G.timeline({defaults:{ease:'expo.out'},delay:window.__dkxDelay||0});
 tl.from('.hello h1 span',{yPercent:110,duration:1.3,stagger:.07})
   .from('.portrait',{clipPath:'inset(0 0 0 100%)',duration:1.4,ease:'expo.inOut'},0)
   .from('.stat',{y:16,opacity:0,duration:.9,stagger:.1},.35)
