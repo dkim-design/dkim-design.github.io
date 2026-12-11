@@ -838,6 +838,59 @@ html.dkx-intro .nav .dk path{animation-play-state:paused}
 }
 @media (max-width:900px){ .kt-aia,.kt-tc,.kt-solu{grid-template-columns:minmax(0,1fr)} }
 @media (max-width:560px){ .kt-4,.kt-guard,.kt-cap,.kt-chain{grid-template-columns:minmax(0,1fr)} .kt-chain li+li::before{content:"↓";left:50%;top:-19px;transform:translateX(-50%)} }
+/* ===== Splitd ===== */
+#pg-splitd{--o:#2563EB;--o2:#DCE7FF;--soft:#F4F3F1}
+#pg-splitd .ag-dark .ag-h p b{color:#fff}
+.sd-hero{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:clamp(14px,2vw,24px);margin-top:clamp(32px,4vw,56px);align-items:center}
+.sd-reel{margin:0;display:grid;gap:10px;justify-items:center}
+.sd-rv{width:100%;max-width:260px;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#EEF1F8;box-shadow:0 0 0 1px var(--line),0 30px 60px -30px rgba(20,24,40,.4)}
+.sd-rv video{display:block;width:100%;height:100%;object-fit:cover}
+.sd-reel figcaption{font-size:12px;color:var(--ink-2)}
+.sd-sys{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.sd-vc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.sd-sw{display:grid;align-content:end;min-height:150px;padding:18px;border-radius:16px;background:var(--s);color:var(--c);font-size:22px;font-weight:600;letter-spacing:-.02em;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 18%,transparent)}
+.sd-sw small{display:block;margin-top:4px;font-size:12px;font-weight:500;letter-spacing:0;opacity:.85}
+.sd-tok{list-style:none;margin:0;padding:0}
+.sd-tok li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
+.sd-tok li:first-child{border-top:0;padding-top:0}
+.sd-tok b{font-weight:600;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);padding-top:2px}
+.sd-tok span{display:flex;align-items:center;gap:8px;color:var(--ink)}
+.sd-tok i{width:14px;height:14px;border-radius:4px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08);flex:none}
+.sd-phones{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(10px,1.6vw,20px);margin-top:clamp(36px,5vw,56px)}
+.sd-phones figure{margin:0;display:grid;gap:12px;align-content:start}
+.sd-ph{all:unset;box-sizing:border-box;display:block;cursor:zoom-in;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 0 0 5px #fff,0 0 0 6px var(--line),0 24px 44px -26px rgba(20,24,40,.45);transition:transform .5s var(--ease)}
+.sd-ph:hover{transform:translateY(-4px)}
+.sd-ph:focus-visible{outline:2px solid var(--o);outline-offset:8px}
+.sd-ph img{display:block;width:100%;height:auto}
+.sd-phones figcaption{font-size:12.5px;line-height:1.5;color:var(--ink-2);padding-top:4px}
+.sd-phones figcaption b{display:block;font-size:14px;font-weight:600;color:var(--ink)}
+.sd-strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,1fr);gap:clamp(10px,1.4vw,16px);overflow-x:auto;padding:4px 2px 14px;scroll-snap-type:x mandatory;outline:0}
+.sd-strip:focus-visible{box-shadow:0 0 0 2px var(--o);border-radius:8px}
+.sd-car{grid-auto-columns:minmax(200px,1fr)}
+.sd-st{all:unset;box-sizing:border-box;display:block;cursor:zoom-in;border-radius:12px;overflow:hidden;scroll-snap-align:start;box-shadow:0 0 0 1px var(--line),0 18px 36px -24px rgba(20,24,40,.4);transition:transform .5s var(--ease)}
+.sd-st:hover{transform:translateY(-3px)}
+.sd-st:focus-visible{outline:2px solid var(--o);outline-offset:3px}
+.sd-st img{display:block;width:100%;height:auto}
+.sd-fg{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center;margin-top:clamp(28px,4vw,48px)}
+.sd-fg p{margin:0;font-size:14px;line-height:1.8;color:var(--ink-2)}
+.sd-fg p b{display:block;font-size:16px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.sd-ig{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,3.5vw,56px);align-items:start;margin-top:clamp(36px,5vw,56px)}
+.sd-ig h4{margin:10px 0 22px;font-size:clamp(20px,2vw,26px);font-weight:500;line-height:1.35;letter-spacing:-.02em}
+.sd-scale{border-top-color:var(--line)}
+.sd-scale>div+div{border-left-color:var(--line)}
+.sd-scale dt{color:var(--ink-2)}
+.sd-scale small{color:var(--ink-2)}
+@media (max-width:1024px){
+  .sd-phones{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:32px}
+}
+@media (max-width:760px){
+  .sd-hero,.sd-sys,.sd-fg,.sd-ig{grid-template-columns:minmax(0,1fr)}
+  .sd-rv{max-width:220px}
+  .sd-phones{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sd-vc{gap:8px}.sd-sw{min-height:110px;padding:14px;font-size:18px}
+  .sd-tok li{grid-template-columns:92px minmax(0,1fr)}
+  .sd-strip{grid-auto-columns:46%}.sd-car{grid-auto-columns:72%}
+}
 /* page titles — bolder (match home) */
 .pg-title{font-weight:600!important;letter-spacing:-.055em!important}
 .case h2,.pg-sub h3,.ix-title,.kr-title h3,.ag-h h3,.lf-mob-txt h4,.hp-why h4{font-weight:600!important;letter-spacing:-.04em!important}
@@ -5325,6 +5378,110 @@ go(0);})();
   </div></div>
 </div>
 
+<div class="case page" id="pg-splitd" role="dialog" aria-modal="true" aria-labelledby="psd-title" hidden>
+  <div class="case-top wrap"><div class="c"><span class="label">Project — Side Project · Social Voting App</span><button class="closeb" type="button" data-close>닫기 ✕</button></div></div>
+  <div class="wrap"><div class="c">
+    <header class="pg-head">
+      <h2 class="pg-title" id="psd-title">Splitd</h2>
+      <div class="pg-meta"><span><b>2026.12.09 Google Play 출시</b> · Side Project</span><span>Founder · Product Designer · AI-assisted Build</span><span>App · Brand · Landing · Instagram</span></div>
+    </header>
+    <div class="pg-intro"><span class="label">About this project</span><div><p class="pg-lead">일상 속 애매한 질문에 <b>찬성 · 중립 · 반대</b> 중 한 표를 남기고, 다른 사람들은 어떻게 생각하는지 확인하는 익명 투표 앱입니다. 기획, 디자인, 개발, 출시, 마케팅까지 <b>혼자서 처음부터 끝까지</b> 만들어 Google Play에 출시했습니다.</p>
+      <p class="kt-sub">개발은 처음이었기 때문에 <b>AI 코딩 에이전트(Claude)와 협업</b>했습니다. 무엇을 왜 만들지 정하고, Figma로 화면을 설계하고, 매 단계 결과를 직접 써 보며 검수했습니다. 멈춰 있던 FlutterFlow 초안을 참고 자료로만 두고, Flutter로 새로 완성했습니다.</p></div></div>
+    <dl class="ix-stats ag-stats">
+      <div><dt>Launch</dt><dd>2026.12.09<br><small>Google Play 출시 · 대한민국</small></dd></div>
+      <div><dt>Screens</dt><dd>35 개<br><small>Figma 화면 설계 · 사용자 여정 7개</small></dd></div>
+      <div><dt>Tests</dt><dd>609 개<br><small>앱 테스트 388 + 보안 규칙 테스트 221 통과</small></dd></div>
+      <div><dt>Reels</dt><dd>64 개<br><small>질문 릴스 자동 게시 예약</small></dd></div>
+    </dl>
+    <div class="sd-hero">
+      <button class="ag-ph ag-win" type="button" data-sd-lb="land-hero" aria-label="Splitd 랜딩 페이지 크게 보기"><span class="ag-bar" aria-hidden="true"><i></i><i></i><i></i></span><img src="assets/splitd/land-hero.webp" alt="Splitd 랜딩 페이지 첫 화면 — 오늘은 어느 쪽인가요?" decoding="async"><span class="tg">splitd.co.kr — Landing</span></button>
+      <figure class="sd-reel"><div class="sd-rv"><video src="assets/splitd/reel-launch.mp4" poster="assets/splitd/reel-launch.webp" muted loop playsinline preload="metadata" aria-label="Splitd 출시 릴스 영상"></video></div><figcaption>출시 릴스 · @splitd.official</figcaption></figure>
+    </div>
+    <p class="ag-note">화면 속 질문, 닉네임, 투표 비율은 예시 데이터입니다.</p>
+  </div></div>
+
+  <section class="ag-sec"><div class="wrap"><div class="c">
+    <div class="ag-h"><span class="ag-no">01 — Concept</span><h3>단톡방에선 꺼내기 애매했던 질문,<br>한 표면 충분하게</h3><p>"회식은 업무의 연장일까?", "탕수육은 부먹이 맞을까?" 말하자니 눈치 보이고 넘기자니 궁금한 질문이 많습니다. 긴 글 대신 <b>버튼 한 번</b>으로 생각을 남기고, 다른 사람의 선택을 바로 확인하는 경험을 목표로 했습니다.</p></div>
+    <div class="ag-why"><article class="ag-why-c"><span class="n">01</span><h4>결과는<br>투표한 사람에게만</h4><p class="pr">남의 답을 먼저 보면 내 생각이 흔들립니다.</p><p class="so"><i aria-hidden="true">→</i>먼저 한 표를 고르면 <b>그때 결과가 열립니다.</b> 생각이 바뀌면 투표를 바꿀 수도 있습니다.</p></article><article class="ag-why-c"><span class="n">02</span><h4>이름 대신<br>익명 닉네임</h4><p class="pr">실명이 보이면 솔직한 의견을 남기기 어렵습니다.</p><p class="so"><i aria-hidden="true">→</i>가입하면 <b>형용사 + 동물 + 숫자</b> 닉네임이 자동으로 만들어집니다. 이메일과 실명은 보이지 않습니다.</p></article><article class="ag-why-c"><span class="n">03</span><h4>입장별로<br>모아 보는 의견</h4><p class="pr">찬반 의견이 섞이면 흐름을 읽기 어렵습니다.</p><p class="so"><i aria-hidden="true">→</i>의견을 <b>찬성 · 중립 · 반대 탭</b>으로 나누고, 공감순과 최신순으로 정렬합니다.</p></article></div>
+  </div></div></section>
+
+  <section class="ag-sec ag-alt"><div class="wrap"><div class="c">
+    <div class="ag-h"><span class="ag-no">02 — App Design</span><h3>Light Pastel,<br>투표가 주인공인 화면</h3><p>연회색 배경 위에 파스텔 빛 번짐과 흰 카드를 올린 <b>Light Pastel v2</b> 스타일로 35개 화면을 Figma에서 다시 그렸습니다. 투표 세 가지에는 서로 다른 색을 주어, 글을 읽기 전에 색으로 입장이 보이게 했습니다.</p></div>
+    <div class="sd-sys">
+      <div class="sd-vc"><span class="sd-sw" style="--c:#12A16B;--s:#E2F7EE">찬성<small>Mint #12A16B</small></span><span class="sd-sw" style="--c:#B7861A;--s:#FFF4D9">중립<small>Butter #B7861A</small></span><span class="sd-sw" style="--c:#E5484D;--s:#FFE9E8">반대<small>Coral #E5484D</small></span></div>
+      <ul class="sd-tok"><li><b>Accent</b><span><i style="background:#2563EB"></i>#2563EB</span></li><li><b>Background</b><span><i style="background:#F5F6FB"></i>#F5F6FB + 파스텔 빛 번짐</span></li><li><b>Type</b><span>Pretendard</span></li><li><b>Icon</b><span>Phosphor 2톤 아이콘</span></li><li><b>Tokens</b><span>색 · 둥글기 · 여백 · 그림자를 한 파일에서 관리</span></li></ul>
+    </div>
+    <div class="sd-phones" role="list">
+      <figure role="listitem"><button class="sd-ph" type="button" data-sd-lb="app-feed" aria-label="피드 화면 크게 보기"><img src="assets/splitd/app-feed.webp" alt="피드 — 오늘은 어느 쪽인가요? 카테고리 칩과 투표 카드" loading="lazy" decoding="async"></button><figcaption><b>피드</b>버튼 한 번이면 투표 끝</figcaption></figure>
+      <figure role="listitem"><button class="sd-ph" type="button" data-sd-lb="app-feed-voted" aria-label="투표 후 피드 크게 보기"><img src="assets/splitd/app-feed-voted.webp" alt="투표 후 피드 — 내 선택과 결과 비율" loading="lazy" decoding="async"></button><figcaption><b>투표 직후</b>내 선택과 함께 결과가 열림</figcaption></figure>
+      <figure role="listitem"><button class="sd-ph" type="button" data-sd-lb="app-detail" aria-label="토픽 상세 크게 보기"><img src="assets/splitd/app-detail.webp" alt="토픽 상세 — 결과 막대와 의견 영역" loading="lazy" decoding="async"></button><figcaption><b>토픽 상세</b>결과와 의견을 한 화면에</figcaption></figure>
+      <figure role="listitem"><button class="sd-ph" type="button" data-sd-lb="app-comments" aria-label="의견 화면 크게 보기"><img src="assets/splitd/app-comments.webp" alt="의견 — 찬성·중립·반대 탭과 공감 하트" loading="lazy" decoding="async"></button><figcaption><b>의견</b>입장별 탭과 공감</figcaption></figure>
+      <figure role="listitem"><button class="sd-ph" type="button" data-sd-lb="app-create" aria-label="토픽 만들기 크게 보기"><img src="assets/splitd/app-create.webp" alt="토픽 만들기 — 질문, 카테고리, 마감 설정" loading="lazy" decoding="async"></button><figcaption><b>토픽 만들기</b>카테고리와 마감 설정</figcaption></figure>
+      <figure role="listitem"><button class="sd-ph" type="button" data-sd-lb="app-history" aria-label="내 기록 크게 보기"><img src="assets/splitd/app-history.webp" alt="내 기록 — 투표한 토픽과 내가 만든 토픽" loading="lazy" decoding="async"></button><figcaption><b>내 기록</b>내가 고른 입장을 한눈에</figcaption></figure>
+    </div>
+  </div></div></section>
+
+  <section class="ag-sec"><div class="wrap"><div class="c">
+    <div class="ag-h"><span class="ag-no">03 — Store</span><h3>스토어에서 7장으로<br>설명하는 앱</h3><p>Google Play 스크린샷 7장은 앱의 흐름 그대로 "질문 → 한 표 → 결과 → 의견 → 질문 올리기 → 기록 → 안전"의 순서로 구성했습니다. 앱 아이콘과 그래픽 이미지도 함께 만들었습니다.</p></div>
+    <div class="sd-strip" tabindex="0" aria-label="Google Play 스크린샷 7장, 가로로 스크롤">
+      <button class="sd-st" type="button" data-sd-lb="store-1" aria-label="스토어 스크린샷 1 크게 보기"><img src="assets/splitd/store-1.webp" alt="스토어 스크린샷 1 — 오늘은 어느 쪽인가요?" loading="lazy" decoding="async"></button><button class="sd-st" type="button" data-sd-lb="store-2" aria-label="스토어 스크린샷 2 크게 보기"><img src="assets/splitd/store-2.webp" alt="스토어 스크린샷 2 — 버튼 한 번이면 투표 끝" loading="lazy" decoding="async"></button><button class="sd-st" type="button" data-sd-lb="store-3" aria-label="스토어 스크린샷 3 크게 보기"><img src="assets/splitd/store-3.webp" alt="스토어 스크린샷 3 — 투표하면 바로 보이는 결과" loading="lazy" decoding="async"></button><button class="sd-st" type="button" data-sd-lb="store-4" aria-label="스토어 스크린샷 4 크게 보기"><img src="assets/splitd/store-4.webp" alt="스토어 스크린샷 4 — 입장별로 모아 보는 사람들의 의견" loading="lazy" decoding="async"></button><button class="sd-st" type="button" data-sd-lb="store-5" aria-label="스토어 스크린샷 5 크게 보기"><img src="assets/splitd/store-5.webp" alt="스토어 스크린샷 5 — 궁금한 질문은 직접 올려요" loading="lazy" decoding="async"></button><button class="sd-st" type="button" data-sd-lb="store-6" aria-label="스토어 스크린샷 6 크게 보기"><img src="assets/splitd/store-6.webp" alt="스토어 스크린샷 6 — 내가 고른 입장, 한눈에 기록" loading="lazy" decoding="async"></button><button class="sd-st" type="button" data-sd-lb="store-7" aria-label="스토어 스크린샷 7 크게 보기"><img src="assets/splitd/store-7.webp" alt="스토어 스크린샷 7 — 익명이라 편하게, 신고·숨기기로 안전하게" loading="lazy" decoding="async"></button>
+    </div>
+    <div class="sd-fg"><button class="ag-ph" type="button" data-sd-lb="feature" aria-label="Google Play 그래픽 이미지 크게 보기"><img src="assets/splitd/feature.webp" alt="Google Play 그래픽 이미지 — Splitd 오늘은 어느 쪽인가요?" loading="lazy" decoding="async"></button><p><b>그래픽 이미지 1024×500</b>파랑 그라데이션 위에 앱 아이콘과 찬성·중립·반대 카드를 올려, 스토어 상단에서 앱의 핵심 동작을 한 장으로 보여 줍니다.</p></div>
+  </div></div></section>
+
+  <section class="ag-sec ag-alt"><div class="wrap"><div class="c">
+    <div class="ag-h"><span class="ag-no">04 — Landing · splitd.co.kr</span><h3>눌러 볼 수 있는<br>랜딩 페이지</h3><p>도메인을 연결하고 랜딩 페이지를 직접 만들었습니다. 첫 화면의 휴대폰 속 버튼을 실제로 눌러 투표해 볼 수 있고, 특징 카드는 잠긴 결과, 닉네임 바꾸기, 마감 링처럼 <b>기능을 움직임으로 보여 줍니다.</b> 검색 등록(Google Search Console, 네이버 서치어드바이저, 다음)과 공유 미리보기 설정까지 마쳤습니다.</p></div>
+    <button class="ag-ph ag-win" type="button" data-sd-lb="land-feat" aria-label="랜딩 특징 섹션 크게 보기"><span class="ag-bar" aria-hidden="true"><i></i><i></i><i></i></span><img src="assets/splitd/land-feat.webp" alt="랜딩 특징 섹션 — 솔직해도 괜찮은 투표 공간" loading="lazy" decoding="async"><span class="tg">Features — 솔직해도 괜찮은 투표 공간</span></button>
+  </div></div></section>
+
+  <section class="ag-sec"><div class="wrap"><div class="c">
+    <div class="ag-h"><span class="ag-no">05 — Instagram · @splitd.official</span><h3>출시 캐러셀과<br>매일 세 번의 질문</h3><p>예산 없이 1인으로 운영하기 때문에, 첫 2주 목표를 설치 수보다 <b>"피드가 살아 있는 상태"</b>로 잡았습니다. 출시 캐러셀 7장을 만들고, 질문 하나를 한 장의 릴스로 만들어 출근길 · 점심 전 · 퇴근 전 하루 세 번 자동으로 올립니다.</p></div>
+    <div class="sd-strip sd-car" tabindex="0" aria-label="출시 캐러셀 7장, 가로로 스크롤">
+      <button class="sd-st" type="button" data-sd-lb="car-1" aria-label="캐러셀 1 크게 보기"><img src="assets/splitd/car-1.webp" alt="캐러셀 1 — 당신은 어느 쪽인가요?" loading="lazy" decoding="async"></button><button class="sd-st" type="button" data-sd-lb="car-2" aria-label="캐러셀 2 크게 보기"><img src="assets/splitd/car-2.webp" alt="캐러셀 2 — 단톡방에선 꺼내기 애매했던 질문" loading="lazy" decoding="async"></button><button class="sd-st" type="button" data-sd-lb="car-3" aria-label="캐러셀 3 크게 보기"><img src="assets/splitd/car-3.webp" alt="캐러셀 3 — 버튼 한 번이면 투표 끝" loading="lazy" decoding="async"></button><button class="sd-st" type="button" data-sd-lb="car-4" aria-label="캐러셀 4 크게 보기"><img src="assets/splitd/car-4.webp" alt="캐러셀 4 — 투표하면 바로 보이는 결과" loading="lazy" decoding="async"></button><button class="sd-st" type="button" data-sd-lb="car-5" aria-label="캐러셀 5 크게 보기"><img src="assets/splitd/car-5.webp" alt="캐러셀 5 — 입장별로 모아 보는 의견" loading="lazy" decoding="async"></button><button class="sd-st" type="button" data-sd-lb="car-6" aria-label="캐러셀 6 크게 보기"><img src="assets/splitd/car-6.webp" alt="캐러셀 6 — 이름 대신 닉네임, 편하게 말해요" loading="lazy" decoding="async"></button><button class="sd-st" type="button" data-sd-lb="car-7" aria-label="캐러셀 7 크게 보기"><img src="assets/splitd/car-7.webp" alt="캐러셀 7 — 오늘의 질문, 한 표 남기러 가요" loading="lazy" decoding="async"></button>
+    </div>
+    <div class="sd-ig">
+      <button class="ag-ph" type="button" data-sd-lb="reel-covers" aria-label="질문 릴스 커버 모음 크게 보기"><img src="assets/splitd/reel-covers.webp" alt="질문 릴스 커버 21장 — 찬반 투표 #01부터 #20까지" loading="lazy" decoding="async"><span class="tg">질문 릴스 커버 · 찬반 투표 #01 — #20</span></button>
+      <div><span class="ag-no">Automation</span><h4>질문을 적으면,<br>게시까지 자동으로</h4><ol class="kt-steps"><li><span class="n">1</span><div><b>대기열에 질문 등록</b><p>승인 표시와 날짜가 있는 질문만 게시 대상이 됩니다.</p></div></li><li><span class="n">2</span><div><b>이미지 · 커버 · 릴스 생성</b><p>앱과 같은 Light Pastel 색으로 커버와 짧은 영상을 스크립트가 만듭니다.</p></div></li><li><span class="n">3</span><div><b>정시 예약 게시</b><p>GitHub Actions가 Instagram API로 올립니다. 예약 실행이 늦어지는 문제는 외부 스케줄러가 정시에 실행을 호출하도록 바꿔 해결했습니다.</p></div></li></ol></div>
+    </div>
+  </div></div></section>
+
+  <section class="ag-sec ag-alt"><div class="wrap"><div class="c">
+    <div class="ag-h"><span class="ag-no">06 — Build &amp; Launch</span><h3>디자이너가<br>앱을 출시하기까지</h3><p>Flutter와 Firebase로 Android 앱을 만들고, 출시에 필요한 약관 · 개인정보처리방침 · 계정 삭제 · 아동 안전 페이지와 신고 처리 절차까지 갖췄습니다. 출시 과정에서 부딪힌 문제는 원인을 찾아 기록하며 풀었습니다.</p></div>
+    <ol class="ag-prob"><li><span class="n">01</span><h4>멈춰 있던 초안에서 다시 시작</h4><p>FlutterFlow로 만들다 만 초안의 화면과 데이터 구조는 참고만 하고, 1차 출시 범위를 정해 Flutter로 새로 완성했습니다.</p></li><li><span class="n">02</span><h4>서버 규칙으로 지키는 약속</h4><p>의견은 투표한 사람과 작성자만 읽고, 한 사람이 토픽당 의견 하나만 쓰도록 보안 규칙으로 막고 테스트로 검증했습니다.</p></li><li><span class="n">03</span><h4>출시 직후 로그인 실패</h4><p>Play에서 받은 앱만 로그인이 안 됐습니다. 바뀐 앱 서명 키의 지문을 Firebase에 등록해, 앱을 다시 빌드하지 않고 해결했습니다.</p></li><li><span class="n">04</span><h4>지우면 남는 흔적</h4><p>의견을 지우면 공감 기록이 꼬이는 문제를 '삭제된 의견입니다'로 남기는 방식으로 바꿔 데이터와 화면을 함께 정리했습니다.</p></li></ol>
+    <dl class="ag-scale sd-scale"><div><dt>Stack</dt><dd>Flutter<small>Riverpod · go_router · Firebase Auth · Firestore</small></dd></div><div><dt>Code</dt><dd>약 12,000<small>줄 (앱 소스 Dart)</small></dd></div><div><dt>QA</dt><dd>609<small>앱 388 + 보안 규칙 221 테스트 통과</small></dd></div><div><dt>Release</dt><dd>1.0.2<small>상황 설명 · 공유 · 운동 카테고리 추가</small></dd></div></dl>
+  </div></div></section>
+
+  <section class="ag-sec ag-dark"><div class="wrap"><div class="c">
+    <div class="ag-h"><span class="ag-no">07 — My Role</span><h3>한 사람이 만드는<br>앱 서비스의 전 과정</h3><p>개발자가 아닌 디자이너로서, AI 코딩 에이전트를 팀원처럼 활용해 서비스 하나를 처음부터 출시와 운영까지 이어 갔습니다.</p></div>
+    <div class="ag-role">
+      <div><span class="ag-no">제가 한 일</span><ul><li>서비스 콘셉트, 1차 출시 범위, 데이터 구조 결정</li><li>Figma 디자인 시스템과 화면 35개, 사용자 여정 7개 설계</li><li>앱 아이콘, 스토어 그래픽, 랜딩 페이지, 인스타그램 콘텐츠 디자인</li><li>Play Console 등록, 심사 대응, 출시 후 문제 해결</li><li>출시 마케팅 계획과 인스타그램 운영</li></ul></div>
+      <div><span class="ag-no">AI와 협업한 방식</span><ul><li>한 번에 한 단계씩 요청하고, 단계마다 실제 폰에서 확인한 뒤 다음으로</li><li>확인되지 않은 것은 추측해서 만들지 않고 먼저 묻도록 규칙화</li><li>비밀키와 서명 정보는 대화에 넣지 않고 저장소 밖에서 관리</li><li>결정과 문제 해결 과정을 문서로 남겨 다음 작업의 기준으로 사용</li></ul></div>
+    </div>
+  </div></div></section>
+
+  <section class="ag-sec"><div class="wrap"><div class="c">
+    <div class="ag-h"><span class="ag-no">08 — Next</span><h3>한계와 다음 단계</h3><p>출시 직후라 아직 측정하지 못한 것과 앞으로 할 일을 그대로 적었습니다.</p></div>
+    <div class="ag-next">
+      <div><b>2주 지표 점검</b><p>설치 대비 로그인 완료 비율, 하루 투표 · 토픽 · 의견 수, 신고 처리 시간을 보고 다음 단계를 정합니다. 사용 성과 수치는 아직 없습니다.</p></div>
+      <div><b>플랫폼 확장</b><p>지금은 Android만 출시했습니다. iOS와 카카오 · Apple 로그인은 2차 범위입니다.</p></div>
+      <div><b>법률 검토</b><p>약관과 개인정보처리방침, 연령 확인 방식은 전문가 검토를 거쳐 확정할 계획입니다.</p></div>
+    </div>
+  </div></div></section>
+
+  <section class="ag-sec ag-alt"><div class="wrap"><div class="c">
+    <div class="ag-h"><span class="ag-no">09 — Related</span><h3>관련 프로젝트</h3><p>직접 만들고 운영해 온 서비스와 AI 협업 프로젝트입니다.</p></div>
+    <div class="sn-rel">
+      <a href="#linkfit"><small>Side Project</small><b>LinkFit</b><span>웹사이트 · 앱 · 브랜드를 만든 피트니스 서비스 ↗</span></a>
+      <a href="#greyd"><small>Side Project</small><b>greyd</b><span>서비스 · 브랜드 · 앱 · 웹을 맡은 플랫폼 ↗</span></a>
+      <a href="#agent"><small>AX · AI Agent Platform</small><b>KAON Content Agent</b><span>AI 코딩 에이전트와 만든 사내 콘텐츠 플랫폼 ↗</span></a>
+    </div>
+  </div></div></section>
+
+  <div class="wrap"><div class="c">
+    <div class="pg-end"><span>Splitd — Social Voting App · Side Project</span><button class="link" type="button" data-close>메인으로 돌아가기 ↗</button></div>
+  </div></div>
+</div>
+
 <div class="case page" id="pg-dermaeye" role="dialog" aria-modal="true" aria-labelledby="pde-title" hidden>
   <div class="case-top wrap"><div class="c"><span class="label">Project — Amway Korea · Artistry · Beauty Device</span><button class="closeb" type="button" data-close>닫기 ✕</button></div></div>
   <div class="wrap"><div class="c">
@@ -6596,7 +6753,13 @@ const WORKS=[
    kpis:[['3개','AI Analytics · RDS · Agent Solu'],['4단계','수집 → 진단 → TC 생성 → 검증'],['0대','서버 없이 STB 안에서 동작하는 Agent Solu']],
    ch:'현장 STB의 문제를 AI가 추정으로 진단하면 결과가 매번 달라지고, 반복 에러를 테스트로 옮기는 데 손이 많이 갔습니다.',
    ap:'표준 에러코드와 대조하는 AI 진단, 랩의 실제 STB를 원격으로 보고 검증하는 RDS, STB 안에서 동작하는 스마트홈 에이전트를 하나의 흐름으로 설계했습니다.',
-   out:'현장 에러가 진단 → TC 초안 → 사람 승인 → 실제 장비 검증으로 이어지는 루프와, 인터넷 없이 시연하는 온디바이스 홈 IoT 에이전트를 만들었습니다.'}
+   out:'현장 에러가 진단 → TC 초안 → 사람 승인 → 실제 장비 검증으로 이어지는 루프와, 인터넷 없이 시연하는 온디바이스 홈 IoT 에이전트를 만들었습니다.'},
+  {title:'Splitd', page:'splitd', img:'assets/splitd/thumb.webp', sub:'Side Project', tag:'App · Social Voting', period:'2026.12 출시', cat:['product'], scene:5,
+   kr:'찬성 · 중립 · 반대 한 표로 생각을 나누는 익명 투표 앱 — 기획부터 디자인, 개발, Google Play 출시, 마케팅까지 1인 진행', role:'기획 · UX/UI 디자인 · 개발(AI 협업) · 출시 · 마케팅', client:'Side Project (Google Play)', tools:'Figma, Flutter, Firebase, Claude, GitHub Actions',
+   kpis:[['35개','Figma 화면 설계 · 사용자 여정 7개'],['609개','앱 388 + 보안 규칙 221 테스트 통과'],['2026.12.09','Google Play 출시']],
+   ch:'일상 속 애매한 질문은 단톡방에서 꺼내기 어렵고, 개발 경험 없이 앱을 출시까지 끌고 가야 했습니다.',
+   ap:'결과는 투표 후에만, 이름 대신 익명 닉네임, 입장별 의견 탭으로 경험을 설계하고 AI 코딩 에이전트와 협업해 Flutter로 구현했습니다.',
+   out:'Google Play 출시와 함께 랜딩 페이지, 스토어 그래픽, 인스타그램 자동 게시까지 서비스 운영 체계를 혼자 갖췄습니다.'}
 ];
 const JOURNEY=[
   {co:'가온그룹 (KAON GROUP)', grp:'ft', page:'kaon', logo:'assets/logos/kaon.png', wide:1, date:'2021.09 — 현재 · 5년 2개월', role:'Corporate실 마케팅팀 매니저 / Visual Contents Designer', tags:['AI Workflow','Brand · IP'], w:0,
@@ -6617,7 +6780,7 @@ const JOURNEY=[
 
 /* ---------- 렌더 ---------- */
 const DISC_C={product:'#2F6BFF',brand:'#FF7B0F',platform:'#B5E000',ai:'#8B5CF6',character:'#FF6FA5',content:'#14B8A6',graphic:'#F2C200'};
-const DISC={'KAON News Dashboard':['AI Platform','ai'],'KAON Content Agent':['AI Platform','ai'],'KAON STB AI Agents':['AI Agent','ai'],'AI Content Production':['AI Content','ai'],
+const DISC={'KAON News Dashboard':['AI Platform','ai'],'KAON Content Agent':['AI Platform','ai'],'KAON STB AI Agents':['AI Agent','ai'],'Splitd':['Product · App','product'],'AI Content Production':['AI Content','ai'],
  'KAON Friends':['Character IP','character'],'KAON Friends 3D Guidelines':['Character IP','character'],'KAON ESG Campaign Goods':['Goods Design','graphic'],
  'KAON Friends 2027 Calendar':['Graphic Design','graphic'],'KAON 2026 Corporate Calendar':['Graphic Design','graphic'],'KAON Global Exhibitions':['Exhibition Design','graphic'],'SCTE 2026 · KAON BROADBAND':['Exhibition Design','graphic'],'KAON ROBOTICS Leaflets':['Editorial Design','graphic'],'KAON Welcome Board':['Motion · Signage','content'],'KAON SPORTS DAY 2026':['Event Design','graphic'],"2026 New Year's Address":['Editorial Design','graphic'],'KAON GROUP CI':['Brand Identity','brand'],'KAON AI':['Brand Identity','brand'],
  'KAON Stationery':['Brand Identity','brand'],'K-FutureTech Branding':['Brand Identity','brand'],'dk. Personal Identity':['Brand Identity','brand'],
@@ -6677,6 +6840,7 @@ WORKS.forEach((wk,i)=>{
 });
 (()=>{ const box=jl.querySelector('.jlogo.multi'); if(!box||reduce) return; const im=[...box.querySelectorAll('img')]; let k=0; setInterval(()=>{ if(document.hidden) return; im[k].classList.remove('on'); k=(k+1)%im.length; im[k].classList.add('on'); },1800); })();
 (()=>{ const a=wg.querySelector('.work[data-i="'+WORKS.findIndex(w=>w&&w.page==='agent')+'"]'), k=wg.querySelector('.work[data-i="'+WORKS.findIndex(w=>w&&w.page==='kite')+'"]'); if(a&&k) a.after(k); })();
+(()=>{ const a=wg.querySelector('.work[data-i="'+WORKS.findIndex(w=>w&&w.page==='linkfit')+'"]'), k=wg.querySelector('.work[data-i="'+WORKS.findIndex(w=>w&&w.page==='splitd')+'"]'); if(a&&k) a.after(k); })();
 jl.addEventListener('click',e=>{const b=e.target.closest('[data-open]'); if(b) openCase(+b.dataset.open);});
 
 document.querySelectorAll('[data-scene]').forEach(c=>addArt(c,'scene',SCENES[+c.dataset.scene]));
@@ -6904,7 +7068,7 @@ document.getElementById('c-rel').addEventListener('click',e=>{ e.preventDefault(
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!caseEl.hidden) closeCase();});
 
 /* ---------- 서브 페이지 (#university, #internship) ---------- */
-const PAGES={university:document.getElementById('pg-university'),internship:document.getElementById('pg-internship'),linkfit:document.getElementById('pg-linkfit'),windmate:document.getElementById('pg-windmate'),panastove:document.getElementById('pg-panastove'),kfuturetech:document.getElementById('pg-kfuturetech'),human:document.getElementById('pg-human'),magus:document.getElementById('pg-magus'),jandi:document.getElementById('pg-jandi'),kaonci:document.getElementById('pg-kaonci'),kf3d:document.getElementById('pg-kf3d'),dklogo:document.getElementById('pg-dklogo'),keycap:document.getElementById('pg-keycap'),agent:document.getElementById('pg-agent'),dermaeye:document.getElementById('pg-dermaeye'),plutonium:document.getElementById('pg-plutonium'),amway:document.getElementById('pg-amway'),airmask:document.getElementById('pg-airmask'),kaonsns:document.getElementById('pg-kaonsns'),greyd:document.getElementById('pg-greyd'),garage:document.getElementById('pg-garage'),ibc:document.getElementById('pg-ibc'),calendar:document.getElementById('pg-calendar'),robo:document.getElementById('pg-robo'),scte:document.getElementById('pg-scte'),spatula:document.getElementById('pg-spatula'),nday:document.getElementById('pg-nday'),amazon:document.getElementById('pg-amazon'),sports:document.getElementById('pg-sports'),kaonai:document.getElementById('pg-kaonai'),kite:document.getElementById('pg-kite'),newyear:document.getElementById('pg-newyear'),signage:document.getElementById('pg-signage'),cal26:document.getElementById('pg-cal26'),kaon:document.getElementById('pg-kaon'),stationery:document.getElementById('pg-stationery')};
+const PAGES={university:document.getElementById('pg-university'),internship:document.getElementById('pg-internship'),linkfit:document.getElementById('pg-linkfit'),windmate:document.getElementById('pg-windmate'),panastove:document.getElementById('pg-panastove'),kfuturetech:document.getElementById('pg-kfuturetech'),human:document.getElementById('pg-human'),magus:document.getElementById('pg-magus'),jandi:document.getElementById('pg-jandi'),kaonci:document.getElementById('pg-kaonci'),kf3d:document.getElementById('pg-kf3d'),dklogo:document.getElementById('pg-dklogo'),keycap:document.getElementById('pg-keycap'),agent:document.getElementById('pg-agent'),dermaeye:document.getElementById('pg-dermaeye'),plutonium:document.getElementById('pg-plutonium'),amway:document.getElementById('pg-amway'),airmask:document.getElementById('pg-airmask'),kaonsns:document.getElementById('pg-kaonsns'),greyd:document.getElementById('pg-greyd'),garage:document.getElementById('pg-garage'),ibc:document.getElementById('pg-ibc'),calendar:document.getElementById('pg-calendar'),robo:document.getElementById('pg-robo'),scte:document.getElementById('pg-scte'),spatula:document.getElementById('pg-spatula'),nday:document.getElementById('pg-nday'),amazon:document.getElementById('pg-amazon'),sports:document.getElementById('pg-sports'),kaonai:document.getElementById('pg-kaonai'),kite:document.getElementById('pg-kite'),splitd:document.getElementById('pg-splitd'),newyear:document.getElementById('pg-newyear'),signage:document.getElementById('pg-signage'),cal26:document.getElementById('pg-cal26'),kaon:document.getElementById('pg-kaon'),stationery:document.getElementById('pg-stationery')};
 function goPage(k){ history.pushState({fromSite:true},'','#'+k); route(); }
 let pageReturn=null;
 function showPage(el){
@@ -6927,7 +7091,7 @@ function route(){
 }
 function leavePage(){ if(history.state&&history.state.fromSite){ history.back(); } else { history.replaceState(null,'',location.pathname+location.search+'#archive'); route(); } }
 document.addEventListener('click',e=>{
-  const a=e.target.closest('a[href="#university"],a[href="#internship"],a[href="#linkfit"],a[href="#windmate"],a[href="#panastove"],a[href="#kfuturetech"],a[href="#human"],a[href="#magus"],a[href="#jandi"],a[href="#kaonci"],a[href="#kaon"],a[href="#stationery"],a[href="#calendar"],a[href="#robo"],a[href="#scte"],a[href="#spatula"],a[href="#nday"],a[href="#amazon"],a[href="#sports"],a[href="#kaonai"],a[href="#kite"],a[href="#newyear"],a[href="#signage"],a[href="#cal26"],a[href="#ibc"],a[href="#keycap"],a[href="#agent"],a[href="#dermaeye"],a[href="#plutonium"],a[href="#amway"],a[href="#airmask"],a[href="#kaonsns"],a[href="#greyd"],a[href="#garage"],a[href="#dklogo"],a[href="#kf3d"]'); if(!a) return;
+  const a=e.target.closest('a[href="#university"],a[href="#internship"],a[href="#linkfit"],a[href="#windmate"],a[href="#panastove"],a[href="#kfuturetech"],a[href="#human"],a[href="#magus"],a[href="#jandi"],a[href="#kaonci"],a[href="#kaon"],a[href="#stationery"],a[href="#calendar"],a[href="#robo"],a[href="#scte"],a[href="#spatula"],a[href="#nday"],a[href="#amazon"],a[href="#sports"],a[href="#kaonai"],a[href="#kite"],a[href="#splitd"],a[href="#newyear"],a[href="#signage"],a[href="#cal26"],a[href="#ibc"],a[href="#keycap"],a[href="#agent"],a[href="#dermaeye"],a[href="#plutonium"],a[href="#amway"],a[href="#airmask"],a[href="#kaonsns"],a[href="#greyd"],a[href="#garage"],a[href="#dklogo"],a[href="#kf3d"]'); if(!a) return;
   e.preventDefault(); history.pushState({fromSite:true},'',a.getAttribute('href')); route();
 });
 document.querySelectorAll('.page [data-close]').forEach(b=>b.addEventListener('click',leavePage));
@@ -7357,6 +7521,17 @@ addEventListener('keydown',e=>{ if(lb.hidden) return; if(e.key==='Escape'){e.sto
   const parts=document.getElementById('lg-parts');
   document.querySelectorAll('#lg-legend li').forEach(li=>{ const on=()=>{ parts.classList.add('hl'); parts.querySelector('.lg-'+li.dataset.p).classList.add('on'); }; const off=()=>{ parts.classList.remove('hl'); parts.querySelectorAll('path').forEach(p=>p.classList.remove('on')); }; li.addEventListener('pointerenter',on); li.addEventListener('pointerleave',off); });
   new MutationObserver(()=>{ if(!pg.hidden) replay(sv); }).observe(pg,{attributes:true,attributeFilter:['hidden']});
+})();
+
+/* ---------- Splitd ---------- */
+(()=>{ const pg=document.getElementById('pg-splitd'); if(!pg) return;
+  const E=[...pg.querySelectorAll('[data-sd-lb]')].map(b=>[b.dataset.sdLb,(b.querySelector('img')||{}).alt||'']);
+  const seen=new Set(), U=E.filter(e=>!seen.has(e[0])&&seen.add(e[0]));
+  const base=LB.length; U.forEach(e=>LB.push({src:'assets/splitd/'+e[0]+'.webp',alt:e[1],cap:'Splitd — '+e[1],g:'splitd'}));
+  pg.addEventListener('click',e=>{ const b=e.target.closest('[data-sd-lb]'); if(!b) return; const i=U.findIndex(x=>x[0]===b.dataset.sdLb); if(i>=0) lbOpen(base+i); });
+  const v=pg.querySelector('.sd-reel video'); const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(v){ const io=new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting&&!pg.hidden&&!reduce) v.play().catch(()=>{}); else v.pause(); }),{threshold:.3}); io.observe(v);
+    new MutationObserver(()=>{ if(pg.hidden) v.pause(); }).observe(pg,{attributes:true,attributeFilter:['hidden']}); }
 })();
 
 /* ---------- KAON Friends Keycaps ---------- */
