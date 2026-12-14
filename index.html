@@ -891,7 +891,6 @@ html.dkx-intro .nav .dk path{animation-play-state:paused}
   .sd-tok li{grid-template-columns:92px minmax(0,1fr)}
   .sd-strip{grid-auto-columns:46%}.sd-car{grid-auto-columns:72%}
 }
-.vcount{display:inline-flex;align-items:center;gap:7px;font-variant-numeric:tabular-nums}.vcount[hidden]{display:none}.vcount i{width:6px;height:6px;border-radius:50%;background:#3D7BEA;box-shadow:0 0 0 3px rgba(61,123,234,.22)}.vcount b{font-weight:500;color:#e8e8e8}
 /* page titles — bolder (match home) */
 .pg-title{font-weight:600!important;letter-spacing:-.055em!important}
 .case h2,.pg-sub h3,.ix-title,.kr-title h3,.ag-h h3,.lf-mob-txt h4,.hp-why h4{font-weight:600!important;letter-spacing:-.04em!important}
@@ -3979,7 +3978,7 @@ addEventListener('scroll',prog,{passive:true});prog();})();
       <nav class="fnav" aria-label="푸터 메뉴"><a href="#top">Home</a><a href="#about">About Me</a><a href="#journey">Journey</a><a href="#work">Projects</a><a href="#archive">Archive</a><a href="#services">Capabilities</a><a href="#credentials">Credentials</a></nav>
       <div><button class="email" type="button" id="email">ttuba0622@naver.com</button><p class="copied" id="copied" aria-live="polite"></p></div>
     </div>
-    <div class="fbottom"><span>© 2026 Dongyoung Kim · 김동영</span><span class="vcount" id="vcount" hidden aria-live="polite"><i aria-hidden="true"></i>Visitors <b id="vcount-n">—</b></span><span>Seongnam, Korea</span></div>
+    <div class="fbottom"><span>© 2026 Dongyoung Kim · 김동영</span><span>Seongnam, Korea</span></div>
   </div>
 </footer>
 
@@ -7820,18 +7819,5 @@ addEventListener('load',()=>ScrollTrigger.refresh());
 })();
 </script>
 
-<script>
-/* visitor counter — unique browsers, counted once (counterapi.dev) */
-(()=>{ const box=document.getElementById('vcount'), out=document.getElementById('vcount-n'); if(!box) return;
-  if(!/(^|\.)dongyoungkim\.com$|dkim-design\.github\.io$/.test(location.hostname)) return;
-  let seen=false; try{ seen=localStorage.getItem('dk_v')==='1'; }catch(e){}
-  const url='https://api.counterapi.dev/v1/dongyoungkim-com/visitors'+(seen?'':'/up');
-  fetch(url,{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
-    const n=Number(d&&(d.count!=null?d.count:d.value)); if(!isFinite(n)||n<1) return;
-    if(!seen){ try{ localStorage.setItem('dk_v','1'); }catch(e){} }
-    out.textContent=n.toLocaleString('en-US'); box.hidden=false;
-  }).catch(()=>{});
-})();
-</script>
 </body>
 </html>
