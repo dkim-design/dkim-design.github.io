@@ -891,6 +891,7 @@ html.dkx-intro .nav .dk path{animation-play-state:paused}
   .sd-tok li{grid-template-columns:92px minmax(0,1fr)}
   .sd-strip{grid-auto-columns:46%}.sd-car{grid-auto-columns:72%}
 }
+.vcount{display:inline-flex;align-items:center;gap:7px;font-variant-numeric:tabular-nums}.vcount[hidden]{display:none}.vcount i{width:6px;height:6px;border-radius:50%;background:#3D7BEA;box-shadow:0 0 0 3px rgba(61,123,234,.22)}.vcount b{font-weight:500;color:#e8e8e8}
 /* page titles — bolder (match home) */
 .pg-title{font-weight:600!important;letter-spacing:-.055em!important}
 .case h2,.pg-sub h3,.ix-title,.kr-title h3,.ag-h h3,.lf-mob-txt h4,.hp-why h4{font-weight:600!important;letter-spacing:-.04em!important}
@@ -3978,7 +3979,7 @@ addEventListener('scroll',prog,{passive:true});prog();})();
       <nav class="fnav" aria-label="푸터 메뉴"><a href="#top">Home</a><a href="#about">About Me</a><a href="#journey">Journey</a><a href="#work">Projects</a><a href="#archive">Archive</a><a href="#services">Capabilities</a><a href="#credentials">Credentials</a></nav>
       <div><button class="email" type="button" id="email">ttuba0622@naver.com</button><p class="copied" id="copied" aria-live="polite"></p></div>
     </div>
-    <div class="fbottom"><span>© 2026 Dongyoung Kim · 김동영</span><span>Seongnam, Korea</span></div>
+    <div class="fbottom"><span>© 2026 Dongyoung Kim · 김동영</span><span class="vcount" id="vcount" hidden aria-live="polite"><i aria-hidden="true"></i>Visitors <b id="vcount-n">—</b></span><span>Seongnam, Korea</span></div>
   </div>
 </footer>
 
@@ -6768,6 +6769,8 @@ const JOURNEY=[
    pts:['국내 브랜드 약 10개사 아마존 북미 입점용 디자인','이미지 A/B 개선으로 CTR 약 15%·CVR 약 10% 향상','제품 콘셉트 촬영 기획·디렉팅, 프리랜서 디자이너 관리']},
   {co:'한국암웨이 (Amway Korea)', grp:'ft', logo:'assets/logos/amway.png', wide:1, date:'2018.03 — 2020.03 · 2년', role:'R&D 아시아 이노베이션센터 · 산업디자이너', tags:['Industrial','Package'], w:27, page:'amway',
    pts:['아티스트리·앳모스피어 신제품 기획·디자인·개발','스마트 디퓨저 디자인권 등록 (제30-1007738호)','오픈 이노베이션 컨셉 3건 채택, 자재·패키징 원가 약 5% 절감']},
+  {co:'Splitd', grp:'fl', logo:'assets/splitd/icon.webp', full:1, page:'splitd', date:'2026.12 출시 · Side Project', role:'사이드 프로젝트 · 1인 기획 · 디자인 · 개발(AI 협업) · 출시', tags:['Product','App'], w:null, imgs:['assets/splitd/app-feed.webp','assets/splitd/app-detail.webp','assets/splitd/app-comments.webp'],
+   pts:['찬성·중립·반대 익명 투표 앱 기획, Figma 화면 35개·사용자 여정 7개 설계','AI 코딩 에이전트와 협업해 Flutter·Firebase로 구현, 테스트 609개 통과 후 Google Play 출시','랜딩 페이지·스토어 그래픽 제작, 인스타그램 콘텐츠 자동 게시 운영']},
   {co:'LinkFit', grp:'fl', logo:'assets/logos/linkfit.png?v=2', dark:1, date:'2025.03 — · Side Project', role:'사이드 프로젝트 · 프로덕트 디자이너 & 서비스 기획자', tags:['Product','Planning'], w:19, page:'linkfit', imgs:['assets/linkfit/app/04.webp','assets/linkfit/app/13.webp','assets/linkfit/app/20.webp'],
    pts:['시간 단위 헬스장 예약 앱의 서비스 플로우 설계와 화면기획서 작성, UIUX 디자인','결제 조회·환불 권한을 분리한 파트너 어드민 대시보드 설계','BI·앱 디자인 시스템, 랜딩페이지, GA4·UTM 성과 측정 체계']},
   {co:'ARBAIM (greyd)', grp:'fl', logo:'assets/logos/greyd.png', page:'greyd', date:'2022.07 — 2024.08 · Side Project', role:'사이드 프로젝트 · 크리에이티브 디렉터 & UIUX 디자이너', tags:['UIUX','Ads'], w:20,
@@ -6814,7 +6817,7 @@ JOURNEY.forEach((j,i)=>{
     <div class="jpanel" id="${pid}" role="region" aria-labelledby="jb${i}"><div><div class="jin">
       ${j.imgs?`<div class="jthumbs">${j.imgs.map(k=>`<div class="t"><img src="${IMGS[k]||k}" alt="" style="width:100%;height:100%;object-fit:cover;filter:grayscale(1)"></div>`).join('')}</div>`:'<span class="jspacer" aria-hidden="true"></span>'}
       <ul class="jpts">${j.pts.map(p=>`<li>${p}</li>`).join('')}</ul>
-      ${j.page?`<a class="arrow-btn" href="#${j.page}" aria-label="${({internship:'인턴 작업 페이지 보기',university:'Pratt 작품 페이지 보기',linkfit:'링크핏 프로젝트 페이지 보기',kfuturetech:'K-FutureTech 브랜딩 페이지 보기',kaonci:'KAON 통합 CI 페이지 보기',kaon:'가온그룹 프로젝트 모아보기',dermaeye:'아티스트리 더마 아이 프로젝트 보기',amway:'한국암웨이 프로젝트 모아보기',greyd:'greyd 프로젝트 페이지 보기',amazon:'Amazon Localization 프로젝트 페이지 보기'})[j.page]}">${ARROW}</a>`:j.w===null?'<span></span>':`<button class="arrow-btn" type="button" data-open="${j.w}" aria-label="${WORKS[j.w].title} 프로젝트 보기">${ARROW}</button>`}
+      ${j.page?`<a class="arrow-btn" href="#${j.page}" aria-label="${({internship:'인턴 작업 페이지 보기',university:'Pratt 작품 페이지 보기',linkfit:'링크핏 프로젝트 페이지 보기',kfuturetech:'K-FutureTech 브랜딩 페이지 보기',kaonci:'KAON 통합 CI 페이지 보기',kaon:'가온그룹 프로젝트 모아보기',dermaeye:'아티스트리 더마 아이 프로젝트 보기',amway:'한국암웨이 프로젝트 모아보기',greyd:'greyd 프로젝트 페이지 보기',splitd:'Splitd 프로젝트 페이지 보기',amazon:'Amazon Localization 프로젝트 페이지 보기'})[j.page]}">${ARROW}</a>`:j.w===null?'<span></span>':`<button class="arrow-btn" type="button" data-open="${j.w}" aria-label="${WORKS[j.w].title} 프로젝트 보기">${ARROW}</button>`}
     </div></div></div>`;
   jl.appendChild(row);
   row.querySelectorAll('.t canvas').forEach((c,k)=>addArt(c,'scene',SCENES[k]));
@@ -7817,5 +7820,18 @@ addEventListener('load',()=>ScrollTrigger.refresh());
 })();
 </script>
 
+<script>
+/* visitor counter — unique browsers, counted once (counterapi.dev) */
+(()=>{ const box=document.getElementById('vcount'), out=document.getElementById('vcount-n'); if(!box) return;
+  if(!/(^|\.)dongyoungkim\.com$|dkim-design\.github\.io$/.test(location.hostname)) return;
+  let seen=false; try{ seen=localStorage.getItem('dk_v')==='1'; }catch(e){}
+  const url='https://api.counterapi.dev/v1/dongyoungkim-com/visitors'+(seen?'':'/up');
+  fetch(url,{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
+    const n=Number(d&&(d.count!=null?d.count:d.value)); if(!isFinite(n)||n<1) return;
+    if(!seen){ try{ localStorage.setItem('dk_v','1'); }catch(e){} }
+    out.textContent=n.toLocaleString('en-US'); box.hidden=false;
+  }).catch(()=>{});
+})();
+</script>
 </body>
 </html>
