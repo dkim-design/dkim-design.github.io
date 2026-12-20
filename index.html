@@ -925,6 +925,24 @@ html.dkx-intro .nav .dk path{animation-play-state:paused}
 @media (max-width:760px){.ptoc-in button{padding:9px 12px;font-size:12.5px}}
 .case-hero{position:relative}#c-img,#c-imgbg{position:absolute;inset:0;width:100%;height:100%}#c-img{object-fit:contain}#c-imgbg{object-fit:cover;filter:blur(36px) saturate(1.1);transform:scale(1.25)}
 .tl-lg.fl{padding:0}.tl-lg.fl img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
+/* hero stats — one story: experience → build → impact */
+.hero-top .stats{display:grid;grid-template-columns:repeat(3,auto);gap:0;align-items:start}
+.hero-top .stat{display:grid;gap:6px;padding:0 32px;border-left:1px solid var(--line-2)}
+.hero-top .stat:first-child{padding-left:0;border-left:0}
+.hero-top .stat em{font-style:normal;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brand)}
+.hero-top .stat b{font-weight:500;font-size:40px;line-height:1;letter-spacing:-.04em;color:var(--ink);font-variant-numeric:tabular-nums}
+.hero-top .stat b small{font-size:15px;font-weight:600;margin-left:4px;letter-spacing:0;color:var(--ink)}
+.hero-top .stat > span{font-size:12.5px;line-height:1.45;color:var(--ink-soft);max-width:11.5em}
+@media (max-width:1200px){.hero-top .stat{padding:0 22px}.hero-top .stat > span{font-size:12px}}
+@media (max-width:760px){
+  .hero-top .stats{grid-template-columns:repeat(3,minmax(0,1fr));width:100%}
+  .hero-top .stats{margin-bottom:18px}
+  .hero-top .stat{padding:0 12px}
+  .hero-top .stat b{font-size:30px}
+  .hero-top .stat b small{font-size:12px;margin-left:2px}
+  .hero-top .stat em{font-size:9.5px;letter-spacing:.1em}
+  .hero-top .stat > span{font-size:11.5px}
+}
 /* page titles — bolder (match home) */
 .pg-title{font-weight:600!important;letter-spacing:-.055em!important}
 .case h2,.pg-sub h3,.ix-title,.kr-title h3,.ag-h h3,.lf-mob-txt h4,.hp-why h4{font-weight:600!important;letter-spacing:-.04em!important}
@@ -3707,10 +3725,10 @@ window.dkxGo=function(fn,label){
       <div class="side" aria-hidden="true"><span class="v">AI-Driven Visual Content Designer</span><span class="bar"><i></i></span><span class="v">Since 2018</span></div>
       <div class="hero-main">
         <div class="hero-top">
-          <div class="stats">
-            <div class="stat"><b><span data-count="8">8</span><small>yrs</small></b><span>Design experience</span></div>
-            <div class="stat"><b><span data-count="80">80</span><small>%↓</small></b><span>AI 에이전트로 줄인 리서치 시간</span></div>
-            <div class="stat"><b><span data-count="5">5</span><small>IP</small></b><span>저작권 등록 캐릭터</span></div>
+          <div class="stats" role="list" aria-label="핵심 지표">
+            <div class="stat" role="listitem"><em>Experience</em><b><span data-count="8">8</span><small>년</small></b><span>브랜드·제품·콘텐츠 디자인 경력</span></div>
+            <div class="stat" role="listitem"><em>AI Build</em><b><span data-count="3">3</span><small>개</small></b><span>AI로 직접 기획·구축한 서비스</span></div>
+            <div class="stat" role="listitem"><em>AI Impact</em><b><span data-count="80">80</span><small>%↓</small></b><span>AI 에이전트로 줄인 리서치 시간</span></div>
           </div>
           <span class="otw"><i></i>Open to work · 2026</span>
         </div>
