@@ -926,16 +926,17 @@ html.dkx-intro .nav .dk path{animation-play-state:paused}
 .case-hero{position:relative}#c-img,#c-imgbg{position:absolute;inset:0;width:100%;height:100%}#c-img{object-fit:contain}#c-imgbg{object-fit:cover;filter:blur(36px) saturate(1.1);transform:scale(1.25)}
 .tl-lg.fl{padding:0}.tl-lg.fl img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
 /* hero stats — one story: experience → build → impact */
-.hero-top .stats{display:grid;grid-template-columns:repeat(3,auto);gap:0;align-items:start}
-.hero-top .stat{display:grid;gap:6px;padding:0 32px;border-left:1px solid var(--line-2)}
+.hero-top .stats{display:grid;grid-template-columns:repeat(4,auto);gap:0;align-items:start}
+.hero-top .stat{display:grid;gap:6px;padding:0 26px;border-left:1px solid var(--line-2)}
 .hero-top .stat:first-child{padding-left:0;border-left:0}
-.hero-top .stat em{font-style:normal;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brand)}
+.hero-top .stat em{white-space:nowrap;font-style:normal;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brand)}
 .hero-top .stat b{font-weight:500;font-size:40px;line-height:1;letter-spacing:-.04em;color:var(--ink);font-variant-numeric:tabular-nums}
 .hero-top .stat b small{font-size:15px;font-weight:600;margin-left:4px;letter-spacing:0;color:var(--ink)}
-.hero-top .stat > span{font-size:12.5px;line-height:1.45;color:var(--ink-soft);max-width:11.5em}
-@media (max-width:1200px){.hero-top .stat{padding:0 22px}.hero-top .stat > span{font-size:12px}}
+.hero-top .stat > span{font-size:12.5px;line-height:1.45;color:var(--ink-soft);white-space:nowrap}
+@media (max-width:1200px){.hero-top .stat{padding:0 16px}.hero-top .stat b{font-size:34px}.hero-top .stat > span{font-size:12px}}
 @media (max-width:760px){
-  .hero-top .stats{grid-template-columns:repeat(3,minmax(0,1fr));width:100%}
+  .hero-top .stats{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px;width:100%}
+  .hero-top .stat:nth-child(3){padding-left:0;border-left:0}
   .hero-top .stats{margin-bottom:18px}
   .hero-top .stat{padding:0 12px}
   .hero-top .stat b{font-size:30px}
@@ -3726,9 +3727,10 @@ window.dkxGo=function(fn,label){
       <div class="hero-main">
         <div class="hero-top">
           <div class="stats" role="list" aria-label="핵심 지표">
-            <div class="stat" role="listitem"><em>Experience</em><b><span data-count="8">8</span><small>년</small></b><span>2018년부터 쌓은 디자인 실무 경력</span></div>
-            <div class="stat" role="listitem"><em>Projects</em><b><span data-count="30">30</span><small>+</small></b><span>브랜드, 캐릭터, 제품, UX, 콘텐츠</span></div>
-            <div class="stat" role="listitem"><em>AI Impact</em><b><span data-count="80">80</span><small>%↓</small></b><span>AI 에이전트로 줄인 리서치 시간</span></div>
+            <div class="stat" role="listitem"><em>Experience</em><b><span data-count="8">8</span><small>년</small></b><span>디자인 실무 경력<br>Since 2018</span></div>
+            <div class="stat" role="listitem"><em>Projects</em><b><span data-count="30">30</span><small>+</small></b><span>브랜드부터<br>제품·UX까지</span></div>
+            <div class="stat" role="listitem"><em>IP Registered</em><b><span data-count="7">7</span><small>건</small></b><span>상표·저작권·<br>디자인권 등록</span></div>
+            <div class="stat" role="listitem"><em>AI Impact</em><b><span data-count="80">80</span><small>%↓</small></b><span>AI로 줄인<br>리서치 시간</span></div>
           </div>
           <span class="otw"><i></i>Open to work · 2026</span>
         </div>
