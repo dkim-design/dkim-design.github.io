@@ -68,14 +68,24 @@ p{margin:0}
 .notice b{color:var(--white);font-weight:500}
 
 /* nav */
-.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--paper) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-.nav .c{display:flex;align-items:center;gap:40px;padding-block:20px}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--paper) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:background .5s var(--ease),backdrop-filter .5s}
+.nav .c{display:flex;align-items:center;gap:40px;padding-block:20px;border-radius:999px;transition:padding .6s var(--ease),margin .6s var(--ease),background .5s,box-shadow .5s}
 .mark{width:30px;height:30px;flex:none}
-.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:14px}
-.nav ul a{position:relative;color:var(--ink-soft)}
-.nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
-.nav ul a:hover{color:var(--ink)}
-.nav ul a:hover::after{transform:scaleX(1);transform-origin:left}
+/* liquid glass — link capsule with a sliding lens */
+.nav ul{position:relative;display:flex;gap:2px;list-style:none;margin:0;padding:4px;font-size:14px;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.62),rgba(255,255,255,.34));backdrop-filter:blur(16px) saturate(170%);-webkit-backdrop-filter:blur(16px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(20,24,40,.05),0 0 0 1px rgba(20,24,40,.07),0 10px 28px -16px rgba(20,24,40,.35)}
+.nav ul li{position:relative;z-index:1}
+.nav ul a{display:block;padding:8px 16px;border-radius:999px;color:var(--ink-soft);transition:color .35s}
+.nav ul a:hover,.nav ul a.is-cur{color:var(--ink)}
+.nav ul a.is-cur{font-weight:500}
+.nav ul a:focus-visible{outline:2px solid #3D7BEA;outline-offset:1px}
+.nav ul .nav-lens{position:absolute;z-index:0;top:4px;bottom:4px;left:0;width:0;border-radius:999px;pointer-events:none;opacity:0;background:linear-gradient(180deg,rgba(255,255,255,.98),rgba(255,255,255,.7));box-shadow:inset 0 1px 0 #fff,inset 0 -2px 6px -3px rgba(61,123,234,.25),0 0 0 1px rgba(20,24,40,.08),0 6px 16px -8px rgba(20,24,40,.35);transition:transform .55s cubic-bezier(.34,1.45,.5,1),width .55s cubic-bezier(.34,1.45,.5,1),opacity .3s}
+.nav ul .nav-lens.on{opacity:1}
+.nav ul .nav-lens::after{content:"";position:absolute;left:14%;right:14%;top:1px;height:40%;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(255,255,255,0))}
+/* scrolled: the whole bar floats as one glass capsule */
+.nav.nav-float{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+.nav.nav-float .c{margin-top:10px;padding:8px 10px 8px 18px;background:linear-gradient(180deg,rgba(255,255,255,.8),rgba(248,248,250,.64));backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 0 1px rgba(255,255,255,.4),0 0 0 1px rgba(20,24,40,.07),0 18px 44px -18px rgba(20,24,40,.35)}
+.nav.nav-float ul{background:rgba(20,24,40,.045);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:inset 0 1px 2px rgba(20,24,40,.06)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.nav.nav-float .c{background:rgba(250,250,252,.95)}}
 .nav .link{margin-left:auto}
 
 /* dk logo */
@@ -100,7 +110,7 @@ p{margin:0}
 .logo-name small{font-size:11px;color:var(--ink-2)}
 
 /* menu button */
-.menu-btn{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line-2);background:var(--white);border-radius:999px;padding:8px 10px 8px 16px;font-size:13px;cursor:pointer;flex:none;transition:background .3s,color .3s,border-color .3s}
+.menu-btn{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(20,24,40,.08);background:linear-gradient(180deg,rgba(255,255,255,.85),rgba(255,255,255,.5));backdrop-filter:blur(12px) saturate(160%);-webkit-backdrop-filter:blur(12px) saturate(160%);box-shadow:inset 0 1px 0 #fff,0 8px 22px -14px rgba(20,24,40,.4);border-radius:999px;padding:8px 10px 8px 16px;font-size:13px;cursor:pointer;flex:none;transition:background .3s,color .3s,border-color .3s}
 .menu-btn:hover{background:var(--ink);color:var(--white);border-color:var(--ink)}
 .mb-i{width:26px;height:26px;border-radius:50%;background:var(--ink);display:grid;place-content:center;gap:4px;transition:background .3s}
 .mb-i i{display:block;width:11px;height:1.5px;background:var(--white);transition:transform .5s var(--ease),width .5s var(--ease)}
@@ -3622,6 +3632,7 @@ window.dkxGo=function(fn,label){
       <span class="logo-name">Dongyoung Kim<small>AI-Driven Visual Content Designer</small></span>
     </a>
     <ul>
+      <li class="nav-lens" aria-hidden="true"></li>
       <li><a href="#about">About Me</a></li>
       <li><a href="#journey">Journey</a></li>
       <li><a href="#work">Projects</a></li>
@@ -7819,5 +7830,22 @@ addEventListener('load',()=>ScrollTrigger.refresh());
 })();
 </script>
 
+<script>
+/* liquid glass nav — floating capsule on scroll + lens on current section */
+(()=>{ const nav=document.querySelector('header.nav'), ul=nav&&nav.querySelector('ul'), lens=ul&&ul.querySelector('.nav-lens'); if(!lens) return;
+  const links=[...ul.querySelectorAll('a')], secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+  let cur=null, hov=null;
+  const put=a=>{ if(!a||!a.offsetWidth){ lens.classList.remove('on'); return; } const l=a.parentElement.offsetLeft; lens.style.width=a.offsetWidth+'px'; lens.style.transform='translateX('+l+'px)'; lens.classList.add('on'); };
+  const draw=()=>put(hov||cur);
+  const spy=()=>{ nav.classList.toggle('nav-float',scrollY>40);
+    const y=innerHeight*.35; let k=-1; secs.forEach((s,i)=>{ if(s&&s.getBoundingClientRect().top<=y) k=i; });
+    if(k>=0){ const last=secs[k].getBoundingClientRect(); if(last.bottom<y*.5) k=-1; }
+    const n=k>=0?links[k]:null; if(n!==cur){ links.forEach(a=>{ a.classList.toggle('is-cur',a===n); if(a===n) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current'); }); cur=n; draw(); } };
+  links.forEach(a=>{ a.addEventListener('pointerenter',()=>{ hov=a; draw(); }); a.addEventListener('focus',()=>{ hov=a; draw(); }); a.addEventListener('blur',()=>{ hov=null; draw(); }); });
+  ul.addEventListener('pointerleave',()=>{ hov=null; draw(); });
+  let t=0; addEventListener('scroll',()=>{ if(!t) t=requestAnimationFrame(()=>{ t=0; spy(); }); },{passive:true});
+  addEventListener('resize',draw); document.fonts&&document.fonts.ready.then(draw); spy();
+})();
+</script>
 </body>
 </html>
