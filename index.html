@@ -982,6 +982,18 @@ html.dkx-intro .nav .dk path{animation-play-state:paused}
 @media (min-width:761px) and (max-width:980px){ #pg-human .hp-wps > li:last-child{grid-column:1/-1;min-height:300px} }
 .hp-reel-pets .rl-row{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:900px){ .hp-reel-pets .rl-row{grid-template-columns:repeat(3,minmax(62vw,1fr))} }
+/* MongGraphy project page */
+#pg-mong{--o:#8A7560;--o2:#E8DFD3;--soft:#F4EFE8}
+#pg-mong .ag-alt{background:#F4EFE8}
+.mgp-sys{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(20px,3vw,40px);align-items:center}
+.mgp-tok{margin:0}
+.mgp-lab,.mgp-two,.mgp-pages{display:grid;gap:clamp(10px,1.6vw,20px);margin-top:clamp(14px,2vw,24px)}
+.mgp-lab{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mgp-two,.mgp-pages{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mgp-two + .ag-ph{margin-top:clamp(14px,2vw,24px)}
+.mgp-phones{grid-template-columns:repeat(2,minmax(0,220px));justify-content:center}
+.mgp-phones figcaption{margin-top:10px;text-align:center;font-size:12px;color:var(--ink-2)}
+@media (max-width:760px){ .mgp-sys,.mgp-lab,.mgp-two,.mgp-pages{grid-template-columns:minmax(0,1fr)} .mgp-phones{grid-template-columns:repeat(2,minmax(0,1fr))} }
 /* page titles — bolder (match home) */
 .pg-title{font-weight:600!important;letter-spacing:-.055em!important}
 .case h2,.pg-sub h3,.ix-title,.kr-title h3,.ag-h h3,.lf-mob-txt h4,.hp-why h4{font-weight:600!important;letter-spacing:-.04em!important}
@@ -5580,6 +5592,74 @@ go(0);})();
   </div></div>
 </div>
 
+<div class="case page" id="pg-mong" role="dialog" aria-modal="true" aria-labelledby="pmg-title" hidden>
+  <div class="case-top wrap"><div class="c"><span class="label">Project — Web Design · Photo Studio</span><button class="closeb" type="button" data-close>닫기 ✕</button></div></div>
+  <div class="wrap"><div class="c">
+    <header class="pg-head">
+      <h2 class="pg-title" id="pmg-title">MongGraphy Studio</h2>
+      <div class="pg-meta"><span><b>2026.12</b> · 판교 사진 스튜디오 웹사이트</span><span>Web Design · UX · Interaction</span><span>7 Pages · Desktop · Mobile</span></div>
+    </header>
+    <div class="pg-intro"><span class="label">About this project</span><div><p class="pg-lead">판교의 프라이빗 사진 스튜디오 <b>몽그라피</b>의 웹사이트를 디자인했습니다. <b>“꿈(夢)을 그리고, 그 꿈을 사진으로 담아낸다”</b>는 이름의 뜻을 인화지, 필름, 조명 같은 사진관의 재료로 풀어냈습니다.</p>
+      <p class="kt-sub">반려동물 프로필부터 인물 · 가족 · 증명사진, 제품 · 출장촬영, 스튜디오 대관까지 성격이 다른 7개 서비스를 한 사이트에 정리했습니다. 스튜디오의 홈페이지 제작 구성안을 바탕으로 정보 구조를 잡고, Claude Design에서 v1부터 v7까지 시안을 다듬었습니다.</p></div></div>
+    <dl class="ix-stats ag-stats">
+      <div><dt>Pages</dt><dd>7 페이지<br><small>About · Pet · Portrait · Commercial · Rental · Price · Contact</small></dd></div>
+      <div><dt>Services</dt><dd>7 개<br><small>촬영 6종 + 스튜디오 대관</small></dd></div>
+      <div><dt>Tools</dt><dd>3 개<br><small>가격 계산기 · 대관 요금 계산기 · 문의 노트</small></dd></div>
+      <div><dt>Iteration</dt><dd>v1 → v7<br><small>Claude Design 시안 반복</small></dd></div>
+    </dl>
+    <button class="ag-ph ag-win" type="button" data-mg-lb="hero" aria-label="몽그라피 메인 화면 — 흩어진 인화 사진과 MongGraphy 타이포 크게 보기"><span class="ag-bar" aria-hidden="true"><i></i><i></i><i></i></span><img src="assets/mong/hero.webp" alt="몽그라피 메인 화면 — 흩어진 인화 사진과 MongGraphy 타이포" loading="lazy" decoding="async"></button>
+    <p class="ag-note">화면은 시안 단계의 캡처이며, 화면 속 사진 일부는 분위기 확인용 이미지입니다.</p>
+  </div></div>
+
+  <section class="ag-sec"><div class="wrap"><div class="c">
+    <div class="ag-h"><span class="ag-no">01 — Concept</span><h3>사진관의 재료로<br>만든 화면</h3><p>첫 화면에는 테이블 위에 흩어 놓은 인화 사진처럼 카드들이 놓여 있습니다. 사진을 끌어 옮기거나 예약 버튼 위에 놓을 수 있게 해, 둘러보는 행동이 곧 촬영 예약으로 이어지도록 했습니다.</p></div>
+    <div class="mgp-sys">
+      <ul class="sd-tok mgp-tok"><li><b>Paper</b><span><i style="background:#F4EFE8"></i>#F4EFE8</span></li><li><b>Ink</b><span><i style="background:#2A2521"></i>#2A2521</span></li><li><b>Sepia</b><span><i style="background:#8A7560"></i>#8A7560</span></li><li><b>Line</b><span><i style="background:#DDD3C6"></i>#DDD3C6</span></li><li><b>Type</b><span>Bodoni Moda · Gowun Batang · Pretendard</span></li></ul>
+      <button class="ag-ph" type="button" data-mg-lb="stats" aria-label="스튜디오 규모 — 40평, 호리존 6×5m, 층고 3.7m, 24시간 대관 크게 보기"><img src="assets/mong/stats.webp" alt="스튜디오 규모 — 40평, 호리존 6×5m, 층고 3.7m, 24시간 대관" loading="lazy" decoding="async"></button>
+    </div>
+  </div></div></section>
+
+  <section class="ag-sec ag-alt"><div class="wrap"><div class="c">
+    <div class="ag-h"><span class="ag-no">02 — Interaction</span><h3>같은 방,<br>다른 빛</h3><p>스튜디오는 직접 와 보기 전까지 분위기를 알기 어렵습니다. 그래서 필름을 넘기듯 서비스별 장면을 보는 <b>Moments</b>와, 같은 호리존에 조명 모드만 바꿔 보는 <b>Light Lab</b>을 만들었습니다.</p></div>
+    <button class="ag-ph ag-win" type="button" data-mg-lb="film" aria-label="Moments — 필름 스트립 갤러리 크게 보기"><span class="ag-bar" aria-hidden="true"><i></i><i></i><i></i></span><img src="assets/mong/film.webp" alt="Moments — 필름 스트립 갤러리" loading="lazy" decoding="async"></button>
+    <div class="mgp-lab">
+      <button class="ag-ph" type="button" data-mg-lb="lab-day" aria-label="Light Lab — Daylight 5600K 크게 보기"><img src="assets/mong/lab-day.webp" alt="Light Lab — Daylight 5600K" loading="lazy" decoding="async"><span class="tg">Daylight · 5600K</span></button>
+      <button class="ag-ph" type="button" data-mg-lb="lab-gold" aria-label="Light Lab — Golden Hour 3200K 크게 보기"><img src="assets/mong/lab-gold.webp" alt="Light Lab — Golden Hour 3200K" loading="lazy" decoding="async"><span class="tg">Golden Hour · 3200K</span></button>
+      <button class="ag-ph" type="button" data-mg-lb="lab-spot" aria-label="Light Lab — Low-key Spot 크게 보기"><img src="assets/mong/lab-spot.webp" alt="Light Lab — Low-key Spot" loading="lazy" decoding="async"><span class="tg">Low-key Spot</span></button>
+    </div>
+  </div></div></section>
+
+  <section class="ag-sec"><div class="wrap"><div class="c">
+    <div class="ag-h"><span class="ag-no">03 — Booking Flow</span><h3>가격표를 읽게 하지 않고,<br>바로 계산되게</h3><p>인원과 보정본 수에 따라 값이 달라지는 가격표, 요일과 시간으로 정해지는 대관 요금을 버튼 몇 번으로 확인하게 했습니다. 촬영 예약은 네이버 예약으로, 견적 · 대관 문의는 필요한 내용을 채워 인스타그램 DM으로 보내는 <b>문의 노트</b>로 나눴습니다.</p></div>
+    <div class="mgp-two">
+      <button class="ag-ph" type="button" data-mg-lb="price-calc" aria-label="Price Finder — 인물 · 가족사진 견적 바로 보기 크게 보기"><img src="assets/mong/price-calc.webp" alt="Price Finder — 인물 · 가족사진 견적 바로 보기" loading="lazy" decoding="async"><span class="tg">Price Finder</span></button>
+      <button class="ag-ph" type="button" data-mg-lb="rent-calc" aria-label="Rental Planner — 대관 요금 바로 계산하기 크게 보기"><img src="assets/mong/rent-calc.webp" alt="Rental Planner — 대관 요금 바로 계산하기" loading="lazy" decoding="async"><span class="tg">Rental Planner</span></button>
+    </div>
+    <button class="ag-ph ag-win" type="button" data-mg-lb="inq-note" aria-label="문의 노트 — 항목을 채우면 문의 메시지가 완성 크게 보기"><span class="ag-bar" aria-hidden="true"><i></i><i></i><i></i></span><img src="assets/mong/inq-note.webp" alt="문의 노트 — 항목을 채우면 문의 메시지가 완성" loading="lazy" decoding="async"></button>
+  </div></div></section>
+
+  <section class="ag-sec ag-alt"><div class="wrap"><div class="c">
+    <div class="ag-h"><span class="ag-no">04 — Pages &amp; Mobile</span><h3>7개 페이지,<br>모바일까지</h3><p>서비스 페이지마다 같은 구조(소개 → 사진 → 가격 → 예약)를 반복해, 어느 페이지로 들어와도 길을 잃지 않게 했습니다. 모바일에서는 하단에 <b>촬영 예약 · 문의 노트 · 오시는 길</b>을 고정했습니다.</p></div>
+    <div class="mgp-pages">
+      <button class="ag-ph" type="button" data-mg-lb="p-pet" aria-label="Pet 페이지 — 반려동물 프로필 · 가족사진 크게 보기"><img src="assets/mong/p-pet.webp" alt="Pet 페이지 — 반려동물 프로필 · 가족사진" loading="lazy" decoding="async"></button>
+      <button class="ag-ph" type="button" data-mg-lb="p-rental" aria-label="Studio Rental 페이지 — 공간 · 요금 · 시설 · 규정 크게 보기"><img src="assets/mong/p-rental.webp" alt="Studio Rental 페이지 — 공간 · 요금 · 시설 · 규정" loading="lazy" decoding="async"></button>
+      <button class="ag-ph" type="button" data-mg-lb="faq" aria-label="FAQ — Before you come 크게 보기"><img src="assets/mong/faq.webp" alt="FAQ — Before you come" loading="lazy" decoding="async"></button>
+      <button class="ag-ph" type="button" data-mg-lb="map" aria-label="Contact — 오시는 길과 스튜디오 정보 크게 보기"><img src="assets/mong/map.webp" alt="Contact — 오시는 길과 스튜디오 정보" loading="lazy" decoding="async"></button>
+    </div>
+    <div class="sd-phones mgp-phones" role="list">
+      <figure role="listitem"><button class="sd-ph" type="button" data-mg-lb="m-hero" aria-label="모바일 메인 크게 보기"><img src="assets/mong/m-hero.webp" alt="모바일 메인 — 흩어진 사진과 하단 고정 메뉴" loading="lazy" decoding="async"></button><figcaption>Mobile · Home</figcaption></figure>
+      <figure role="listitem"><button class="sd-ph" type="button" data-mg-lb="m-price" aria-label="모바일 가격 페이지 크게 보기"><img src="assets/mong/m-price.webp" alt="모바일 가격 페이지 — Price Finder" loading="lazy" decoding="async"></button><figcaption>Mobile · Price</figcaption></figure>
+    </div>
+  </div></div></section>
+
+  <section class="ag-sec ag-dark"><div class="wrap"><div class="c">
+    <div class="ag-h"><span class="ag-no">05 — My Role</span><h3>구성안에서<br>움직이는 시안까지</h3><p>글로 정리된 구성안을 실제로 눌러 볼 수 있는 화면으로 옮겼습니다.</p></div>
+    <div class="ag-role">
+      <div><span class="ag-no">제가 한 일</span><ul><li>구성안을 7개 페이지와 서비스별 반복 구조로 정리</li><li>브랜드 이름의 뜻을 살린 컬러 · 타이포 · 사진 연출 방향 설정</li><li>드래그 히어로, 필름 갤러리, Light Lab 인터랙션 설계</li><li>가격 · 대관 계산기와 문의 노트로 예약 · 문의 흐름 설계</li></ul></div>
+      <div><span class="ag-no">만든 방식</span><ul><li>Claude Design에서 v1부터 v7까지 시안을 반복하며 다듬음</li><li>가격, 대관 규정, 환불 기준 같은 실제 운영 정보를 데이터로 분리해 모든 페이지에서 같은 값을 쓰도록 구성</li><li>데스크톱과 모바일을 함께 확인하며 하단 고정 메뉴 등 모바일 동선 보완</li></ul></div>
+    </div>
+  </div></div></section>
+</div>
 <div class="case page" id="pg-dermaeye" role="dialog" aria-modal="true" aria-labelledby="pde-title" hidden>
   <div class="case-top wrap"><div class="c"><span class="label">Project — Amway Korea · Artistry · Beauty Device</span><button class="closeb" type="button" data-close>닫기 ✕</button></div></div>
   <div class="wrap"><div class="c">
@@ -6847,7 +6927,13 @@ const WORKS=[
    kpis:[['35개','Figma 화면 설계 · 사용자 여정 7개'],['609개','앱 388 + 보안 규칙 221 테스트 통과'],['2026.12.09','Google Play 출시']],
    ch:'일상 속 애매한 질문은 단톡방에서 꺼내기 어렵고, 개발 경험 없이 앱을 출시까지 끌고 가야 했습니다.',
    ap:'결과는 투표 후에만, 이름 대신 익명 닉네임, 입장별 의견 탭으로 경험을 설계하고 AI 코딩 에이전트와 협업해 Flutter로 구현했습니다.',
-   out:'Google Play 출시와 함께 랜딩 페이지, 스토어 그래픽, 인스타그램 자동 게시까지 서비스 운영 체계를 혼자 갖췄습니다.'}
+   out:'Google Play 출시와 함께 랜딩 페이지, 스토어 그래픽, 인스타그램 자동 게시까지 서비스 운영 체계를 혼자 갖췄습니다.'},
+  {title:'MongGraphy Studio', page:'mong', img:'assets/mong/thumb.webp', sub:'Web Design', tag:'Website · Photo Studio', period:'2026.12', cat:['brand'], scene:2,
+   kr:'판교 프라이빗 사진 스튜디오 몽그라피의 웹사이트 — 7개 서비스를 7개 페이지로 정리하고 가격 · 대관 계산기와 문의 노트로 예약 흐름을 설계', role:'정보 구조 · 웹 디자인 · 인터랙션 설계', client:'MongGraphy Studio (판교)', tools:'Claude Design',
+   kpis:[['7 페이지','About부터 Contact까지'],['3 개','가격 · 대관 계산기, 문의 노트'],['v1 → v7','시안 반복']],
+   ch:'반려동물부터 증명사진, 상업촬영, 대관까지 성격이 다른 서비스와 복잡한 가격표를 한 사이트에 담아야 했습니다.',
+   ap:'서비스 페이지마다 같은 구조를 반복하고, 가격표는 계산기로, 문의는 항목을 채우는 문의 노트로 바꿨습니다.',
+   out:'사진관의 재료(인화지 · 필름 · 조명)를 인터랙션으로 살린 7페이지 웹사이트 시안을 완성했습니다.'}
 ];
 const JOURNEY=[
   {co:'가온그룹 (KAON GROUP)', grp:'ft', page:'kaon', logo:'assets/logos/kaon.png', wide:1, date:'2021.09 — 현재 · 5년 2개월', role:'Corporate실 마케팅팀 매니저 / Visual Contents Designer', tags:['AI Workflow','Brand · IP'], w:0,
@@ -6870,7 +6956,7 @@ const JOURNEY=[
 
 /* ---------- 렌더 ---------- */
 const DISC_C={product:'#2F6BFF',brand:'#FF7B0F',platform:'#B5E000',ai:'#8B5CF6',character:'#FF6FA5',content:'#14B8A6',graphic:'#F2C200'};
-const DISC={'KAON Content Agent':['AI Platform','ai'],'KAON STB AI Agents':['AI Agent','ai'],'Splitd':['Product · App','product'],'AI Content Production':['AI Content','ai'],
+const DISC={'KAON Content Agent':['AI Platform','ai'],'KAON STB AI Agents':['AI Agent','ai'],'Splitd':['Product · App','product'],'MongGraphy Studio':['Web Design','platform'],'AI Content Production':['AI Content','ai'],
  'KAON Friends 3D Guidelines':['Character IP','character'],'KAON ESG Campaign Goods':['Goods Design','graphic'],
  'KAON Friends 2027 Calendar':['Graphic Design','graphic'],'KAON 2026 Corporate Calendar':['Graphic Design','graphic'],'KAON Global Exhibitions':['Exhibition Design','graphic'],'SCTE 2026 · KAON BROADBAND':['Exhibition Design','graphic'],'KAON ROBOTICS Leaflets':['Editorial Design','graphic'],'KAON Welcome Board':['Motion · Signage','content'],'KAON SPORTS DAY 2026':['Event Design','graphic'],"2026 New Year's Address":['Editorial Design','graphic'],'KAON GROUP CI':['Brand Identity','brand'],'KAON AI':['Brand Identity','brand'],
  'KAON Stationery':['Brand Identity','brand'],'K-FutureTech Branding':['Brand Identity','brand'],'dk. Personal Identity':['Brand Identity','brand'],
@@ -7159,7 +7245,7 @@ document.getElementById('c-rel').addEventListener('click',e=>{ e.preventDefault(
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!caseEl.hidden) closeCase();});
 
 /* ---------- 서브 페이지 (#university, #internship) ---------- */
-const PAGES={university:document.getElementById('pg-university'),internship:document.getElementById('pg-internship'),linkfit:document.getElementById('pg-linkfit'),windmate:document.getElementById('pg-windmate'),panastove:document.getElementById('pg-panastove'),kfuturetech:document.getElementById('pg-kfuturetech'),human:document.getElementById('pg-human'),magus:document.getElementById('pg-magus'),jandi:document.getElementById('pg-jandi'),kaonci:document.getElementById('pg-kaonci'),kf3d:document.getElementById('pg-kf3d'),dklogo:document.getElementById('pg-dklogo'),keycap:document.getElementById('pg-keycap'),agent:document.getElementById('pg-agent'),dermaeye:document.getElementById('pg-dermaeye'),plutonium:document.getElementById('pg-plutonium'),amway:document.getElementById('pg-amway'),airmask:document.getElementById('pg-airmask'),kaonsns:document.getElementById('pg-kaonsns'),greyd:document.getElementById('pg-greyd'),garage:document.getElementById('pg-garage'),ibc:document.getElementById('pg-ibc'),calendar:document.getElementById('pg-calendar'),robo:document.getElementById('pg-robo'),scte:document.getElementById('pg-scte'),spatula:document.getElementById('pg-spatula'),nday:document.getElementById('pg-nday'),amazon:document.getElementById('pg-amazon'),sports:document.getElementById('pg-sports'),kaonai:document.getElementById('pg-kaonai'),kite:document.getElementById('pg-kite'),splitd:document.getElementById('pg-splitd'),newyear:document.getElementById('pg-newyear'),signage:document.getElementById('pg-signage'),cal26:document.getElementById('pg-cal26'),kaon:document.getElementById('pg-kaon'),stationery:document.getElementById('pg-stationery')};
+const PAGES={university:document.getElementById('pg-university'),internship:document.getElementById('pg-internship'),linkfit:document.getElementById('pg-linkfit'),windmate:document.getElementById('pg-windmate'),panastove:document.getElementById('pg-panastove'),kfuturetech:document.getElementById('pg-kfuturetech'),human:document.getElementById('pg-human'),magus:document.getElementById('pg-magus'),jandi:document.getElementById('pg-jandi'),kaonci:document.getElementById('pg-kaonci'),kf3d:document.getElementById('pg-kf3d'),dklogo:document.getElementById('pg-dklogo'),keycap:document.getElementById('pg-keycap'),agent:document.getElementById('pg-agent'),dermaeye:document.getElementById('pg-dermaeye'),plutonium:document.getElementById('pg-plutonium'),amway:document.getElementById('pg-amway'),airmask:document.getElementById('pg-airmask'),kaonsns:document.getElementById('pg-kaonsns'),greyd:document.getElementById('pg-greyd'),garage:document.getElementById('pg-garage'),ibc:document.getElementById('pg-ibc'),calendar:document.getElementById('pg-calendar'),robo:document.getElementById('pg-robo'),scte:document.getElementById('pg-scte'),spatula:document.getElementById('pg-spatula'),nday:document.getElementById('pg-nday'),amazon:document.getElementById('pg-amazon'),sports:document.getElementById('pg-sports'),kaonai:document.getElementById('pg-kaonai'),kite:document.getElementById('pg-kite'),splitd:document.getElementById('pg-splitd'),mong:document.getElementById('pg-mong'),newyear:document.getElementById('pg-newyear'),signage:document.getElementById('pg-signage'),cal26:document.getElementById('pg-cal26'),kaon:document.getElementById('pg-kaon'),stationery:document.getElementById('pg-stationery')};
 function goPage(k){ history.pushState({fromSite:true},'','#'+k); route(); }
 let pageReturn=null;
 function showPage(el){
@@ -7182,7 +7268,7 @@ function route(){
 }
 function leavePage(){ if(history.state&&history.state.fromSite){ history.back(); } else { history.replaceState(null,'',location.pathname+location.search+'#archive'); route(); } }
 document.addEventListener('click',e=>{
-  const a=e.target.closest('a[href="#university"],a[href="#internship"],a[href="#linkfit"],a[href="#windmate"],a[href="#panastove"],a[href="#kfuturetech"],a[href="#human"],a[href="#magus"],a[href="#jandi"],a[href="#kaonci"],a[href="#kaon"],a[href="#stationery"],a[href="#calendar"],a[href="#robo"],a[href="#scte"],a[href="#spatula"],a[href="#nday"],a[href="#amazon"],a[href="#sports"],a[href="#kaonai"],a[href="#kite"],a[href="#splitd"],a[href="#newyear"],a[href="#signage"],a[href="#cal26"],a[href="#ibc"],a[href="#keycap"],a[href="#agent"],a[href="#dermaeye"],a[href="#plutonium"],a[href="#amway"],a[href="#airmask"],a[href="#kaonsns"],a[href="#greyd"],a[href="#garage"],a[href="#dklogo"],a[href="#kf3d"]'); if(!a) return;
+  const a=e.target.closest('a[href="#university"],a[href="#internship"],a[href="#linkfit"],a[href="#windmate"],a[href="#panastove"],a[href="#kfuturetech"],a[href="#human"],a[href="#magus"],a[href="#jandi"],a[href="#kaonci"],a[href="#kaon"],a[href="#stationery"],a[href="#calendar"],a[href="#robo"],a[href="#scte"],a[href="#spatula"],a[href="#nday"],a[href="#amazon"],a[href="#sports"],a[href="#kaonai"],a[href="#kite"],a[href="#splitd"],a[href="#mong"],a[href="#newyear"],a[href="#signage"],a[href="#cal26"],a[href="#ibc"],a[href="#keycap"],a[href="#agent"],a[href="#dermaeye"],a[href="#plutonium"],a[href="#amway"],a[href="#airmask"],a[href="#kaonsns"],a[href="#greyd"],a[href="#garage"],a[href="#dklogo"],a[href="#kf3d"]'); if(!a) return;
   e.preventDefault(); history.pushState({fromSite:true},'',a.getAttribute('href')); route();
 });
 document.querySelectorAll('.page [data-close]').forEach(b=>b.addEventListener('click',leavePage));
@@ -7614,6 +7700,11 @@ addEventListener('keydown',e=>{ if(lb.hidden) return; if(e.key==='Escape'){e.sto
 })();
 
 /* ---------- Splitd ---------- */
+(()=>{ const pg=document.getElementById('pg-mong'); if(!pg) return;
+  const E=[...pg.querySelectorAll('[data-mg-lb]')].map(b=>[b.dataset.mgLb,(b.querySelector('img')||{}).alt||'']);
+  const base=LB.length; E.forEach(e=>LB.push({src:'assets/mong/'+e[0]+'.webp',alt:e[1],cap:'MongGraphy Studio — '+e[1],g:'mong'}));
+  pg.addEventListener('click',e=>{ const b=e.target.closest('[data-mg-lb]'); if(!b) return; const i=E.findIndex(x=>x[0]===b.dataset.mgLb); if(i>=0) lbOpen(base+i); });
+})();
 (()=>{ const pg=document.getElementById('pg-splitd'); if(!pg) return;
   const E=[...pg.querySelectorAll('[data-sd-lb]')].map(b=>[b.dataset.sdLb,(b.querySelector('img')||{}).alt||'']);
   const seen=new Set(), U=E.filter(e=>!seen.has(e[0])&&seen.add(e[0]));
