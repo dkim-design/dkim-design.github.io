@@ -976,6 +976,12 @@ html.dkx-intro .nav .dk path{animation-play-state:paused}
 @keyframes ivTw{0%,100%{transform:scale(1) rotate(0);opacity:1}50%{transform:scale(.72) rotate(45deg);opacity:.6}}
 @media (max-width:560px){ .ab-ii{width:42px;height:42px;border-radius:12px} .ab-ii svg{width:24px;height:24px} }
 @media (prefers-reduced-motion:reduce){ .ab-ii svg *{animation:none!important} }
+/* human profile — 5 work&play cards, pets reel */
+@media (min-width:1281px){ #pg-human .hp-wps{grid-template-columns:repeat(5,minmax(0,1fr))} .hp-wps .hp-face{padding-inline:18px} }
+@media (min-width:981px) and (max-width:1280px){ #pg-human .hp-wps{grid-template-columns:repeat(3,minmax(0,1fr))} }
+@media (min-width:761px) and (max-width:980px){ #pg-human .hp-wps > li:last-child{grid-column:1/-1;min-height:300px} }
+.hp-reel-pets .rl-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:900px){ .hp-reel-pets .rl-row{grid-template-columns:repeat(3,minmax(62vw,1fr))} }
 /* page titles — bolder (match home) */
 .pg-title{font-weight:600!important;letter-spacing:-.055em!important}
 .case h2,.pg-sub h3,.ix-title,.kr-title h3,.ag-h h3,.lf-mob-txt h4,.hp-why h4{font-weight:600!important;letter-spacing:-.04em!important}
@@ -4724,6 +4730,10 @@ go(0);})();
           <div class="hp-face play"><span class="hp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.4"/><path d="M9 21v-6l-2-1 1-6h8l1 6-2 1v6"/><path d="M9 21h6"/></svg></span><small>Play — Detail Obsession</small><h4>Figure Collecting</h4><b>0.1mm의 차이를 알아보는 눈</b><p>조형, 도색, 관절 하나까지 들여다보며 완성도가 어디서 갈리는지 비교합니다.</p></div>
           <div class="hp-face work"><small>Work — Craft & Finish</small><h4>Craft & Finish</h4><p>산업디자인에서 시작한 디테일 집착이 UI의 픽셀, 캐릭터의 비율, 패키지의 마감까지 이어집니다. 마지막 5%를 끝까지 다듬습니다.</p></div>
           <span class="hp-flip" aria-hidden="true">Play ⇄ Work</span>
+        </li><li class="hp-wp has-reel" tabindex="0" style="--k:4" data-reel="pets" aria-controls="hp-reel-pets" aria-expanded="false">
+          <div class="hp-face play"><span class="hp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="6" cy="10" rx="1.7" ry="2.2"/><ellipse cx="10" cy="6" rx="1.7" ry="2.3"/><ellipse cx="14.5" cy="6" rx="1.7" ry="2.3"/><ellipse cx="18.4" cy="10" rx="1.7" ry="2.2"/><path d="M12.2 11.5c-2.4 0-5.2 3.6-5.2 6.1 0 1.6 1.2 2.4 2.6 2.4 1 0 1.7-.5 2.6-.5s1.6.5 2.6.5c1.4 0 2.6-.8 2.6-2.4 0-2.5-2.8-6.1-5.2-6.1Z"/></svg></span><small>Play — Nature · Animals</small><h4>Nature &amp; Animals</h4><b>눈높이를 맞추는 시간</b><p>자연 속에서 동물들과 어울리며 머리를 식힙니다. 몸을 낮추고 천천히 다가가면 먼저 마음을 열어 줍니다.</p></div>
+          <div class="hp-face work"><small>Work — Empathy · Observation</small><h4>Eye-Level Empathy</h4><p>말보다 행동을 먼저 살피는 습관이 사용자와 캐릭터를 바라보는 시선으로 이어집니다. 상대의 눈높이에서 보는 것이 좋은 디자인의 출발점입니다.</p></div>
+          <span class="hp-flip" aria-hidden="true">Play ⇄ Work</span><span class="hp-reel-cue" aria-hidden="true">Photos ↓</span>
         </li></ul>
       <div class="hp-reel" id="hp-reel" aria-label="직접 촬영한 사진" aria-hidden="true"><div class="rl-in"><div class="rl-box">
         <div class="rl-hd"><span class="rl-k">Through My Lens</span><b>Light first, <em>story later.</em></b><p>직접 찍은 사진들입니다. 빛과 공기가 바뀌는 순간을 담는 습관이, 화면 속 구도와 색을 고르는 감각으로 이어집니다.</p><span class="rl-n">05 Photos · Click to enlarge</span></div>
@@ -4732,6 +4742,10 @@ go(0);})();
       <div class="hp-reel hp-reel-dive" id="hp-reel-dive" aria-label="프리다이빙 사진" aria-hidden="true"><div class="rl-in"><div class="rl-box">
         <div class="rl-hd"><span class="rl-k">Into the Blue</span><b>One breath, <em>deeper calm.</em></b><p>프리다이빙과 스노클링으로 바닷속을 다닌 기록입니다. 숨을 아끼며 천천히 움직일수록 더 많은 것이 보입니다.</p><span class="rl-n">05 Photos · Click to enlarge</span></div>
         <div class="rl-row"><button class="rl-ph" type="button" data-rl-lb="descent" style="--i:0" aria-label="바닥을 향해 내려가는 순간 사진 크게 보기"><img src="assets/dive/descent.webp" style="object-position:50% 50%" alt="김동영 프리다이빙 — 바닥을 향해 내려가는 순간" loading="lazy" decoding="async"><span class="rl-cap"><small>01 · Descent</small><b>바닥을 향해 내려가는 순간</b></span></button><button class="rl-ph" type="button" data-rl-lb="float" style="--i:1" aria-label="물속에서 보내는 인사 사진 크게 보기"><img src="assets/dive/float.webp" style="object-position:56% 50%" alt="김동영 프리다이빙 — 물속에서 보내는 인사" loading="lazy" decoding="async"><span class="rl-cap"><small>02 · Float</small><b>물속에서 보내는 인사</b></span></button><button class="rl-ph" type="button" data-rl-lb="reef" style="--i:2" aria-label="물고기 떼 사이로 사진 크게 보기"><img src="assets/dive/reef.webp" style="object-position:55% 50%" alt="김동영 프리다이빙 — 물고기 떼 사이로" loading="lazy" decoding="async"><span class="rl-cap"><small>03 · Reef</small><b>물고기 떼 사이로</b></span></button><button class="rl-ph" type="button" data-rl-lb="wall" style="--i:3" aria-label="산호 절벽을 따라 사진 크게 보기"><img src="assets/dive/wall.webp" style="object-position:40% 50%" alt="김동영 프리다이빙 — 산호 절벽을 따라" loading="lazy" decoding="async"><span class="rl-cap"><small>04 · Wall</small><b>산호 절벽을 따라</b></span></button><button class="rl-ph" type="button" data-rl-lb="coral" style="--i:4" aria-label="산호 위에서 한 컷 사진 크게 보기"><img src="assets/dive/coral.webp" style="object-position:42% 50%" alt="김동영 프리다이빙 — 산호 위에서 한 컷" loading="lazy" decoding="async"><span class="rl-cap"><small>05 · Coral</small><b>산호 위에서 한 컷</b></span></button></div>
+      </div></div></div>
+      <div class="hp-reel hp-reel-pets" id="hp-reel-pets" aria-label="자연과 동물 사진" aria-hidden="true"><div class="rl-in"><div class="rl-box">
+        <div class="rl-hd"><span class="rl-k">Paws &amp; Green</span><b>Eye level, <em>open heart.</em></b><p>자연 속에서 동물들과 어울린 기록입니다. 몸을 낮추고 눈높이를 맞추면 먼저 다가와 줍니다.</p><span class="rl-n">03 Photos · Click to enlarge</span></div>
+        <div class="rl-row"><button class="rl-ph" type="button" data-rl-lb="pat" style="--i:1" aria-label="강아지들과 인사하는 순간 사진 크게 보기"><img src="assets/pets/pat.webp" style="object-position:50% 50%" alt="김동영 — 운동장에서 강아지들과 인사하는 순간" loading="lazy" decoding="async"><span class="rl-cap"><small>01 · Hello</small><b>강아지들과 인사하는 순간</b></span></button><button class="rl-ph" type="button" data-rl-lb="eye" style="--i:2" aria-label="불독과 눈을 맞추며 사진 크게 보기"><img src="assets/pets/eye.webp" style="object-position:50% 55%" alt="김동영 — 불독과 눈높이를 맞추며 쓰다듬는 모습" loading="lazy" decoding="async"><span class="rl-cap"><small>02 · Eye Level</small><b>불독과 눈을 맞추며</b></span></button><button class="rl-ph" type="button" data-rl-lb="pack" style="--i:3" aria-label="친구들에 둘러싸여 사진 크게 보기"><img src="assets/pets/pack.webp" style="object-position:40% 50%" alt="김동영 — 여러 강아지에 둘러싸여 웃는 모습" loading="lazy" decoding="async"><span class="rl-cap"><small>03 · Pack</small><b>친구들에 둘러싸여</b></span></button></div>
       </div></div></div>
 
 
@@ -7817,6 +7831,18 @@ addEventListener('keydown',e=>{ if(lb.hidden) return; if(e.key==='Escape'){e.sto
   const base=LB.length; E.forEach(e=>LB.push({src:e.src,alt:e.alt,cap:e.cap,g:e.g}));
   reel.querySelectorAll('[data-rl-lb]').forEach(b=>b.addEventListener('click',()=>{ const k=E.findIndex(x=>x.k===b.dataset.rlLb); if(k>=0) lbOpen(base+k); }));
   const card=pg.querySelector('[aria-controls="hp-reel-dive"]'); let t=null, pinned=false;
+  const set=on=>{ clearTimeout(t); reel.classList.toggle('open',on); reel.setAttribute('aria-hidden',String(!on)); card.classList.toggle('reel',on); card.setAttribute('aria-expanded',String(on)); reel.querySelectorAll('button').forEach(b=>b.tabIndex=on?0:-1); };
+  const later=()=>{ if(pinned) return; clearTimeout(t); t=setTimeout(()=>set(false),380); };
+  set(false);
+  const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  if(fine){ card.addEventListener('pointerenter',()=>set(true)); card.addEventListener('pointerleave',later); reel.addEventListener('pointerenter',()=>clearTimeout(t)); reel.addEventListener('pointerleave',later); }
+  card.addEventListener('click',()=>{ pinned=!reel.classList.contains('open')||!pinned?true:false; set(pinned||!reel.classList.contains('open')); if(!reel.classList.contains('open')) pinned=false; });
+  card.addEventListener('focus',()=>set(true)); card.addEventListener('keydown',e=>{ if(e.key==='Escape'){ pinned=false; set(false); } });
+})();
+(()=>{ const pg=document.getElementById('pg-human'), reel=document.getElementById('hp-reel-pets'); if(!pg||!reel) return; const E=[{"k": "pat", "src": "assets/pets/pat.webp", "alt": "김동영 — 운동장에서 강아지들과 인사하는 순간", "cap": "Paws & Green — 강아지들과 인사하는 순간", "g": "pets"}, {"k": "eye", "src": "assets/pets/eye.webp", "alt": "김동영 — 불독과 눈높이를 맞추며 쓰다듬는 모습", "cap": "Paws & Green — 불독과 눈을 맞추며", "g": "pets"}, {"k": "pack", "src": "assets/pets/pack.webp", "alt": "김동영 — 여러 강아지에 둘러싸여 웃는 모습", "cap": "Paws & Green — 친구들에 둘러싸여", "g": "pets"}];
+  const base=LB.length; E.forEach(e=>LB.push({src:e.src,alt:e.alt,cap:e.cap,g:e.g}));
+  reel.querySelectorAll('[data-rl-lb]').forEach(b=>b.addEventListener('click',()=>{ const k=E.findIndex(x=>x.k===b.dataset.rlLb); if(k>=0) lbOpen(base+k); }));
+  const card=pg.querySelector('[aria-controls="hp-reel-pets"]'); let t=null, pinned=false;
   const set=on=>{ clearTimeout(t); reel.classList.toggle('open',on); reel.setAttribute('aria-hidden',String(!on)); card.classList.toggle('reel',on); card.setAttribute('aria-expanded',String(on)); reel.querySelectorAll('button').forEach(b=>b.tabIndex=on?0:-1); };
   const later=()=>{ if(pinned) return; clearTimeout(t); t=setTimeout(()=>set(false),380); };
   set(false);
